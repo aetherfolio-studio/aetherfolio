@@ -184,7 +184,7 @@ function getFooter() {
 }
 
 // Master HTML Head generator with Production CSS, Strict Technical SEO, Open Graph & Structured Data
-function getHead({ title, description, canonicalUrl, ogType = 'website', ogImage = 'https://aetherfolio.vercel.app/assets/og/og-home.png', jsonLd = null }) {
+function getHead({ title, description, canonicalUrl, ogType = 'website', ogImage = 'https://aetherfolio.pages.dev/assets/og/og-home.png', jsonLd = null }) {
   const schemaScript = jsonLd ? `<script type="application/ld+json">\n${JSON.stringify(jsonLd, null, 2)}\n</script>` : '';
 
   return `  <meta charset="utf-8"/>
@@ -225,7 +225,7 @@ function getHead({ title, description, canonicalUrl, ogType = 'website', ogImage
 }
 
 // Master Page Assembler
-function assemblePage({ filename, activeRoute, title, description, canonicalUrl, ogType = 'website', ogImage = 'https://aetherfolio.vercel.app/assets/og/og-home.png', jsonLd = null, bodyContent }) {
+function assemblePage({ filename, activeRoute, title, description, canonicalUrl, ogType = 'website', ogImage = 'https://aetherfolio.pages.dev/assets/og/og-home.png', jsonLd = null, bodyContent }) {
   const html = `<!DOCTYPE html>
 <html lang="en">
 <head>

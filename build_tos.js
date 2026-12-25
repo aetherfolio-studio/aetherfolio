@@ -78,14 +78,14 @@ const workJsonLd = {
   "@graph": [
     {
       "@type": "CollectionPage",
-      "@id": "https://aetherfolio.vercel.app/work#page",
+      "@id": "https://aetherfolio.pages.dev/work#page",
       "name": "Selected Work & Case Studies — Aetherfolio Studio",
       "description": "Curated index of production digital platforms, 3D WebGL interfaces, and high-performance frontend systems engineered by Aetherfolio Studio.",
-      "url": "https://aetherfolio.vercel.app/work",
+      "url": "https://aetherfolio.pages.dev/work",
       "publisher": {
         "@type": "Organization",
         "name": "Aetherfolio Studio",
-        "url": "https://aetherfolio.vercel.app/"
+        "url": "https://aetherfolio.pages.dev/"
       }
     },
     buildFaqSchema(workFaqItems)
@@ -320,8 +320,8 @@ assemblePage({
   activeRoute: '/work',
   title: 'Portfolio & Case Studies — Next.js & WebGL Projects | Aetherfolio',
   description: 'Explore live production systems and case studies engineered by Aetherfolio Studio, featuring Kairo Hospital OS, custom WebGL interfaces, and Next.js platforms.',
-  canonicalUrl: 'https://aetherfolio.vercel.app/work',
-  ogImage: 'https://aetherfolio.vercel.app/assets/og/og-home.png',
+  canonicalUrl: 'https://aetherfolio.pages.dev/work',
+  ogImage: 'https://aetherfolio.pages.dev/assets/og/og-home.png',
   jsonLd: workJsonLd,
   bodyContent: workContent
 });
@@ -358,16 +358,16 @@ const kairoJsonLd = {
   "@graph": [
     {
       "@type": "TechArticle",
-      "@id": "https://aetherfolio.vercel.app/work/kairo#article",
+      "@id": "https://aetherfolio.pages.dev/work/kairo#article",
       "headline": "Kairo Hospital OS — Architecture & Engineering Case Study",
       "description": "Technical case study detailing the architectural design, 60fps Canvas 2D telemetry engine, 3D spatial digital twin, and Next.js 15 implementation of Kairo Hospital OS.",
-      "url": "https://aetherfolio.vercel.app/work/kairo",
-      "image": "https://aetherfolio.vercel.app/assets/og/og-kairo.png",
-      "author": {"@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.vercel.app"},
+      "url": "https://aetherfolio.pages.dev/work/kairo",
+      "image": "https://aetherfolio.pages.dev/assets/og/og-kairo.png",
+      "author": {"@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.pages.dev"},
       "publisher": {
         "@type": "Organization",
         "name": "Aetherfolio Studio",
-        "url": "https://aetherfolio.vercel.app/"
+        "url": "https://aetherfolio.pages.dev/"
       },
       "about": {
         "@type": "SoftwareApplication",
@@ -583,9 +583,9 @@ assemblePage({
   activeRoute: '/work',
   title: 'Kairo Hospital OS — Next.js 15 & WebGL Healthcare Dashboard Case Study | Aetherfolio',
   description: 'Deep technical breakdown of Kairo Hospital OS: building an enterprise 3D clinical digital twin, 60fps continuous ECG canvas telemetry, and zero-bloat Next.js architecture.',
-  canonicalUrl: 'https://aetherfolio.vercel.app/work/kairo',
+  canonicalUrl: 'https://aetherfolio.pages.dev/work/kairo',
   ogType: 'article',
-  ogImage: 'https://aetherfolio.vercel.app/assets/og/og-kairo.png',
+  ogImage: 'https://aetherfolio.pages.dev/assets/og/og-kairo.png',
   jsonLd: kairoJsonLd,
   bodyContent: kairoContent
 });
@@ -642,14 +642,14 @@ const servicesJsonLd = {
   "@graph": [
     {
       "@type": "Service",
-      "@id": "https://aetherfolio.vercel.app/services#service",
+      "@id": "https://aetherfolio.pages.dev/services#service",
       "name": "Creative Engineering & Frontend Architecture Services",
       "provider": {
         "@type": "Organization",
         "name": "Aetherfolio Studio",
-        "url": "https://aetherfolio.vercel.app/"
+        "url": "https://aetherfolio.pages.dev/"
       },
-      "url": "https://aetherfolio.vercel.app/services",
+      "url": "https://aetherfolio.pages.dev/services",
       "description": "Bespoke full-stack web applications, interactive 3D WebGL interfaces, editorial landing pages, and frontend performance optimization.",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
@@ -1002,8 +1002,8 @@ assemblePage({
   activeRoute: '/services',
   title: 'Next.js & WebGL Development Services — Aetherfolio Studio',
   description: 'Custom Next.js development, React engineering, WebGL interfaces, and frontend performance services by Aetherfolio. Bespoke code. Zero templates. 60FPS delivery.',
-  canonicalUrl: 'https://aetherfolio.vercel.app/services',
-  ogImage: 'https://aetherfolio.vercel.app/assets/og/og-services.png',
+  canonicalUrl: 'https://aetherfolio.pages.dev/services',
+  ogImage: 'https://aetherfolio.pages.dev/assets/og/og-services.png',
   jsonLd: servicesJsonLd,
   bodyContent: servicesContent
 });
@@ -1044,15 +1044,15 @@ const aboutJsonLd = {
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://aetherfolio.vercel.app/about#studio",
+      "@id": "https://aetherfolio.pages.dev/about#studio",
       "name": "Aetherfolio",
       "jobTitle": "Creative Engineer & Studio Founder",
       "worksFor": {
         "@type": "Organization",
         "name": "Aetherfolio Studio",
-        "url": "https://aetherfolio.vercel.app/"
+        "url": "https://aetherfolio.pages.dev/"
       },
-      "url": "https://aetherfolio.vercel.app/about",
+      "url": "https://aetherfolio.pages.dev/about",
       "sameAs": [
         "https://github.com/aetherfolio-studio"
       ],
@@ -1219,8 +1219,8 @@ assemblePage({
   activeRoute: '/about',
   title: 'About Aetherfolio — Freelance Next.js & WebGL Developer | Aetherfolio',
   description: 'Aetherfolio is a freelance Next.js and WebGL developer specializing in custom-coded React platforms, 60FPS shader interfaces, and zero-bloat frontend architecture.',
-  canonicalUrl: 'https://aetherfolio.vercel.app/about',
-  ogImage: 'https://aetherfolio.vercel.app/assets/og/og-home.png',
+  canonicalUrl: 'https://aetherfolio.pages.dev/about',
+  ogImage: 'https://aetherfolio.pages.dev/assets/og/og-home.png',
   jsonLd: aboutJsonLd,
   bodyContent: aboutContent
 });
@@ -1234,11 +1234,11 @@ const journalIndexJsonLd = {
   "@type": "Blog",
   "name": "Aetherfolio Engineering Journal",
   "description": "In-depth architectural breakdowns, WebGL shader optimization guides, and Next.js performance engineering reports from Aetherfolio Studio.",
-  "url": "https://aetherfolio.vercel.app/journal",
+  "url": "https://aetherfolio.pages.dev/journal",
   "publisher": {
     "@type": "Organization",
     "name": "Aetherfolio Studio",
-    "url": "https://aetherfolio.vercel.app/"
+    "url": "https://aetherfolio.pages.dev/"
   }
 };
 
@@ -1346,8 +1346,8 @@ assemblePage({
   activeRoute: '/journal',
   title: 'Technical Journal & Engineering Insights — Aetherfolio',
   description: 'In-depth architectural breakdowns, WebGL shader optimization guides, and Next.js performance engineering reports from Aetherfolio Studio.',
-  canonicalUrl: 'https://aetherfolio.vercel.app/journal',
-  ogImage: 'https://aetherfolio.vercel.app/assets/og/og-journal.png',
+  canonicalUrl: 'https://aetherfolio.pages.dev/journal',
+  ogImage: 'https://aetherfolio.pages.dev/assets/og/og-journal.png',
   jsonLd: journalIndexJsonLd,
   bodyContent: journalIndexContent
 });
@@ -1376,17 +1376,17 @@ const article1JsonLd = {
   "@graph": [
     {
       "@type": "TechArticle",
-      "@id": "https://aetherfolio.vercel.app/journal/webgl-fluid-dynamics-at-60fps#article",
+      "@id": "https://aetherfolio.pages.dev/journal/webgl-fluid-dynamics-at-60fps#article",
       "headline": "Engineering 60FPS Fluid Dynamics & Shader Pipelines in Pure WebGL",
       "description": "A comprehensive guide on implementing a Navier-Stokes Eulerian fluid solver and GLSL liquid shaders in WebGL 2.0 with Ping-Pong Framebuffer Objects.",
-      "author": {"@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.vercel.app"},
+      "author": {"@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.pages.dev"},
       "publisher": {
         "@type": "Organization",
         "name": "Aetherfolio Studio",
-        "url": "https://aetherfolio.vercel.app/"
+        "url": "https://aetherfolio.pages.dev/"
       },
-      "url": "https://aetherfolio.vercel.app/journal/webgl-fluid-dynamics-at-60fps",
-      "image": "https://aetherfolio.vercel.app/assets/og/og-webgl.png",
+      "url": "https://aetherfolio.pages.dev/journal/webgl-fluid-dynamics-at-60fps",
+      "image": "https://aetherfolio.pages.dev/assets/og/og-webgl.png",
       "datePublished": "2026-08-15",
       "dateModified": "2026-08-30"
     },
@@ -1543,9 +1543,9 @@ assemblePage({
   activeRoute: '/journal',
   title: 'WebGL Fluid Simulation at 60FPS: Navier-Stokes GPU Shader Guide — Aetherfolio',
   description: 'Step-by-step guide to implementing a 60FPS WebGL fluid simulation using Navier-Stokes Eulerian solver, ping-pong FBOs, and GLSL shaders in pure WebGL 2.0.',
-  canonicalUrl: 'https://aetherfolio.vercel.app/journal/webgl-fluid-dynamics-at-60fps',
+  canonicalUrl: 'https://aetherfolio.pages.dev/journal/webgl-fluid-dynamics-at-60fps',
   ogType: 'article',
-  ogImage: 'https://aetherfolio.vercel.app/assets/og/og-webgl.png',
+  ogImage: 'https://aetherfolio.pages.dev/assets/og/og-webgl.png',
   jsonLd: article1JsonLd,
   bodyContent: article1Content
 });
@@ -1574,17 +1574,17 @@ const article2JsonLd = {
   "@graph": [
     {
       "@type": "TechArticle",
-      "@id": "https://aetherfolio.vercel.app/journal/zero-bloat-frontend-architecture#article",
+      "@id": "https://aetherfolio.pages.dev/journal/zero-bloat-frontend-architecture#article",
       "headline": "Zero-Bloat Architecture: Building High-Scale Next.js Experiences Without Template Fatigue",
       "description": "How to architect high-scale Next.js web applications with React Server Components, minimal client-side JavaScript, and sub-second First Contentful Paint.",
-      "author": {"@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.vercel.app"},
+      "author": {"@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.pages.dev"},
       "publisher": {
         "@type": "Organization",
         "name": "Aetherfolio Studio",
-        "url": "https://aetherfolio.vercel.app/"
+        "url": "https://aetherfolio.pages.dev/"
       },
-      "url": "https://aetherfolio.vercel.app/journal/zero-bloat-frontend-architecture",
-      "image": "https://aetherfolio.vercel.app/assets/og/og-nextjs.png",
+      "url": "https://aetherfolio.pages.dev/journal/zero-bloat-frontend-architecture",
+      "image": "https://aetherfolio.pages.dev/assets/og/og-nextjs.png",
       "datePublished": "2026-08-20",
       "dateModified": "2026-08-30"
     },
@@ -1711,9 +1711,9 @@ assemblePage({
   activeRoute: '/journal',
   title: 'Zero-Bloat Next.js Architecture: RSC, Bundle Optimization & Core Web Vitals — Aetherfolio',
   description: 'How to build high-scale Next.js web applications with React Server Components, minimal client-side JavaScript, and sub-second First Contentful Paint.',
-  canonicalUrl: 'https://aetherfolio.vercel.app/journal/zero-bloat-frontend-architecture',
+  canonicalUrl: 'https://aetherfolio.pages.dev/journal/zero-bloat-frontend-architecture',
   ogType: 'article',
-  ogImage: 'https://aetherfolio.vercel.app/assets/og/og-nextjs.png',
+  ogImage: 'https://aetherfolio.pages.dev/assets/og/og-nextjs.png',
   jsonLd: article2JsonLd,
   bodyContent: article2Content
 });
@@ -1742,17 +1742,17 @@ const article3JsonLd = {
   "@graph": [
     {
       "@type": "TechArticle",
-      "@id": "https://aetherfolio.vercel.app/journal/eliminating-layout-thrashing-gpu#article",
+      "@id": "https://aetherfolio.pages.dev/journal/eliminating-layout-thrashing-gpu#article",
       "headline": "Hardware Acceleration: Eliminating Layout Thrashing on Modern Browsers",
       "description": "A practical guide to browser rendering pipelines, avoiding forced synchronous reflows, and utilizing GPU layer promotion for butter-smooth 60–120 FPS web animations.",
-      "author": {"@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.vercel.app"},
+      "author": {"@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.pages.dev"},
       "publisher": {
         "@type": "Organization",
         "name": "Aetherfolio Studio",
-        "url": "https://aetherfolio.vercel.app/"
+        "url": "https://aetherfolio.pages.dev/"
       },
-      "url": "https://aetherfolio.vercel.app/journal/eliminating-layout-thrashing-gpu",
-      "image": "https://aetherfolio.vercel.app/assets/og/og-layout.png",
+      "url": "https://aetherfolio.pages.dev/journal/eliminating-layout-thrashing-gpu",
+      "image": "https://aetherfolio.pages.dev/assets/og/og-layout.png",
       "datePublished": "2026-08-25",
       "dateModified": "2026-08-30"
     },
@@ -1889,9 +1889,9 @@ assemblePage({
   activeRoute: '/journal',
   title: 'Eliminating Layout Thrashing & GPU Compositing: Browser Render Pipeline Guide — Aetherfolio',
   description: 'How to eliminate DOM reflow traps and leverage GPU composite layers for 60–120 FPS web animations.',
-  canonicalUrl: 'https://aetherfolio.vercel.app/journal/eliminating-layout-thrashing-gpu',
+  canonicalUrl: 'https://aetherfolio.pages.dev/journal/eliminating-layout-thrashing-gpu',
   ogType: 'article',
-  ogImage: 'https://aetherfolio.vercel.app/assets/og/og-layout.png',
+  ogImage: 'https://aetherfolio.pages.dev/assets/og/og-layout.png',
   jsonLd: article3JsonLd,
   bodyContent: article3Content
 });
@@ -1928,14 +1928,14 @@ const contactJsonLd = {
   "@graph": [
     {
       "@type": "ContactPage",
-      "@id": "https://aetherfolio.vercel.app/contact#page",
+      "@id": "https://aetherfolio.pages.dev/contact#page",
       "name": "Start a Project — Aetherfolio Studio",
       "description": "Initiate a project inquiry with Aetherfolio Studio. Get a direct architectural review and timeline quote within 24 hours.",
-      "url": "https://aetherfolio.vercel.app/contact",
+      "url": "https://aetherfolio.pages.dev/contact",
       "publisher": {
         "@type": "Organization",
         "name": "Aetherfolio Studio",
-        "url": "https://aetherfolio.vercel.app/"
+        "url": "https://aetherfolio.pages.dev/"
       }
     },
     buildFaqSchema(contactFaqItems)
@@ -2142,8 +2142,8 @@ assemblePage({
   activeRoute: '/contact',
   title: 'Start a Project — Aetherfolio Studio',
   description: 'Initiate a project inquiry with Aetherfolio. Get a direct architectural review and timeline quote within 24 hours.',
-  canonicalUrl: 'https://aetherfolio.vercel.app/contact',
-  ogImage: 'https://aetherfolio.vercel.app/assets/og/og-services.png',
+  canonicalUrl: 'https://aetherfolio.pages.dev/contact',
+  ogImage: 'https://aetherfolio.pages.dev/assets/og/og-services.png',
   jsonLd: contactJsonLd,
   bodyContent: contactContent
 });
@@ -2157,8 +2157,8 @@ assemblePage({
   activeRoute: '',
   title: '404 — Page Not Found | Aetherfolio Studio',
   description: 'The requested route does not exist in the Aetherfolio directory.',
-  canonicalUrl: 'https://aetherfolio.vercel.app/404',
-  ogImage: 'https://aetherfolio.vercel.app/assets/og/og-home.png',
+  canonicalUrl: 'https://aetherfolio.pages.dev/404',
+  ogImage: 'https://aetherfolio.pages.dev/assets/og/og-home.png',
   bodyContent: `
 <section class="min-h-[60vh] flex flex-col items-center justify-center text-center px-6 py-32">
   <span class="font-label-caps text-xs text-primary uppercase tracking-[0.25em] font-semibold mb-4">Error 404</span>
@@ -2178,8 +2178,8 @@ assemblePage({
   activeRoute: '/tos',
   title: 'Terms of Service — Aetherfolio Studio',
   description: 'Terms of service and engineering engagement agreements for Aetherfolio Studio.',
-  canonicalUrl: 'https://aetherfolio.vercel.app/tos',
-  ogImage: 'https://aetherfolio.vercel.app/assets/og/og-home.png',
+  canonicalUrl: 'https://aetherfolio.pages.dev/tos',
+  ogImage: 'https://aetherfolio.pages.dev/assets/og/og-home.png',
   bodyContent: `
 <article class="w-full max-w-3xl mx-auto px-6 py-24">
   <nav class="flex items-center gap-2 text-xs font-label-caps text-on-surface-variant mb-8">
@@ -2216,17 +2216,17 @@ const nextjsDevBreadcrumb = {
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://aetherfolio.vercel.app/" },
-        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://aetherfolio.vercel.app/services" },
-        { "@type": "ListItem", "position": 3, "name": "Next.js Development", "item": "https://aetherfolio.vercel.app/services/nextjs-development" }
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://aetherfolio.pages.dev/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://aetherfolio.pages.dev/services" },
+        { "@type": "ListItem", "position": 3, "name": "Next.js Development", "item": "https://aetherfolio.pages.dev/services/nextjs-development" }
       ]
     },
     {
       "@type": "Service",
-      "@id": "https://aetherfolio.vercel.app/services/nextjs-development#service",
+      "@id": "https://aetherfolio.pages.dev/services/nextjs-development#service",
       "name": "Custom Next.js Development",
-      "provider": { "@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.vercel.app/" },
-      "url": "https://aetherfolio.vercel.app/services/nextjs-development",
+      "provider": { "@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.pages.dev/" },
+      "url": "https://aetherfolio.pages.dev/services/nextjs-development",
       "description": "Bespoke Next.js 15 applications with React Server Components, edge-optimized deployments, TypeScript, and zero-bloat frontend architecture."
     },
     {
@@ -2444,8 +2444,8 @@ assemblePage({
   activeRoute: '/services',
   title: 'Custom Next.js Development Services — Aetherfolio Studio',
   description: 'Bespoke Next.js 15 development: SaaS platforms, marketing sites, App Router migration, and performance optimization by Aetherfolio at Aetherfolio. Zero templates, full TypeScript, Lighthouse Performance — 100/100 Target.',
-  canonicalUrl: 'https://aetherfolio.vercel.app/services/nextjs-development',
-  ogImage: 'https://aetherfolio.vercel.app/assets/og/og-nextjs.png',
+  canonicalUrl: 'https://aetherfolio.pages.dev/services/nextjs-development',
+  ogImage: 'https://aetherfolio.pages.dev/assets/og/og-nextjs.png',
   jsonLd: nextjsDevBreadcrumb,
   bodyContent: nextjsDevContent
 });
@@ -2461,17 +2461,17 @@ const webglDevBreadcrumb = {
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://aetherfolio.vercel.app/" },
-        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://aetherfolio.vercel.app/services" },
-        { "@type": "ListItem", "position": 3, "name": "WebGL Development", "item": "https://aetherfolio.vercel.app/services/webgl-development" }
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://aetherfolio.pages.dev/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://aetherfolio.pages.dev/services" },
+        { "@type": "ListItem", "position": 3, "name": "WebGL Development", "item": "https://aetherfolio.pages.dev/services/webgl-development" }
       ]
     },
     {
       "@type": "Service",
-      "@id": "https://aetherfolio.vercel.app/services/webgl-development#service",
+      "@id": "https://aetherfolio.pages.dev/services/webgl-development#service",
       "name": "WebGL & Three.js Development",
-      "provider": { "@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.vercel.app/" },
-      "url": "https://aetherfolio.vercel.app/services/webgl-development",
+      "provider": { "@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.pages.dev/" },
+      "url": "https://aetherfolio.pages.dev/services/webgl-development",
       "description": "Custom WebGL 2.0 and Three.js interfaces including GLSL fragment shaders, Navier-Stokes fluid simulations, and real-time 3D brand experiences at 60FPS."
     },
     {
@@ -2658,8 +2658,8 @@ assemblePage({
   activeRoute: '/services',
   title: 'WebGL & Three.js Development Services — Aetherfolio Studio',
   description: 'Custom WebGL 2.0 and Three.js development: GLSL shaders, Navier-Stokes fluid simulations, 3D brand experiences, and GPU particle systems at 60FPS. Engineered by Aetherfolio at Aetherfolio.',
-  canonicalUrl: 'https://aetherfolio.vercel.app/services/webgl-development',
-  ogImage: 'https://aetherfolio.vercel.app/assets/og/og-webgl.png',
+  canonicalUrl: 'https://aetherfolio.pages.dev/services/webgl-development',
+  ogImage: 'https://aetherfolio.pages.dev/assets/og/og-webgl.png',
   jsonLd: webglDevBreadcrumb,
   bodyContent: webglDevContent
 });

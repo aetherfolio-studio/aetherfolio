@@ -2,7 +2,7 @@
 
 > High-performance digital architecture, bespoke Next.js web applications, and interactive 3D WebGL interfaces engineered from scratch. Founded by **Aetherfolio**.
 
-[![Live Production](https://img.shields.io/badge/Production-aetherfolio.vercel.app-001428?style=flat-square&logo=vercel)](https://aetherfolio.vercel.app/)
+[![Live Production](https://img.shields.io/badge/Production-aetherfolio.pages.dev-001428?style=flat-square&logo=vercel)](https://aetherfolio.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/aetherhq-undefined-6ab93642a/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-ED6A50?style=flat-square)](LICENSE)
 [![Next.js 15](https://img.shields.io/badge/Framework-Next.js%2015-white?style=flat-square&logo=next.js)](https://nextjs.org/)
@@ -14,21 +14,21 @@
 
 Explore the live platform, interactive shaders, and technical case studies:
 
-* **[Aetherfolio Studio — Official Homepage](https://aetherfolio.vercel.app/)**  
+* **[Aetherfolio Studio — Official Homepage](https://aetherfolio.pages.dev/)**  
   *Dynamic kinetic ribbon sculpture, fluid physics, and core commercial monograph.*
-* **[Selected Work & Production Portfolio](https://aetherfolio.vercel.app/work)**  
+* **[Selected Work & Production Portfolio](https://aetherfolio.pages.dev/work)**  
   *Deep-dive production case studies, custom shader architectures, and deployed client applications.*
-* **[Engineering Capabilities & Services](https://aetherfolio.vercel.app/services)**  
+* **[Engineering Capabilities & Services](https://aetherfolio.pages.dev/services)**  
   *Full-stack Next.js architecture, interactive 3D WebGL interfaces, performance optimization, and creative development.*
-* **[Studio Philosophy & Architecture](https://aetherfolio.vercel.app/about)**  
+* **[Studio Philosophy & Architecture](https://aetherfolio.pages.dev/about)**  
   *Independent practice background, engineering principles, and core technical standards.*
-* **[Technical Journal & Articles](https://aetherfolio.vercel.app/journal)**  
+* **[Technical Journal & Articles](https://aetherfolio.pages.dev/journal)**  
   *Articles on WebGL performance, sub-frame animation budgets, and modern frontend architecture.*
-* **[Commission & Inquiry Portal](https://aetherfolio.vercel.app/contact)**  
+* **[Commission & Inquiry Portal](https://aetherfolio.pages.dev/contact)**  
   *Direct client onboarding, scoped engagement details, and contact channel.*
-* **[Synapse OS — 60FPS Product Motion Film](https://aetherfolio.vercel.app/film.html)**  
+* **[Synapse OS — 60FPS Product Motion Film](https://aetherfolio.pages.dev/film.html)**  
   *Interactive 60 FPS motion graphics launch film showcasing spatial telemetry and edge cluster topologies.*
-* **[Featured Case Study: Kairo Platform](https://aetherfolio.vercel.app/work/kairo)**  
+* **[Featured Case Study: Kairo Platform](https://aetherfolio.pages.dev/work/kairo)**  
   *Complete architectural breakdown of Kairo — low-latency data rendering and bespoke user experience.*
 
 ---
@@ -59,6 +59,6 @@ Aetherfolio is engineered with strict technical performance benchmarks:
 Aetherfolio is currently accepting a limited number of select digital commissions and technical partnerships.
 
 - **Founder & Creative Lead:** Aetherfolio
-- **Official Website:** [aetherfolio.vercel.app](https://aetherfolio.vercel.app/)
-- **Direct Inquiry:** [aetherfolio.vercel.app/contact](https://aetherfolio.vercel.app/contact)
+- **Official Website:** [aetherfolio.pages.dev](https://aetherfolio.pages.dev/)
+- **Direct Inquiry:** [aetherfolio.pages.dev/contact](https://aetherfolio.pages.dev/contact)
 - **LinkedIn:** [https://www.linkedin.com/in/aetherhq-undefined-6ab93642a/](https://www.linkedin.com/in/aetherhq-undefined-6ab93642a/)

@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aetherfolio.vercel.app/sitemap.xml
+Sitemap: https://aetherfolio.pages.dev/sitemap.xml
 

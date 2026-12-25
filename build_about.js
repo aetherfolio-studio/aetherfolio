@@ -5,13 +5,13 @@ const homepageJsonLd = {
   "@graph": [
     {
       "@type": "ProfessionalService",
-      "@id": "https://aetherfolio.vercel.app/#studio",
+      "@id": "https://aetherfolio.pages.dev/#studio",
       "name": "Aetherfolio Studio",
-      "url": "https://aetherfolio.vercel.app/",
-      "logo": "https://aetherfolio.vercel.app/logo.png",
-      "image": "https://aetherfolio.vercel.app/assets/og/og-home.png",
+      "url": "https://aetherfolio.pages.dev/",
+      "logo": "https://aetherfolio.pages.dev/logo.png",
+      "image": "https://aetherfolio.pages.dev/assets/og/og-home.png",
       "description": "Independent creative engineering studio specializing in bespoke Next.js platforms, interactive 3D WebGL interfaces, and high-performance frontend architecture for startups and ambitious brands.",
-      "founder": {"@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.vercel.app"},
+      "founder": {"@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.pages.dev"},
       "areaServed": "Worldwide",
       "priceRange": "$1,500 - $15,000+",
       "knowsAbout": [
@@ -26,11 +26,11 @@ const homepageJsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://aetherfolio.vercel.app/#website",
-      "url": "https://aetherfolio.vercel.app/",
+      "@id": "https://aetherfolio.pages.dev/#website",
+      "url": "https://aetherfolio.pages.dev/",
       "name": "Aetherfolio Studio",
       "publisher": {
-        "@id": "https://aetherfolio.vercel.app/#studio"
+        "@id": "https://aetherfolio.pages.dev/#studio"
       }
     }
   ]
@@ -759,8 +759,8 @@ assemblePage({
   activeRoute: '/',
   title: 'Aetherfolio — Bespoke Next.js & WebGL Engineering Studio for Startups',
   description: 'Independent creative engineering studio founded by Aetherfolio. I build premium, high-converting Next.js websites and custom WebGL systems for startups and ambitious brands.',
-  canonicalUrl: 'https://aetherfolio.vercel.app/',
-  ogImage: 'https://aetherfolio.vercel.app/assets/og/og-home.png',
+  canonicalUrl: 'https://aetherfolio.pages.dev/',
+  ogImage: 'https://aetherfolio.pages.dev/assets/og/og-home.png',
   jsonLd: homepageJsonLd,
   bodyContent: homepageContent
 });
