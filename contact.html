@@ -14,14 +14,14 @@
   <meta property="og:url" content="https://aetherfolio.vercel.app/contact"/>
   <meta property="og:title" content="Start a Project — Next.js & WebGL Studio | Aetherfolio"/>
   <meta property="og:description" content="Initiate a project inquiry with Aetherfolio Studio. Receive a project review, timeline estimate, and engineering proposal within 24 hours."/>
-  <meta property="og:image" content="https://aetherfolio.vercel.app/assets/og/og-services.png"/>
+  <meta property="og:image" content="https://aetherfolio.vercel.app/assets/og/og-services.png?v=2"/>
   <meta property="og:site_name" content="Aetherfolio"/>
   
   <!-- Twitter / X Cards -->
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:title" content="Start a Project — Next.js & WebGL Studio | Aetherfolio"/>
   <meta name="twitter:description" content="Initiate a project inquiry with Aetherfolio Studio. Receive a project review, timeline estimate, and engineering proposal within 24 hours."/>
-  <meta name="twitter:image" content="https://aetherfolio.vercel.app/assets/og/og-services.png"/>
+  <meta name="twitter:image" content="https://aetherfolio.vercel.app/assets/og/og-services.png?v=2"/>
   
   <!-- PWA & Favicons -->
   <!-- High-Resolution Browser Tab Strip Favicons -->
@@ -48,7 +48,7 @@
   
   <!-- Compiled Production Stylesheet (Zero Runtime JS Dependencies) -->
   <link rel="stylesheet" href="/css/main.css?v=20260915_1"/>
-  <link rel="stylesheet" href="/css/polish.css?v=3"/>
+  <link rel="stylesheet" href="/css/polish.css?v=5"/>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -143,6 +143,9 @@
     window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
   </script>
   <script defer src="/_vercel/speed-insights/script.js"></script>
+<!-- hide animated text before first paint, so it never flashes -->
+<style>html.blur-pre :is(main,body>section) :is(h1,h2,h3,p,li):not(details *,form *),html.blur-pre footer :is(h2,p){opacity:0}</style>
+<script>if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('blur-pre');setTimeout(function(){document.documentElement.classList.remove('blur-pre')},4000)}</script>
 </head>
 <body class="bg-background font-body-md text-on-surface selection:bg-primary/30 relative" id="mainBody">
   <div class="fixed inset-0 mouse-gradient pointer-events-none -z-10"></div>
@@ -605,7 +608,8 @@
   <script src="/config.js?v=20260830_v2" defer></script>
   
   <script src="/js/app.js?v=20261002_copy" defer></script>
-<script src="/js/blur.js?v=2" defer></script>
+<script src="/js/blur.js?v=4" defer></script>
 <script src="/js/motion.js?v=1" defer></script>
+<script src="/js/decor.js?v=1" defer></script>
 </body>
 </html>

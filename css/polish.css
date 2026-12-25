@@ -20,8 +20,8 @@ p{text-wrap:pretty}
 a:focus-visible,button:focus-visible{outline:2px solid #ffb4a1;outline-offset:3px}
 /* blur-in text */
 .blur-wait{opacity:0}
-.blur-in{animation:blurIn .8s cubic-bezier(.2,.7,.2,1) both}
-@keyframes blurIn{from{opacity:0;filter:blur(10px);transform:translateY(10px)}to{opacity:1;filter:blur(0);transform:none}}
+.blur-in{animation:blurIn 1.8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes blurIn{from{opacity:0;filter:blur(14px);transform:translateY(14px)}to{opacity:1;filter:blur(0);transform:none}}
 /* extra motion */
 .scroll-bar{position:fixed;left:0;top:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#ffb4a1,#ffd9a0);z-index:100;pointer-events:none}
 .fx-card{background-image:radial-gradient(320px circle at var(--mx,-400px) var(--my,-400px),rgba(255,180,161,.10),transparent 70%);transition:translate .35s ease,box-shadow .35s ease,border-color .35s ease}
@@ -35,3 +35,46 @@ a:focus-visible,button:focus-visible{outline:2px solid #ffb4a1;outline-offset:3p
 }
 @keyframes pageOut{to{opacity:0;filter:blur(6px)}}
 @keyframes pageIn{from{opacity:0;filter:blur(6px)}}
+/* page decorations */
+main{position:relative}
+.decor{position:absolute;left:0;right:0;top:0;height:680px;overflow:hidden;pointer-events:none;z-index:-1;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.decor i{position:absolute}
+.d-dot{width:2px;height:2px;border-radius:50%;background:#fff;opacity:.35}
+.d-spark{width:11px;height:11px;background:var(--accent);opacity:.7;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%)}
+.d-moon{position:absolute;right:7%;top:96px;width:92px;height:92px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffe9c2,#f4a65a 70%,#d9774a);box-shadow:0 0 60px 14px rgba(244,166,90,.22);opacity:.85}
+.d-orbit{position:absolute;left:-90px;top:120px;width:380px;height:380px;fill:none;stroke:var(--accent);stroke-width:.6;opacity:.28}
+.d-orbit .d-planet{fill:var(--accent);stroke:none}
+.d-hills{position:absolute;left:0;bottom:60px;width:100%;height:130px;fill:var(--accent);opacity:.07}
+.d-win{position:absolute;width:170px;height:118px;border:1px solid rgba(255,217,160,.28);border-radius:14px;background:rgba(255,255,255,.025);padding:30px 14px 0}
+.d-win:before{content:"";position:absolute;left:12px;top:11px;width:6px;height:6px;border-radius:50%;background:#ffb4a1;box-shadow:11px 0 #ffd9a0,22px 0 #5dd9d0}
+.d-win b,.d-win em{display:block;height:6px;border-radius:4px;background:rgba(255,255,255,.1);margin-bottom:9px}
+.d-win b{width:60%;height:10px;background:rgba(255,180,161,.3)}
+.d-win em:last-child{width:45%}
+.d-w1{left:5%;top:150px;rotate:-8deg}.d-w2{right:6%;top:250px;rotate:7deg}.d-w3{left:12%;top:360px;rotate:5deg;scale:.75}.d-w4{right:16%;top:80px;rotate:-5deg;scale:.6}
+@media (max-width:1023px){.d-win,.d-orbit{display:none}.d-moon{width:48px;height:48px;right:16px;top:72px;opacity:.6}}
+@media (prefers-reduced-motion:no-preference){
+  .d-dot,.d-spark{animation:twinkle 4s ease-in-out infinite}
+  .d-moon,.d-win{animation:float 7s ease-in-out infinite}
+  .d-w2,.d-w4{animation-delay:-3.5s}
+  .d-orbit{animation:spin 60s linear infinite}
+}
+@keyframes twinkle{50%{opacity:.08;scale:.6}}
+@keyframes float{50%{translate:0 -14px}}
+@keyframes spin{to{rotate:360deg}}
+/* bigger text */
+.text-\[10px\],.text-\[11px\],main .text-xs,body>section .text-xs,footer .text-xs{font-size:13px!important;line-height:1.55!important}
+.text-\[13px\]{font-size:15px!important}
+.text-\[14px\],main .text-sm,body>section .text-sm,footer .text-sm{font-size:16px!important;line-height:1.65!important}
+main .text-base,body>section .text-base{font-size:17.5px!important;line-height:1.65!important}
+main input,main textarea,main select{font-size:16px!important}
+@media (min-width:640px){main .sm\:text-base{font-size:18px!important}main .sm\:text-xl{font-size:21px!important}}
+/* phone layout */
+@media (max-width:639px){
+  html,body{overflow-x:hidden}
+  main p,main li,body>section p{font-size:16px!important;line-height:1.65!important}
+  .text-\[10px\],.text-\[11px\],main .text-xs{letter-spacing:.06em!important}
+  main a[class*="rounded-full"],main button[type="submit"]{min-height:50px;font-size:13px!important}
+  main .grid-cols-2,main .grid-cols-4{grid-template-columns:1fr!important}
+  footer a{min-height:40px;display:inline-flex;align-items:center}
+  .decor{height:520px}
+}
