@@ -48,7 +48,7 @@
   
   <!-- Compiled Production Stylesheet (Zero Runtime JS Dependencies) -->
   <link rel="stylesheet" href="/css/main.css?v=20260915_1"/>
-  <link rel="stylesheet" href="/css/polish.css?v=1"/>
+  <link rel="stylesheet" href="/css/polish.css?v=2"/>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -56,7 +56,7 @@
     {
       "@type": "TechArticle",
       "@id": "https://aetherfolio.vercel.app/journal/zero-bloat-frontend-architecture#article",
-      "headline": "Zero-Bloat Architecture: Building High-Scale Next.js Experiences Without Template Fatigue",
+      "headline": "Light Next.js Sites: Fast Pages Without Templates",
       "description": "How to architect high-scale Next.js web applications with React Server Components, minimal client-side JavaScript, and sub-second First Contentful Paint.",
       "author": {"@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.vercel.app"},
       "publisher": {
@@ -74,26 +74,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How do React Server Components (RSC) reduce client-side JavaScript bundles?",
+          "name": "How do React Server Components cut down JavaScript?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Server Components render entirely on the server or edge runtime and stream lightweight HTML and serialized JSON to the browser. The underlying component code and dependencies (e.g., Markdown parsers, date formatters) are never shipped to the client."
+            "text": "They run on the server and send ready-made page content, so their code never reaches your browser."
           }
         },
         {
           "@type": "Question",
-          "name": "When should a component use the 'use client' directive in Next.js?",
+          "name": "When should a part use 'use client' in Next.js?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Only leaf components that require active client interactivity—such as event listeners (onClick, onChange), React state (useState, useReducer), browser APIs (window, localStorage), or WebGL canvas controllers—should be designated as client islands."
+            "text": "Only when it must react to you: clicks, typing, saved data in the browser, or 3D scenes."
           }
         },
         {
           "@type": "Question",
-          "name": "How does zero-bloat architecture impact search engine rankings and Core Web Vitals?",
+          "name": "How does less code help Google ranking?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Minimal client JavaScript eliminates main-thread CPU blocking, delivering sub-600ms First Contentful Paint (FCP) and near-zero Interaction to Next Paint (INP), which directly improves Google Search crawl efficiency and ranking signals."
+            "text": "Less JavaScript means pages show and respond faster, which helps Google rank them."
           }
         }
       ]
@@ -233,64 +233,64 @@
       <span class="font-label-caps text-xs text-on-surface-variant tracking-widest">10 min read</span>
     </div>
     <h1 class="font-display-xl text-[40px] sm:text-[56px] text-on-surface font-light tracking-tight leading-[0.96] mb-6">
-      Zero-Bloat Architecture: Building High-Scale Next.js Experiences Without Template Fatigue
+      Light Next.js Sites: Fast Pages Without Templates
     </h1>
     <p class="font-body-md text-base sm:text-lg text-on-surface-variant font-light leading-relaxed">
-      Why avoiding pre-built templates and massive component libraries creates faster websites, cleaner maintenance, and authentic brand equity.
+      Why skipping ready-made templates makes sites faster, easier to fix, and more like your brand.
     </p>
   </header>
 
   <div class="flex flex-col gap-10 font-body-md text-on-surface-variant font-light text-base sm:text-lg leading-relaxed">
     
     <section class="flex flex-col gap-4">
-      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">1. The Crisis of Modern Frontend Bloat</h2>
+      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">1. The Problem: Heavy Websites</h2>
       <p>
-        In the rush to deliver rapid MVPs, frontend engineering has increasingly embraced monolithic component suites and multi-megabyte npm dependencies. While this speed allows quick scaffolding, it introduces severe architectural liabilities:
+        To build fast, many teams add huge ready-made packages. It's quick at first, but causes problems:
       </p>
       <ul class="flex flex-col gap-2 pl-4 border-l border-white/10 text-sm sm:text-base">
-        <li><strong>Hydration Overhead:</strong> The client browser must download, parse, and execute megabytes of JavaScript before simple navigation links become interactive.</li>
-        <li><strong>Visual Homogenization:</strong> Products built on generic component kits end up sharing identical border radii, spacing scales, and cookie-cutter layouts, eroding brand distinctiveness.</li>
-        <li><strong>Maintenance Entanglement:</strong> Deep dependency trees create vulnerability alerts and breaking upgrade cycles with every framework major version.</li>
+        <li><strong>Hydration Overhead:</strong> The browser has to download and run lots of code before even a link works.</li>
+        <li><strong>Visual Homogenization:</strong> Sites made from the same kit all look alike, so your brand doesn't stand out.</li>
+        <li><strong>Hard Upkeep:</strong> Lots of add-ons mean safety warnings and breaking updates.</li>
       </ul>
     </section>
 
     <section class="flex flex-col gap-4">
-      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">2. The Three Pillars of Zero-Bloat Engineering</h2>
+      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">2. Our Three Rules for Light Sites</h2>
       <p>
-        At Aetherfolio, our Next.js architecture is governed by three non-negotiable principles:
+        At Aetherfolio we follow three firm rules:
       </p>
       
       <div class="p-6 rounded-2xl bg-surface-container/50 border border-white/[0.06] flex flex-col gap-4">
         <div>
-          <span class="font-label-caps text-xs text-primary uppercase tracking-widest font-semibold block mb-1">I. Server-First by Default</span>
-          <p class="text-sm font-light text-on-surface-variant">Every route, layout, and document structure is rendered statically or on edge servers via React Server Components (RSC). Zero JavaScript is shipped to the client for layout, header, footer, or static editorial sections.</p>
+          <span class="font-label-caps text-xs text-primary uppercase tracking-widest font-semibold block mb-1">I. Build on the Server First</span>
+          <p class="text-sm font-light text-on-surface-variant">Pages are built on the server, so no JavaScript is sent for headers, footers or plain text.</p>
         </div>
         <div>
-          <span class="font-label-caps text-xs text-secondary uppercase tracking-widest font-semibold block mb-1">II. Client Islands Only for Active State</span>
-          <p class="text-sm font-light text-on-surface-variant">Client-side hydration (<code class="font-mono text-xs text-secondary">'use client'</code>) is strictly restricted to active interactive leaf nodes (e.g. WebGL canvas controllers, telemetry charts, and filter toggles).</p>
+          <span class="font-label-caps text-xs text-secondary uppercase tracking-widest font-semibold block mb-1">II. JavaScript Only Where Needed</span>
+          <p class="text-sm font-light text-on-surface-variant">Client-side hydration (<code class="font-mono text-xs text-secondary">'use client'</code>) is used only on parts you can click or play with, like 3D scenes, charts and filters.</p>
         </div>
         <div>
-          <span class="font-label-caps text-xs text-tertiary uppercase tracking-widest font-semibold block mb-1">III. CSS-Driven Transitions Over JS Animation Libraries</span>
-          <p class="text-sm font-light text-on-surface-variant">Instead of importing 40KB+ JavaScript physics packages for basic hover states and fades, visual motion is authored using native CSS transitions and GPU compositing layers.</p>
+          <span class="font-label-caps text-xs text-tertiary uppercase tracking-widest font-semibold block mb-1">III. CSS Animation Before JavaScript</span>
+          <p class="text-sm font-light text-on-surface-variant">We don't add big animation packages for simple hovers and fades. Plain CSS does it.</p>
         </div>
       </div>
     </section>
 
     <section class="flex flex-col gap-4">
       <ul class="flex flex-col gap-2 pl-4 border-l border-white/10 text-sm sm:text-base">
-        <li><strong>74% Reduction in Initial Bundle Payload</strong> compared to typical enterprise admin templates.</li>
-        <li><strong>Lighthouse Performance — 100/100 Target Score</strong> on mobile edge emulation.</li>
-        <li><strong>Under 600ms First Contentful Paint (FCP)</strong> across global edge nodes.</li>
+        <li><strong>74% Less Code on First Load</strong> compared to typical admin templates.</li>
+        <li><strong>Speed Score Target: 100/100</strong> in mobile tests.</li>
+        <li><strong>First content shows in under 600ms</strong> around the world.</li>
       </ul>
     </section>
 
     <section class="flex flex-col gap-4">
-      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">4. Conclusion &amp; Next Steps</h2>
+      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">4. Wrap-Up</h2>
       <p>
-        Zero-bloat architecture is not about deprivation; it is about intentionality. By choosing craftsmanship over copy-paste templates, digital products load instantaneously, rank better on search engines, and deliver an unmistakable sense of quality to users.
+        Light sites aren't about having less. They're about choosing with care. They load fast, do better on Google and feel high quality.
       </p>
       <p>
-        Learn how we build scalable full-stack applications on our <a href="/services" class="text-primary hover:underline font-medium">Capabilities &amp; Services page</a> or <a href="/contact" class="text-secondary hover:underline font-medium">start a project discussion</a>.
+        Learn how we build bigger web apps on our <a href="/services" class="text-primary hover:underline font-medium">Services page</a> or <a href="/contact" class="text-secondary hover:underline font-medium">start a project chat</a>.
       </p>
     </section>
 
@@ -299,44 +299,44 @@
   <!-- In-Article FAQ Section -->
   <div class="mt-16 pt-10 border-t border-white/[0.06]">
     <div class="flex flex-col gap-2 mb-8">
-      <span class="font-label-caps text-xs text-secondary uppercase tracking-widest font-semibold">Common Technical Questions</span>
-      <h3 class="font-display-xl text-2xl text-on-surface font-light">Next.js &amp; Architecture FAQ</h3>
+      <span class="font-label-caps text-xs text-secondary uppercase tracking-widest font-semibold">Common Questions</span>
+      <h3 class="font-display-xl text-2xl text-on-surface font-light">Next.js Questions</h3>
     </div>
     <div class="flex flex-col divide-y divide-white/[0.08] border-y border-white/[0.08]">
       
         <details class="faq-item group py-5 cursor-pointer select-none transition-all">
           <summary class="flex items-center justify-between text-left gap-4 font-display-xl text-lg sm:text-xl text-on-surface group-hover:text-secondary transition-colors list-none focus-visible:outline-none">
-            <span>How do React Server Components (RSC) reduce client-side JavaScript bundles?</span>
+            <span>How do React Server Components cut down JavaScript?</span>
             <span class="w-7 h-7 rounded-full bg-surface-container-high/60 border border-white/10 flex items-center justify-center text-secondary shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">
               <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
             </span>
           </summary>
           <div class="pt-3 pb-1 font-body-md text-sm text-on-surface-variant font-light leading-relaxed">
-            Server Components render entirely on the server or edge runtime and stream lightweight HTML and serialized JSON to the browser. The underlying component code and dependencies (e.g., Markdown parsers, date formatters) are never shipped to the client.
+            They run on the server and send ready-made page content, so their code never reaches your browser.
           </div>
         </details>
       
         <details class="faq-item group py-5 cursor-pointer select-none transition-all">
           <summary class="flex items-center justify-between text-left gap-4 font-display-xl text-lg sm:text-xl text-on-surface group-hover:text-secondary transition-colors list-none focus-visible:outline-none">
-            <span>When should a component use the 'use client' directive in Next.js?</span>
+            <span>When should a part use 'use client' in Next.js?</span>
             <span class="w-7 h-7 rounded-full bg-surface-container-high/60 border border-white/10 flex items-center justify-center text-secondary shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">
               <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
             </span>
           </summary>
           <div class="pt-3 pb-1 font-body-md text-sm text-on-surface-variant font-light leading-relaxed">
-            Only leaf components that require active client interactivity—such as event listeners (onClick, onChange), React state (useState, useReducer), browser APIs (window, localStorage), or WebGL canvas controllers—should be designated as client islands.
+            Only when it must react to you: clicks, typing, saved data in the browser, or 3D scenes.
           </div>
         </details>
       
         <details class="faq-item group py-5 cursor-pointer select-none transition-all">
           <summary class="flex items-center justify-between text-left gap-4 font-display-xl text-lg sm:text-xl text-on-surface group-hover:text-secondary transition-colors list-none focus-visible:outline-none">
-            <span>How does zero-bloat architecture impact search engine rankings and Core Web Vitals?</span>
+            <span>How does less code help Google ranking?</span>
             <span class="w-7 h-7 rounded-full bg-surface-container-high/60 border border-white/10 flex items-center justify-center text-secondary shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">
               <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
             </span>
           </summary>
           <div class="pt-3 pb-1 font-body-md text-sm text-on-surface-variant font-light leading-relaxed">
-            Minimal client JavaScript eliminates main-thread CPU blocking, delivering sub-600ms First Contentful Paint (FCP) and near-zero Interaction to Next Paint (INP), which directly improves Google Search crawl efficiency and ranking signals.
+            Less JavaScript means pages show and respond faster, which helps Google rank them.
           </div>
         </details>
       
@@ -378,7 +378,7 @@
           <img src="/assets/aetherfolio-brand-lockup.webp?v=6" alt="Aetherfolio" class="h-10 sm:h-11 w-auto object-contain drop-shadow-md" style="height: 42px; width: auto;" />
         </a>
         <p class="font-body-md text-sm text-on-surface-variant max-w-sm leading-relaxed font-light">
-          Independent creative engineering studio. Custom-coded React &amp; Next.js platforms, interactive 3D WebGL interfaces, and high-performance frontend architecture — zero bloat, pure craftsmanship.
+          A small, independent web studio. We build fast websites, web apps and 3D web pages with clean code.
         </p>
         <div class="inline-flex items-center gap-3 text-xs font-label-caps text-on-surface-variant/80">
           <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
@@ -440,5 +440,6 @@
   <script src="/config.js?v=20260830_v2" defer></script>
   
   <script src="/js/app.js?v=20260915_1" defer></script>
+<script src="/js/blur.js?v=1" defer></script>
 </body>
 </html>

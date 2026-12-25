@@ -48,7 +48,7 @@
   
   <!-- Compiled Production Stylesheet (Zero Runtime JS Dependencies) -->
   <link rel="stylesheet" href="/css/main.css?v=20260915_1"/>
-  <link rel="stylesheet" href="/css/polish.css?v=1"/>
+  <link rel="stylesheet" href="/css/polish.css?v=2"/>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -56,7 +56,7 @@
     {
       "@type": "TechArticle",
       "@id": "https://aetherfolio.vercel.app/journal/webgl-fluid-dynamics-at-60fps#article",
-      "headline": "Engineering 60FPS Fluid Dynamics & Shader Pipelines in Pure WebGL",
+      "headline": "Making Smooth Liquid Effects in Pure WebGL",
       "description": "A comprehensive guide on implementing a Navier-Stokes Eulerian fluid solver and GLSL liquid shaders in WebGL 2.0 with Ping-Pong Framebuffer Objects.",
       "author": {"@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.vercel.app"},
       "publisher": {
@@ -74,18 +74,18 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is the primary advantage of Eulerian fluid simulation over particle-based Lagrangian simulation in WebGL?",
+          "name": "Why use a grid instead of tiny dots for liquid?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Eulerian grids represent physical space as 2D floating-point texture cells, allowing the entire advection, divergence, and pressure Poisson loop to execute completely in parallel across GPU fragment shaders without CPU thread bottlenecks."
+            "text": "A grid is just an image, so the graphics chip can work on every square at the same time."
           }
         },
         {
           "@type": "Question",
-          "name": "Why are Double-Buffered Framebuffer Objects (FBOs) necessary in WebGL shaders?",
+          "name": "Why are two buffers needed?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "WebGL specifications prevent a fragment shader from reading from and rendering into the same texture memory simultaneously. Ping-pong double buffering swaps read and write render targets between successive simulation passes to avoid pipeline race conditions."
+            "text": "WebGL can't read and write the same image at once, so two images take turns."
           }
         },
         {
@@ -93,7 +93,7 @@
           "name": "How does grid downsampling preserve mobile device battery during fluid rendering?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Running the internal simulation pass at a lower resolution (e.g., 512×512) and upsampling during the final dye composite via bilinear hardware filtering saves up to 75% of GPU memory bandwidth while maintaining crisp visual fidelity."
+            "text": "dye colours are stretched smoothly to the screen, which saves up to 75% of graphics memory work and still looks sharp."
           }
         }
       ]
@@ -228,37 +228,37 @@
 
   <header class="mb-14">
     <div class="flex items-center gap-3 mb-4">
-      <span class="font-label-caps text-xs text-primary uppercase tracking-widest font-semibold">Graphics Engineering &amp; WebGL</span>
+      <span class="font-label-caps text-xs text-primary uppercase tracking-widest font-semibold">Graphics &amp; WebGL</span>
       <span class="text-on-surface-variant/75">•</span>
       <span class="font-label-caps text-xs text-on-surface-variant tracking-widest">8 min read</span>
     </div>
     <h1 class="font-display-xl text-[40px] sm:text-[56px] text-on-surface font-light tracking-tight leading-[0.96] mb-6">
-      Engineering 60FPS Fluid Dynamics &amp; Shader Pipelines in Pure WebGL
+      Making Smooth Liquid Effects in Pure WebGL
     </h1>
     <p class="font-body-md text-base sm:text-lg text-on-surface-variant font-light leading-relaxed">
-      A step-by-step technical breakdown of implementing a custom Navier-Stokes Eulerian solver on GPU framebuffers with zero external library overhead.
+      A step-by-step guide to building a liquid effect on the graphics chip, with no outside library.
     </p>
   </header>
 
   <div class="flex flex-col gap-10 font-body-md text-on-surface-variant font-light text-base sm:text-lg leading-relaxed">
     
     <section class="flex flex-col gap-4">
-      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">1. The Problem With Third-Party Canvas Physics</h2>
+      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">1. The Problem With Ready-Made Libraries</h2>
       <p>
-        Adding interactive fluid simulations to a modern web application frequently introduces crippling performance penalties. Standard npm packages often import hundreds of kilobytes of unoptimized code that recalculates particle positions on the CPU main thread. When the main thread is inundated with physics loops, it blocks UI event handling, causes noticeable input lag, and drains mobile batteries.
+        Liquid effects can make a website very slow. Many ready-made packages are large and do the maths on the main processor, which makes buttons lag and drains phone batteries.
       </p>
       <p>
-        To achieve silky 60–120 FPS performance across desktop and mobile browsers, the simulation must be formulated as a set of GPU fragment shaders operating on 2D texture buffers via WebGL 2.0.
+        To stay smooth at 60–120 FPS, the maths must run on the graphics chip using small programs called shaders, with WebGL 2.0.
       </p>
     </section>
 
     <section class="flex flex-col gap-4">
-      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">2. The Eulerian Navier-Stokes Solver Architecture</h2>
+      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">2. How the Liquid Maths Works</h2>
       <p>
-        In computational fluid dynamics, fluids can be modeled via two primary approaches: Lagrangian (tracking individual discrete particles) or Eulerian (dividing space into a stationary grid and tracking velocity vectors and dye density passing through each cell).
+        There are two ways to fake a liquid: follow lots of tiny dots, or split the screen into a grid and track how things flow through each square.
       </p>
       <p>
-        For WebGL fragment shaders, the Eulerian grid is naturally represented as a 2D floating-point texture where the red and green color channels represent horizontal ((u)) and vertical ((v)) velocity vectors:
+        For shaders, the grid is just an image. Its red and green colours store how fast the liquid moves sideways ((u)) and up or down ((v)):
       </p>
       
       <div class="p-6 rounded-2xl bg-surface-container/70 border border-white/[0.06] font-mono text-xs text-primary overflow-x-auto">
@@ -286,46 +286,45 @@ void main() {
     </section>
 
     <section class="flex flex-col gap-4">
-      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">3. Double-Buffered Ping-Pong Framebuffer Objects (FBOs)</h2>
+      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">3. Two Buffers That Swap</h2>
       <p>
-        Because a fragment shader cannot simultaneously read from and write to the same texture memory, we implement double-buffered <strong>Ping-Pong Framebuffer Objects</strong>. For each physical quantity (Velocity, Pressure, Dye Density), we maintain two texture attachments:
+        A shader can't read and write the same image at once, so we use two <strong>Ping-Pong Framebuffer Objects</strong>. For speed, pressure and colour, we keep two images each:
       </p>
       <ul class="flex flex-col gap-2 pl-4 border-l border-white/10 text-sm sm:text-base">
-        <li><strong>Read Target ((FBO_A)):</strong> Bound as an active uniform sampler for the shader.</li>
-        <li><strong>Write Target ((FBO_B)):</strong> Bound as the render destination output.</li>
-        <li><strong>Swap Step:</strong> At the end of each simulation sub-pass, the pointers are swapped ((FBO_A leftrightarrow FBO_B)).</li>
+        <li><strong>Read Target ((FBO_A)):</strong> One is read by the shader.</li>
+        <li><strong>Write Target ((FBO_B)):</strong> The other gets the new result.</li>
+        <li><strong>Swap Step:</strong> After each step, the two swap places ((FBO_A leftrightarrow FBO_B)).</li>
       </ul>
       <p>
-        The complete per-frame simulation pipeline consists of 4 distinct GPU sub-passes:
+        Every frame has 4 steps on the graphics chip:
       </p>
       <ol class="list-decimal pl-6 flex flex-col gap-2 text-sm sm:text-base">
-        <li><strong>Advection Pass:</strong> Transporting velocity and dye along the flow field.</li>
-        <li><strong>Divergence Pass:</strong> Calculating the net flux entering each grid cell.</li>
-        <li><strong>Pressure Poisson Solver:</strong> Running 20–40 Jacobi relaxation passes to ensure fluid incompressibility ((
-abla cdot mathbf{u} = 0)).</li>
-        <li><strong>Gradient Subtraction Pass:</strong> Projecting velocity back onto a divergence-free vector field.</li>
+        <li><strong>Advection Pass:</strong> Move the speed and colour along the flow.</li>
+        <li><strong>Divergence Pass:</strong> Check how much flows into each square.</li>
+        <li><strong>Pressure Poisson Solver:</strong> Run the pressure maths 20–40 times so the liquid doesn't squash (( abla cdot mathbf{u} = 0)).</li>
+        <li><strong>Gradient Subtraction Pass:</strong> Fix the speed so the flow stays even.</li>
       </ol>
     </section>
 
     <section class="flex flex-col gap-4">
-      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">4. Critical GPU Optimization Rules</h2>
+      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">4. Important Speed Rules</h2>
       <p>
-        To ensure this simulation runs seamlessly without heating mobile devices or dropping frames, we apply three strict optimization rules:
+        To keep phones cool and smooth, we follow three rules:
       </p>
       <ul class="flex flex-col gap-3 pl-4 border-l border-white/10 text-sm sm:text-base">
-        <li><strong>Simulation Grid Downsampling:</strong> The simulation FBO runs at half screen resolution (e.g. 512x512 grid), while the final dye presentation shader samples the buffer with hardware bilinear filtering, saving 75% of GPU texture fill-rate bandwidth.</li>
-        <li><strong>Zero CPU-GPU Readbacks:</strong> Never call <code>glReadPixels()</code> during the render loop. Interleaved readbacks force synchronous GPU pipeline flushes and freeze the main UI thread.</li>
-        <li><strong>Pointer Velocity Damping:</strong> Mouse and touch inputs are batched into a continuous velocity spline, preventing high-frequency noise spikes in the divergence calculation.</li>
+        <li><strong>Simulation Grid Downsampling:</strong> The maths runs on a smaller grid (like 512x512) and is stretched to fit the screen, saving about 75% of graphics work.</li>
+        <li><strong>Zero CPU-GPU Readbacks:</strong> Never call <code>glReadPixels()</code> while drawing. It makes the graphics chip wait and freezes the page.</li>
+        <li><strong>Pointer Velocity Damping:</strong> Mouse and touch moves are smoothed out, so sudden jumps don't break the effect.</li>
       </ul>
     </section>
 
     <section class="flex flex-col gap-4">
-      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">5. Summary &amp; Studio Applications</h2>
+      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">5. Wrap-Up</h2>
       <p>
-        By bypassing heavyweight external canvas libraries and implementing pure WebGL 2.0 shaders, we deliver immersive, tactile liquid interactions while maintaining a total JavaScript bundle footprint under 12KB.
+        By writing our own shaders instead of using a big library, we get smooth liquid effects with under 12KB of JavaScript.
       </p>
       <p>
-        To see how we apply custom shader programming to commercial brand experiences, explore our <a href="/services" class="text-primary hover:underline font-medium">Interactive 3D WebGL service</a> or view our <a href="/work" class="text-secondary hover:underline font-medium">Selected Work archive</a>.
+        To see how we use this for brands, visit our <a href="/services" class="text-primary hover:underline font-medium">3D WebGL service</a> or view our <a href="/work" class="text-secondary hover:underline font-medium">Selected Work archive</a>.
       </p>
     </section>
 
@@ -334,32 +333,32 @@ abla cdot mathbf{u} = 0)).</li>
   <!-- In-Article FAQ Section -->
   <div class="mt-16 pt-10 border-t border-white/[0.06]">
     <div class="flex flex-col gap-2 mb-8">
-      <span class="font-label-caps text-xs text-primary uppercase tracking-widest font-semibold">Common Technical Questions</span>
-      <h3 class="font-display-xl text-2xl text-on-surface font-light">WebGL Fluid Simulation FAQ</h3>
+      <span class="font-label-caps text-xs text-primary uppercase tracking-widest font-semibold">Common Questions</span>
+      <h3 class="font-display-xl text-2xl text-on-surface font-light">Liquid Effect Questions</h3>
     </div>
     <div class="flex flex-col divide-y divide-white/[0.08] border-y border-white/[0.08]">
       
         <details class="faq-item group py-5 cursor-pointer select-none transition-all">
           <summary class="flex items-center justify-between text-left gap-4 font-display-xl text-lg sm:text-xl text-on-surface group-hover:text-primary transition-colors list-none focus-visible:outline-none">
-            <span>What is the primary advantage of Eulerian fluid simulation over particle-based Lagrangian simulation in WebGL?</span>
+            <span>Why use a grid instead of tiny dots for liquid?</span>
             <span class="w-7 h-7 rounded-full bg-surface-container-high/60 border border-white/10 flex items-center justify-center text-primary shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">
               <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
             </span>
           </summary>
           <div class="pt-3 pb-1 font-body-md text-sm text-on-surface-variant font-light leading-relaxed">
-            Eulerian grids represent physical space as 2D floating-point texture cells, allowing the entire advection, divergence, and pressure Poisson loop to execute completely in parallel across GPU fragment shaders without CPU thread bottlenecks.
+            A grid is just an image, so the graphics chip can work on every square at the same time.
           </div>
         </details>
       
         <details class="faq-item group py-5 cursor-pointer select-none transition-all">
           <summary class="flex items-center justify-between text-left gap-4 font-display-xl text-lg sm:text-xl text-on-surface group-hover:text-primary transition-colors list-none focus-visible:outline-none">
-            <span>Why are Double-Buffered Framebuffer Objects (FBOs) necessary in WebGL shaders?</span>
+            <span>Why are two buffers needed?</span>
             <span class="w-7 h-7 rounded-full bg-surface-container-high/60 border border-white/10 flex items-center justify-center text-primary shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">
               <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
             </span>
           </summary>
           <div class="pt-3 pb-1 font-body-md text-sm text-on-surface-variant font-light leading-relaxed">
-            WebGL specifications prevent a fragment shader from reading from and rendering into the same texture memory simultaneously. Ping-pong double buffering swaps read and write render targets between successive simulation passes to avoid pipeline race conditions.
+            WebGL can't read and write the same image at once, so two images take turns.
           </div>
         </details>
       
@@ -371,7 +370,7 @@ abla cdot mathbf{u} = 0)).</li>
             </span>
           </summary>
           <div class="pt-3 pb-1 font-body-md text-sm text-on-surface-variant font-light leading-relaxed">
-            Running the internal simulation pass at a lower resolution (e.g., 512×512) and upsampling during the final dye composite via bilinear hardware filtering saves up to 75% of GPU memory bandwidth while maintaining crisp visual fidelity.
+            dye colours are stretched smoothly to the screen, which saves up to 75% of graphics memory work and still looks sharp.
           </div>
         </details>
       
@@ -380,7 +379,7 @@ abla cdot mathbf{u} = 0)).</li>
 
   <footer class="mt-16 pt-10 border-t border-white/[0.06] flex items-center justify-between">
     <a href="/journal" class="font-label-caps text-xs text-primary uppercase tracking-widest hover:underline">&larr; Back to Journal</a>
-    <a href="/contact" class="tactile-press px-6 py-3 bg-paper-white text-background rounded-full font-label-caps text-xs uppercase tracking-widest font-semibold">Commission a WebGL Experience</a>
+    <a href="/contact" class="tactile-press px-6 py-3 bg-paper-white text-background rounded-full font-label-caps text-xs uppercase tracking-widest font-semibold">Order a 3D Web Page</a>
   </footer>
 </article>
 
@@ -413,7 +412,7 @@ abla cdot mathbf{u} = 0)).</li>
           <img src="/assets/aetherfolio-brand-lockup.webp?v=6" alt="Aetherfolio" class="h-10 sm:h-11 w-auto object-contain drop-shadow-md" style="height: 42px; width: auto;" />
         </a>
         <p class="font-body-md text-sm text-on-surface-variant max-w-sm leading-relaxed font-light">
-          Independent creative engineering studio. Custom-coded React &amp; Next.js platforms, interactive 3D WebGL interfaces, and high-performance frontend architecture — zero bloat, pure craftsmanship.
+          A small, independent web studio. We build fast websites, web apps and 3D web pages with clean code.
         </p>
         <div class="inline-flex items-center gap-3 text-xs font-label-caps text-on-surface-variant/80">
           <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
@@ -475,5 +474,6 @@ abla cdot mathbf{u} = 0)).</li>
   <script src="/config.js?v=20260830_v2" defer></script>
   
   <script src="/js/app.js?v=20260915_1" defer></script>
+<script src="/js/blur.js?v=1" defer></script>
 </body>
 </html>

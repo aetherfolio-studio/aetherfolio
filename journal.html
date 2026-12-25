@@ -48,7 +48,7 @@
   
   <!-- Compiled Production Stylesheet (Zero Runtime JS Dependencies) -->
   <link rel="stylesheet" href="/css/main.css?v=20260915_1"/>
-  <link rel="stylesheet" href="/css/polish.css?v=1"/>
+  <link rel="stylesheet" href="/css/polish.css?v=2"/>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -225,7 +225,7 @@
 
   <div class="inline-flex items-center gap-3 mb-8 px-4 py-1.5 rounded-full bg-surface-container/60 border border-white/10 backdrop-blur-md">
     <span class="w-2 h-2 rounded-full bg-indigo-400 animate-pulse"></span>
-    <span class="font-label-caps text-[11px] text-on-surface tracking-[0.25em] uppercase font-medium">Independent Technical Publication</span>
+    <span class="font-label-caps text-[11px] text-on-surface tracking-[0.25em] uppercase font-medium">Our Tech Blog</span>
   </div>
 
   <h1 class="font-display-xl text-[64px] sm:text-[88px] md:text-[108px] text-on-surface font-light tracking-[-0.03em] leading-[0.92] mb-8">
@@ -234,7 +234,7 @@
   </h1>
 
   <p class="font-body-lg text-lg sm:text-xl text-on-surface-variant max-w-3xl mx-auto font-light leading-relaxed mb-12">
-    In-depth architectural breakdowns, WebGL optimization guides, and performance engineering reports from the Aetherfolio laboratory.
+    Simple guides on 3D web graphics and making websites fast, from the Aetherfolio team.
   </p>
 </section>
 
@@ -251,10 +251,10 @@
           <span class="text-on-surface-variant">8 min read</span>
         </div>
         <h2 class="font-display-xl text-3xl sm:text-5xl text-on-surface font-light group-hover:text-primary transition-colors leading-tight">
-          <a href="/journal/webgl-fluid-dynamics-at-60fps">Engineering 60FPS Fluid Dynamics &amp; Shader Pipelines in Pure WebGL</a>
+          <a href="/journal/webgl-fluid-dynamics-at-60fps">Making Smooth Liquid Effects in Pure WebGL</a>
         </h2>
         <p class="font-body-md text-base sm:text-lg text-on-surface-variant font-light leading-relaxed">
-          How to implement an in-house Navier-Stokes Eulerian fluid solver and liquid GLSL shaders in WebGL 2.0 with Ping-Pong Framebuffer Objects and zero external canvas library bloat.
+          How to build a moving liquid effect with WebGL 2.0, without any big outside library.
         </p>
       </div>
       <a href="/journal/webgl-fluid-dynamics-at-60fps" class="tactile-press px-8 py-4 bg-paper-white text-background rounded-full font-label-caps text-xs uppercase tracking-widest font-semibold flex items-center gap-2 hover:bg-surface-tint transition-all whitespace-nowrap">
@@ -276,10 +276,10 @@
             <span class="text-on-surface-variant">10 min read</span>
           </div>
           <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light group-hover:text-secondary transition-colors leading-snug">
-            <a href="/journal/zero-bloat-frontend-architecture">Zero-Bloat Architecture: Building High-Scale Next.js Experiences Without Template Fatigue</a>
+            <a href="/journal/zero-bloat-frontend-architecture">Light Next.js Sites: Fast Pages Without Templates</a>
           </h2>
           <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">
-            Why avoiding pre-built templates and massive component libraries creates faster websites, cleaner maintenance, and authentic brand equity.
+            Why skipping ready-made templates makes sites faster, easier to fix, and more like your brand.
           </p>
         </div>
         <div class="pt-8 mt-8 border-t border-white/[0.04]">
@@ -293,15 +293,15 @@
       <article class="border-beam-card bg-surface-container/30 backdrop-blur-xl p-5 sm:p-8 md:p-12 rounded-2xl sm:rounded-3xl flex flex-col justify-between border border-white/[0.06] group">
         <div class="flex flex-col gap-4">
           <div class="flex items-center gap-3 font-label-caps text-xs text-tertiary">
-            <span class="tracking-widest uppercase font-semibold">Performance Engineering</span>
+            <span class="tracking-widest uppercase font-semibold">Speed</span>
             <span class="text-on-surface-variant/75">•</span>
             <span class="text-on-surface-variant">7 min read</span>
           </div>
           <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light group-hover:text-tertiary transition-colors leading-snug">
-            <a href="/journal/eliminating-layout-thrashing-gpu">Hardware Acceleration &amp; Eliminating Layout Thrashing on Modern Browsers</a>
+            <a href="/journal/eliminating-layout-thrashing-gpu">Making Animations Smooth in Modern Browsers</a>
           </h2>
           <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">
-            How to prevent DOM layout invalidation traps, leverage passive resize observers, and use GPU layer promotion to engineered for smooth 60–120 FPS performance on supported hardware.
+            How to stop the browser from redoing work, so animations stay smooth.
           </p>
         </div>
         <div class="pt-8 mt-8 border-t border-white/[0.04]">
@@ -345,7 +345,7 @@
           <img src="/assets/aetherfolio-brand-lockup.webp?v=6" alt="Aetherfolio" class="h-10 sm:h-11 w-auto object-contain drop-shadow-md" style="height: 42px; width: auto;" />
         </a>
         <p class="font-body-md text-sm text-on-surface-variant max-w-sm leading-relaxed font-light">
-          Independent creative engineering studio. Custom-coded React &amp; Next.js platforms, interactive 3D WebGL interfaces, and high-performance frontend architecture — zero bloat, pure craftsmanship.
+          A small, independent web studio. We build fast websites, web apps and 3D web pages with clean code.
         </p>
         <div class="inline-flex items-center gap-3 text-xs font-label-caps text-on-surface-variant/80">
           <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
@@ -407,5 +407,6 @@
   <script src="/config.js?v=20260830_v2" defer></script>
   
   <script src="/js/app.js?v=20260915_1" defer></script>
+<script src="/js/blur.js?v=1" defer></script>
 </body>
 </html>

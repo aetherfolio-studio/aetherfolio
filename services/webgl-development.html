@@ -48,7 +48,7 @@
   
   <!-- Compiled Production Stylesheet (Zero Runtime JS Dependencies) -->
   <link rel="stylesheet" href="/css/main.css?v=20260915_1"/>
-  <link rel="stylesheet" href="/css/polish.css?v=1"/>
+  <link rel="stylesheet" href="/css/polish.css?v=2"/>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -93,18 +93,18 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What kinds of WebGL experiences does Aetherfolio build?",
+          "name": "What kind of 3D do you build?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We build GLSL fragment shader backgrounds and hero animations, interactive Navier-Stokes fluid simulations, lightweight Three.js 3D product viewers and spatial environments, particle systems for brand storytelling, and real-time Canvas 2D telemetry dashboards for data-dense interfaces."
+            "text": "Moving backgrounds, liquid effects, 3D product viewers, particle effects and live charts."
           }
         },
         {
           "@type": "Question",
-          "name": "Can WebGL animations be made to run at 60FPS on mobile devices?",
+          "name": "Can 3D run smoothly on phones?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, with the right architecture. We use simulation grid downsampling, ping-pong framebuffer objects to avoid CPU-GPU readbacks, and requestAnimationFrame throttling on low-powered devices. Our fluid simulation hero runs at 60FPS on mid-range mobile devices without heating the battery. See our WebGL fluid simulation technical guide for the specific GPU optimization approach."
+            "text": "Yes, if built right. We use a smaller grid and draw less on weak phones. Our liquid effect runs at 60FPS on mid-range phones. See our WebGL liquid guide for how we do it."
           }
         },
         {
@@ -269,17 +269,17 @@
   </nav>
 
   <div class="max-w-4xl">
-    <span class="font-label-caps text-xs text-tertiary tracking-[0.25em] uppercase font-semibold block mb-4">Interactive 3D &amp; WebGL Development</span>
+    <span class="font-label-caps text-xs text-tertiary tracking-[0.25em] uppercase font-semibold block mb-4">3D &amp; WebGL Websites</span>
     <h1 class="font-display-xl text-[48px] sm:text-[72px] md:text-[88px] text-on-surface font-light tracking-[-0.03em] leading-[0.92] mb-8">
       WebGL &amp;<br/>
       <span class="italic text-transparent bg-clip-text bg-gradient-to-r from-tertiary via-surface-tint to-secondary font-normal">Three.js</span><br/>
       Development
     </h1>
     <p class="font-body-lg text-lg sm:text-xl text-on-surface-variant max-w-3xl font-light leading-relaxed mb-10">
-      Custom GLSL shader pipelines, Navier-Stokes fluid simulations, Three.js 3D environments, and GPU-accelerated brand interactions engineered to run at 60FPS on desktop and mobile — without relying on bloated canvas libraries.
+      Custom 3D scenes and liquid effects made to run smoothly on computers and phones, without heavy libraries.
     </p>
     <div class="flex flex-wrap gap-3 mb-12">
-      <a href="/contact" class="tactile-press px-8 py-4 bg-paper-white text-background font-label-caps text-xs uppercase tracking-widest rounded-full font-semibold shadow-lg hover:bg-surface-tint transition-all">Commission a WebGL Experience &rarr;</a>
+      <a href="/contact" class="tactile-press px-8 py-4 bg-paper-white text-background font-label-caps text-xs uppercase tracking-widest rounded-full font-semibold shadow-lg hover:bg-surface-tint transition-all">Order a 3D Web Page &rarr;</a>
       <a href="/journal/webgl-fluid-dynamics-at-60fps" class="tactile-press px-8 py-4 bg-surface-container/60 border border-white/10 text-on-surface font-label-caps text-xs uppercase tracking-widest rounded-full hover:bg-surface-container-high transition-all">Read the Technical Guide</a>
     </div>
   </div>
@@ -290,39 +290,39 @@
   <div class="max-w-container-max mx-auto">
     <div class="flex flex-col gap-3 mb-16 max-w-xl">
       <span class="font-label-caps text-xs text-tertiary tracking-[0.25em] uppercase font-semibold">01 // WebGL Capabilities</span>
-      <h2 class="font-display-xl text-3xl sm:text-4xl text-on-surface font-light">What We Build in WebGL &amp; Three.js</h2>
+      <h2 class="font-display-xl text-3xl sm:text-4xl text-on-surface font-light">What We Build in 3D</h2>
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
       <div class="border-beam-card bg-surface-container/40 backdrop-blur-xl p-5 sm:p-8 rounded-2xl sm:rounded-3xl border border-white/[0.06] flex flex-col gap-4">
         <span class="font-label-caps text-xs text-tertiary uppercase tracking-widest">GLSL Shaders</span>
-        <h3 class="font-display-xl text-xl text-on-surface font-light">Custom Fragment Shader Pipelines</h3>
-        <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">Bespoke GLSL fragment shaders for procedural noise backgrounds, SDF-based shape morphing, color grading effects, and GPU-driven text distortion — all rendered at native display framerate with zero external shader libraries.</p>
+        <h3 class="font-display-xl text-xl text-on-surface font-light">Custom Visual Effects</h3>
+        <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">Moving backgrounds, shape-changing and colour effects, written by us with no outside effect libraries.</p>
       </div>
       <div class="border-beam-card bg-surface-container/40 backdrop-blur-xl p-5 sm:p-8 rounded-2xl sm:rounded-3xl border border-white/[0.06] flex flex-col gap-4">
         <span class="font-label-caps text-xs text-tertiary uppercase tracking-widest">Fluid Simulation</span>
-        <h3 class="font-display-xl text-xl text-on-surface font-light">Navier-Stokes Fluid Dynamics</h3>
-        <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">Interactive real-time fluid simulations implemented via the Navier-Stokes Eulerian solver on GPU ping-pong framebuffers. The fluid simulation running on this studio's hero section is a live example. Read the <a href="/journal/webgl-fluid-dynamics-at-60fps" class="text-tertiary hover:underline font-medium">technical breakdown</a>.</p>
+        <h3 class="font-display-xl text-xl text-on-surface font-light">Liquid Effects</h3>
+        <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">Live liquid you can play with. The one at the top of our home page is an example. Read the <a href="/journal/webgl-fluid-dynamics-at-60fps" class="text-tertiary hover:underline font-medium">technical breakdown</a>.</p>
       </div>
       <div class="border-beam-card bg-surface-container/40 backdrop-blur-xl p-5 sm:p-8 rounded-2xl sm:rounded-3xl border border-white/[0.06] flex flex-col gap-4">
         <span class="font-label-caps text-xs text-tertiary uppercase tracking-widest">Three.js Scenes</span>
-        <h3 class="font-display-xl text-xl text-on-surface font-light">3D Environments &amp; Product Viewers</h3>
-        <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">Lightweight Three.js 3D scenes for product visualization, spatial brand environments, interactive data globes, and architectural walkthroughs. Optimized for GLTF asset streaming and mobile GPU budgets.</p>
+        <h3 class="font-display-xl text-xl text-on-surface font-light">3D Scenes &amp; Product Viewers</h3>
+        <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">Light 3D scenes to show products, spaces, globes or buildings, made to run well on phones.</p>
       </div>
       <div class="border-beam-card bg-surface-container/40 backdrop-blur-xl p-5 sm:p-8 rounded-2xl sm:rounded-3xl border border-white/[0.06] flex flex-col gap-4">
         <span class="font-label-caps text-xs text-tertiary uppercase tracking-widest">Particle Systems</span>
         <h3 class="font-display-xl text-xl text-on-surface font-light">GPU Particle Effects</h3>
-        <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">Instanced mesh particle systems with custom vertex shader animation, attractor physics, and color interpolation — capable of rendering 100,000+ particles at 60FPS using GPU instancing instead of CPU loops.</p>
+        <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">Thousands of moving dots (100,000+) that stay smooth because the graphics chip does the work.</p>
       </div>
       <div class="border-beam-card bg-surface-container/40 backdrop-blur-xl p-5 sm:p-8 rounded-2xl sm:rounded-3xl border border-white/[0.06] flex flex-col gap-4">
         <span class="font-label-caps text-xs text-tertiary uppercase tracking-widest">Canvas 2D Telemetry</span>
-        <h3 class="font-display-xl text-xl text-on-surface font-light">Real-Time Data Visualization</h3>
-        <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">High-frequency Canvas 2D telemetry charts using circular ring buffer data structures for 60FPS rendering without DOM memory leaks.</p>
+        <h3 class="font-display-xl text-xl text-on-surface font-light">Live Charts</h3>
+        <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">Fast live charts that don't slow down or fill up memory.</p>
       </div>
       <div class="border-beam-card bg-surface-container/40 backdrop-blur-xl p-5 sm:p-8 rounded-2xl sm:rounded-3xl border border-white/[0.06] flex flex-col gap-4">
         <span class="font-label-caps text-xs text-tertiary uppercase tracking-widest">Post-Processing</span>
-        <h3 class="font-display-xl text-xl text-on-surface font-light">Screen-Space Post Effects</h3>
-        <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">Bloom, depth-of-field, chromatic aberration, film grain, and color grading via Three.js EffectComposer with custom GLSL passes — designed to complement brand identity without overwhelming page content.</p>
+        <h3 class="font-display-xl text-xl text-on-surface font-light">Finishing Effects</h3>
+        <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">Glow, blur, film grain and colour effects that support your brand without hiding your content.</p>
       </div>
     </div>
   </div>
@@ -332,32 +332,32 @@
 <section class="w-full py-20 px-4 sm:px-6 lg:px-margin-edge bg-surface-container/30 relative z-10">
   <div class="max-w-container-max mx-auto">
     <div class="flex flex-col gap-3 mb-16 max-w-xl">
-      <span class="font-label-caps text-xs text-tertiary tracking-[0.25em] uppercase font-semibold">02 // Performance Engineering</span>
-      <h2 class="font-display-xl text-3xl sm:text-4xl text-on-surface font-light">How We Achieve 60FPS on Mobile</h2>
+      <span class="font-label-caps text-xs text-tertiary tracking-[0.25em] uppercase font-semibold">02 // Speed</span>
+      <h2 class="font-display-xl text-3xl sm:text-4xl text-on-surface font-light">How We Stay Smooth on Phones</h2>
     </div>
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
       <div class="flex flex-col gap-6">
         <p class="font-body-md text-base text-on-surface-variant font-light leading-relaxed">
-          Most WebGL implementations on the web are slow, battery-draining, and break on mobile. The difference comes down to GPU architecture decisions made at the start of a project.
+          Many 3D websites are slow, drain batteries and break on phones. Good choices at the start fix this.
         </p>
         <p class="font-body-md text-base text-on-surface-variant font-light leading-relaxed">
-          At Aetherfolio, every WebGL experience is engineered with three non-negotiable constraints: it must run at 60FPS on mid-range mobile devices, it must not block the main thread, and it must degrade gracefully on devices that lack WebGL 2.0 support.
+          Our rules: run at 60FPS on mid-range phones, never freeze the page, and still look fine on devices without WebGL 2.0.
         </p>
         <p class="font-body-md text-base text-on-surface-variant font-light leading-relaxed">
-          Read the complete technical breakdown in our <a href="/journal/webgl-fluid-dynamics-at-60fps" class="text-tertiary hover:underline font-medium">WebGL Fluid Simulation at 60FPS guide</a>, which covers ping-pong framebuffers, simulation grid downsampling, and pointer velocity damping in detail.
+          Read the full details in our <a href="/journal/webgl-fluid-dynamics-at-60fps" class="text-tertiary hover:underline font-medium">WebGL Liquid Effect guide</a>, which explains the buffers, smaller grid and smoothed mouse moves.
         </p>
       </div>
       <div class="flex flex-col gap-4">
         <div class="p-6 rounded-2xl bg-surface-container/60 border border-white/[0.06] flex flex-col gap-3">
           <span class="font-label-caps text-xs text-tertiary uppercase tracking-widest font-semibold">GPU Architecture Rules</span>
           <ul class="flex flex-col gap-2 font-body-md text-sm text-on-surface-variant font-light">
-            <li class="flex gap-2"><span class="text-tertiary mt-0.5">&#x2192;</span> Defer WebGL canvas init until after FCP</li>
-            <li class="flex gap-2"><span class="text-tertiary mt-0.5">&#x2192;</span> Never call glReadPixels() in the render loop</li>
-            <li class="flex gap-2"><span class="text-tertiary mt-0.5">&#x2192;</span> Use ping-pong FBOs for stateful simulations</li>
-            <li class="flex gap-2"><span class="text-tertiary mt-0.5">&#x2192;</span> Downsample simulation grid by 50% on mobile</li>
-            <li class="flex gap-2"><span class="text-tertiary mt-0.5">&#x2192;</span> Batch pointer events into velocity splines</li>
-            <li class="flex gap-2"><span class="text-tertiary mt-0.5">&#x2192;</span> Use requestAnimationFrame for frame pacing</li>
-            <li class="flex gap-2"><span class="text-tertiary mt-0.5">&#x2192;</span> Respect prefers-reduced-motion media query</li>
+            <li class="flex gap-2"><span class="text-tertiary mt-0.5">&#x2192;</span> Start 3D only after the page shows</li>
+            <li class="flex gap-2"><span class="text-tertiary mt-0.5">&#x2192;</span> Never read pixels back while drawing</li>
+            <li class="flex gap-2"><span class="text-tertiary mt-0.5">&#x2192;</span> Use two swapping buffers</li>
+            <li class="flex gap-2"><span class="text-tertiary mt-0.5">&#x2192;</span> Use a half-size grid on phones</li>
+            <li class="flex gap-2"><span class="text-tertiary mt-0.5">&#x2192;</span> Smooth out mouse and touch moves</li>
+            <li class="flex gap-2"><span class="text-tertiary mt-0.5">&#x2192;</span> Draw in step with the screen</li>
+            <li class="flex gap-2"><span class="text-tertiary mt-0.5">&#x2192;</span> Respect the "reduce motion" setting</li>
           </ul>
         </div>
       </div>
@@ -368,13 +368,13 @@
 <!-- CTA -->
 <section class="w-full py-24 px-4 sm:px-6 lg:px-margin-edge bg-surface border-t border-white/[0.06] relative z-10">
   <div class="max-w-3xl mx-auto text-center flex flex-col gap-8">
-    <span class="font-label-caps text-xs text-tertiary tracking-[0.25em] uppercase font-semibold">Commission a WebGL Experience</span>
-    <h2 class="font-display-xl text-4xl sm:text-5xl text-on-surface font-light">Your brand deserves more than a static hero section.</h2>
+    <span class="font-label-caps text-xs text-tertiary tracking-[0.25em] uppercase font-semibold">Order a 3D Web Page</span>
+    <h2 class="font-display-xl text-4xl sm:text-5xl text-on-surface font-light">Your brand deserves more than a still picture.</h2>
     <p class="font-body-md text-base text-on-surface-variant font-light leading-relaxed">
-      Commission a bespoke WebGL or Three.js experience engineered specifically for your brand. We build to run at 60FPS, not to look impressive in a demo video.
+      Get a 3D experience made just for your brand, built to run smoothly, not just look good in a demo video.
     </p>
     <div class="flex flex-wrap justify-center gap-4">
-      <a href="/contact" class="tactile-press px-10 py-4 bg-paper-white text-background font-label-caps text-xs uppercase tracking-widest rounded-full font-semibold shadow-lg hover:bg-surface-tint transition-all">Start a WebGL Project &rarr;</a>
+      <a href="/contact" class="tactile-press px-10 py-4 bg-paper-white text-background font-label-caps text-xs uppercase tracking-widest rounded-full font-semibold shadow-lg hover:bg-surface-tint transition-all">Start a 3D Project &rarr;</a>
       <a href="/services" class="tactile-press px-10 py-4 bg-surface-container/60 border border-white/10 text-on-surface font-label-caps text-xs uppercase tracking-widest rounded-full hover:bg-surface-container-high transition-all">All Services</a>
     </div>
   </div>
@@ -385,60 +385,60 @@
 <section class="w-full py-24 px-4 sm:px-6 lg:px-margin-edge bg-surface relative z-10 border-t border-white/[0.06]">
   <div class="max-w-4xl mx-auto flex flex-col gap-12">
     <div class="flex flex-col gap-3">
-      <span class="font-label-caps text-xs text-primary tracking-[0.25em] uppercase font-semibold">WebGL Development Questions</span>
-      <h2 class="font-display-xl text-3xl sm:text-4xl text-on-surface font-light">Common Questions &amp; Direct Answers</h2>
+      <span class="font-label-caps text-xs text-primary tracking-[0.25em] uppercase font-semibold">3D Website Questions</span>
+      <h2 class="font-display-xl text-3xl sm:text-4xl text-on-surface font-light">Common Questions &amp; Answers</h2>
     </div>
 
     <div class="flex flex-col divide-y divide-white/[0.08] border-y border-white/[0.08]">
       
     <details class="faq-item group py-6 cursor-pointer select-none transition-all">
       <summary class="flex items-center justify-between text-left gap-4 font-display-xl text-xl sm:text-2xl text-on-surface group-hover:text-primary transition-colors list-none focus-visible:outline-none">
-        <span class="leading-snug">What kinds of WebGL experiences does Aetherfolio build?</span>
+        <span class="leading-snug">What kind of 3D do you build?</span>
         <span class="w-8 h-8 rounded-full bg-surface-container-high/60 border border-white/10 flex items-center justify-center text-primary shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">
           <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
         </span>
       </summary>
       <div class="pt-4 pb-2 font-body-md text-sm sm:text-base text-on-surface-variant font-light leading-relaxed">
-        We build GLSL fragment shader backgrounds and hero animations, interactive Navier-Stokes fluid simulations, lightweight Three.js 3D product viewers and spatial environments, particle systems for brand storytelling, and real-time Canvas 2D telemetry dashboards for data-dense interfaces.
+        Moving backgrounds, liquid effects, 3D product viewers, particle effects and live charts.
       </div>
     </details>
   
 
     <details class="faq-item group py-6 cursor-pointer select-none transition-all">
       <summary class="flex items-center justify-between text-left gap-4 font-display-xl text-xl sm:text-2xl text-on-surface group-hover:text-primary transition-colors list-none focus-visible:outline-none">
-        <span class="leading-snug">Can WebGL animations be made to run at 60FPS on mobile devices?</span>
+        <span class="leading-snug">Can 3D run smoothly on phones?</span>
         <span class="w-8 h-8 rounded-full bg-surface-container-high/60 border border-white/10 flex items-center justify-center text-primary shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">
           <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
         </span>
       </summary>
       <div class="pt-4 pb-2 font-body-md text-sm sm:text-base text-on-surface-variant font-light leading-relaxed">
-        Yes, with the right architecture. We use simulation grid downsampling, ping-pong framebuffer objects to avoid CPU-GPU readbacks, and requestAnimationFrame throttling on low-powered devices. Our fluid simulation hero runs at 60FPS on mid-range mobile devices without heating the battery. See our <a href="/journal/webgl-fluid-dynamics-at-60fps" class="text-primary hover:underline font-medium">WebGL fluid simulation technical guide</a> for the specific GPU optimization approach.
+        Yes, if built right. We use a smaller grid and draw less on weak phones. Our liquid effect runs at 60FPS on mid-range phones. See our <a href="/journal/webgl-fluid-dynamics-at-60fps" class="text-primary hover:underline font-medium">WebGL liquid guide</a> for how we do it.
       </div>
     </details>
   
 
     <details class="faq-item group py-6 cursor-pointer select-none transition-all">
       <summary class="flex items-center justify-between text-left gap-4 font-display-xl text-xl sm:text-2xl text-on-surface group-hover:text-primary transition-colors list-none focus-visible:outline-none">
-        <span class="leading-snug">Do you use Three.js or write custom WebGL shader pipelines?</span>
+        <span class="leading-snug">Do you use Three.js or write your own effects?</span>
         <span class="w-8 h-8 rounded-full bg-surface-container-high/60 border border-white/10 flex items-center justify-center text-primary shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">
           <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
         </span>
       </summary>
       <div class="pt-4 pb-2 font-body-md text-sm sm:text-base text-on-surface-variant font-light leading-relaxed">
-        Both, depending on the project. For complex 3D scenes with mesh geometry and material systems, Three.js is our preference. For pure 2D shader effects like fluid simulations, GLSL noise fields, and SDF-based procedural graphics, we implement custom WebGL 2.0 pipelines directly for tighter performance control.
+        Both. We use Three.js for 3D models, and write our own code for liquid and pattern effects.
       </div>
     </details>
   
 
     <details class="faq-item group py-6 cursor-pointer select-none transition-all">
       <summary class="flex items-center justify-between text-left gap-4 font-display-xl text-xl sm:text-2xl text-on-surface group-hover:text-primary transition-colors list-none focus-visible:outline-none">
-        <span class="leading-snug">Does adding WebGL slow down my website's First Contentful Paint?</span>
+        <span class="leading-snug">Will 3D make my site load slowly?</span>
         <span class="w-8 h-8 rounded-full bg-surface-container-high/60 border border-white/10 flex items-center justify-center text-primary shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">
           <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
         </span>
       </summary>
       <div class="pt-4 pb-2 font-body-md text-sm sm:text-base text-on-surface-variant font-light leading-relaxed">
-        No — when implemented correctly. Our WebGL scripts are always loaded with defer and never block HTML parsing. The canvas initializes asynchronously after page hydration. For users on devices without WebGL 2.0, a CSS fallback renders immediately. This means FCP is measured from the static HTML, not from the WebGL canvas. We verify this with Lighthouse before every delivery.
+        No, if done right. The 3D loads after the text, so your page shows first. Old devices get a simple backup. We test this before handover.
       </div>
     </details>
   
@@ -476,7 +476,7 @@
           <img src="/assets/aetherfolio-brand-lockup.webp?v=6" alt="Aetherfolio" class="h-10 sm:h-11 w-auto object-contain drop-shadow-md" style="height: 42px; width: auto;" />
         </a>
         <p class="font-body-md text-sm text-on-surface-variant max-w-sm leading-relaxed font-light">
-          Independent creative engineering studio. Custom-coded React &amp; Next.js platforms, interactive 3D WebGL interfaces, and high-performance frontend architecture — zero bloat, pure craftsmanship.
+          A small, independent web studio. We build fast websites, web apps and 3D web pages with clean code.
         </p>
         <div class="inline-flex items-center gap-3 text-xs font-label-caps text-on-surface-variant/80">
           <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
@@ -538,5 +538,6 @@
   <script src="/config.js?v=20260830_v2" defer></script>
   
   <script src="/js/app.js?v=20260915_1" defer></script>
+<script src="/js/blur.js?v=1" defer></script>
 </body>
 </html>

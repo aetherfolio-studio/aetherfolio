@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <title>Eliminating Layout Thrashing & GPU Guide — Aetherfolio</title>
+  <title>Stop Layout Thrashing & GPU Guide — Aetherfolio</title>
   <meta name="description" content="Complete engineering guide to eliminating browser layout thrashing, DOM reflow traps, and leveraging hardware GPU composite layers for 60–120 FPS web UI."/>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>
   <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
@@ -12,14 +12,14 @@
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="article"/>
   <meta property="og:url" content="https://aetherfolio.vercel.app/journal/eliminating-layout-thrashing-gpu"/>
-  <meta property="og:title" content="Eliminating Layout Thrashing & GPU Guide — Aetherfolio"/>
+  <meta property="og:title" content="Stop Layout Thrashing & GPU Guide — Aetherfolio"/>
   <meta property="og:description" content="Complete engineering guide to eliminating browser layout thrashing, DOM reflow traps, and leveraging hardware GPU composite layers for 60–120 FPS web UI."/>
   <meta property="og:image" content="https://aetherfolio.vercel.app/assets/og/og-layout.png"/>
   <meta property="og:site_name" content="Aetherfolio"/>
   
   <!-- Twitter / X Cards -->
   <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:title" content="Eliminating Layout Thrashing & GPU Guide — Aetherfolio"/>
+  <meta name="twitter:title" content="Stop Layout Thrashing & GPU Guide — Aetherfolio"/>
   <meta name="twitter:description" content="Complete engineering guide to eliminating browser layout thrashing, DOM reflow traps, and leveraging hardware GPU composite layers for 60–120 FPS web UI."/>
   <meta name="twitter:image" content="https://aetherfolio.vercel.app/assets/og/og-layout.png"/>
   
@@ -48,7 +48,7 @@
   
   <!-- Compiled Production Stylesheet (Zero Runtime JS Dependencies) -->
   <link rel="stylesheet" href="/css/main.css?v=20260915_1"/>
-  <link rel="stylesheet" href="/css/polish.css?v=1"/>
+  <link rel="stylesheet" href="/css/polish.css?v=2"/>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -56,7 +56,7 @@
     {
       "@type": "TechArticle",
       "@id": "https://aetherfolio.vercel.app/journal/eliminating-layout-thrashing-gpu#article",
-      "headline": "Hardware Acceleration: Eliminating Layout Thrashing on Modern Browsers",
+      "headline": "Smooth Animations: Stop Layout Thrashing",
       "description": "A practical guide to browser rendering pipelines, avoiding forced synchronous reflows, and utilizing GPU layer promotion for butter-smooth 60–120 FPS web animations.",
       "author": {"@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.vercel.app"},
       "publisher": {
@@ -74,26 +74,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What causes forced synchronous layout (layout thrashing) in browsers?",
+          "name": "What causes layout thrashing in browsers?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Layout thrashing occurs when JavaScript writes a CSS property that alters geometry (like element.style.width) and immediately queries a dimension (like element.offsetHeight) in the same frame, forcing the browser to synchronously recalculate layout."
+            "text": "It happens when JavaScript changes something like element.style.width and then asks for element.offsetHeight in the same frame, so the browser must measure again right away."
           }
         },
         {
           "@type": "Question",
-          "name": "Which CSS properties are completely safe to animate at 60–120 FPS?",
+          "name": "Which CSS properties are safe to animate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Only compositor-only properties—specifically transform (translate3d, scale, rotate) and opacity—can be animated without triggering geometric layout reflows or rasterization repaints."
+            "text": "Stick to transform (move, resize, rotate) and opacity. They don't make the browser re-measure or repaint the page."
           }
         },
         {
           "@type": "Question",
-          "name": "Why should developers use ResizeObserver instead of window resize event listeners?",
+          "name": "Why use ResizeObserver instead of the window resize event?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ResizeObserver is passive and notifies the application asynchronously after the browser layout phase has completed, preventing cascading reflow loops and reducing main-thread CPU utilization during window resizing."
+            "text": "ResizeObserver tells you about size changes after the browser has measured, so it avoids loops and uses less computer power."
           }
         }
       ]
@@ -223,42 +223,42 @@
     <span>/</span>
     <a href="/journal" class="hover:text-primary transition-colors">Journal</a>
     <span>/</span>
-    <span class="text-tertiary" aria-current="page">Eliminating Layout Thrashing</span>
+    <span class="text-tertiary" aria-current="page">Stop Layout Thrashing</span>
   </nav>
 
   <header class="mb-14">
     <div class="flex items-center gap-3 mb-4">
-      <span class="font-label-caps text-xs text-tertiary uppercase tracking-widest font-semibold">Performance Engineering</span>
+      <span class="font-label-caps text-xs text-tertiary uppercase tracking-widest font-semibold">Speed</span>
       <span class="text-on-surface-variant/75">•</span>
       <span class="font-label-caps text-xs text-on-surface-variant tracking-widest">7 min read</span>
     </div>
     <h1 class="font-display-xl text-[40px] sm:text-[56px] text-on-surface font-light tracking-tight leading-[0.96] mb-6">
-      Hardware Acceleration: Eliminating Layout Thrashing on Modern Browsers
+      Smooth Animations: Stop Layout Thrashing
     </h1>
     <p class="font-body-md text-base sm:text-lg text-on-surface-variant font-light leading-relaxed">
-      A practical guide on avoiding synchronous layout recalculations and utilizing GPU compositing layers for stutter-free 60–120 FPS web animations.
+      Layout thrashing means the browser keeps re-measuring the page. Here's how to stop it and keep animations smooth.
     </p>
   </header>
 
   <div class="flex flex-col gap-10 font-body-md text-on-surface-variant font-light text-base sm:text-lg leading-relaxed">
     
     <section class="flex flex-col gap-4">
-      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">1. The Browser Rendering Pipeline</h2>
+      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">1. How a Browser Draws a Page</h2>
       <p>
-        To eliminate animation jank, one must understand the 4 sequential phases modern browser rendering engines (Chromium Blink, WebKit, Gecko) execute to paint pixels onto a screen:
+        To fix choppy animation, first know the 4 steps a browser uses to draw a page:
       </p>
       <ol class="list-decimal pl-6 flex flex-col gap-2 text-sm sm:text-base">
-        <li><strong>Style Calculation (Recalculate Style):</strong> Matching CSS rules to DOM elements.</li>
-        <li><strong>Layout (Reflow):</strong> Computing exact geometric coordinates, widths, and heights for every box model.</li>
-        <li><strong>Paint:</strong> Rasterizing text, colors, images, and borders into GPU bitmap tiles.</li>
-        <li><strong>Composite:</strong> Stacking layers on the GPU compositor thread and drawing them to the screen.</li>
+        <li><strong>Style Calculation (Recalculate Style):</strong> It works out which CSS rules apply to each element.</li>
+        <li><strong>Layout (Reflow):</strong> It works out the size and place of every box.</li>
+        <li><strong>Paint:</strong> It turns text, colours and images into small picture tiles.</li>
+        <li><strong>Composite:</strong> It stacks the layers and shows them on screen.</li>
       </ol>
     </section>
 
     <section class="flex flex-col gap-4">
-      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">2. What Causes Forced Synchronous Layout Thrashing?</h2>
+      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">2. What Causes Layout Thrashing?</h2>
       <p>
-        Normally, the browser batches DOM mutations and executes layout once per frame before painting. However, if JavaScript writes a style property and then immediately reads a geometric property within the same frame, the browser is forced to halt script execution and synchronously calculate layout:
+        The browser normally waits and measures the page once per frame. But if your JavaScript changes a style and then asks for a size right away, the browser must stop and measure immediately:
       </p>
       
       <div class="p-6 rounded-2xl bg-surface-container/70 border border-white/[0.06] font-mono text-xs text-red-300 overflow-x-auto">
@@ -273,38 +273,38 @@ cards.forEach(card =&gt; {
       </div>
 
       <p>
-        In a loop of 100 elements, this forces 100 individual synchronous reflows within a single 16ms frame budget, dropping the frame rate from 60 FPS down to 10 FPS.
+        Do this 100 times in a loop and the browser measures 100 times in one frame. Your 60 FPS can drop to 10 FPS.
       </p>
     </section>
 
     <section class="flex flex-col gap-4">
-      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">3. How to Eliminate Layout Invalidation</h2>
+      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">3. How to Stop It</h2>
       <p>
-        We apply three golden architectural rules across all Aetherfolio interfaces:
+        We follow three simple rules:
       </p>
       <div class="p-6 rounded-2xl bg-surface-container/50 border border-white/[0.06] flex flex-col gap-4">
         <div>
-          <span class="font-label-caps text-xs text-tertiary uppercase tracking-widest font-semibold block mb-1">1. Batch Reads and Writes</span>
-          <p class="text-sm font-light text-on-surface-variant">Perform all geometric reads first (<code class="font-mono text-xs text-tertiary">getBoundingClientRect()</code>), and defer all style writes inside a single <code class="font-mono text-xs text-tertiary">requestAnimationFrame()</code> callback.</p>
+          <span class="font-label-caps text-xs text-tertiary uppercase tracking-widest font-semibold block mb-1">1. Group Reads and Writes</span>
+          <p class="text-sm font-light text-on-surface-variant">Do all the measuring first (<code class="font-mono text-xs text-tertiary">getBoundingClientRect()</code>), then do all style changes inside one <code class="font-mono text-xs text-tertiary">requestAnimationFrame()</code> callback.</p>
         </div>
         <div>
           <span class="font-label-caps text-xs text-primary uppercase tracking-widest font-semibold block mb-1">2. Use Passive Observers</span>
-          <p class="text-sm font-light text-on-surface-variant">Replace scroll and resize event listeners with passive <code class="font-mono text-xs text-primary">IntersectionObserver</code> and <code class="font-mono text-xs text-primary">ResizeObserver</code> APIs, which notify the main thread after composite passes.</p>
+          <p class="text-sm font-light text-on-surface-variant">Swap scroll and resize listeners for passive <code class="font-mono text-xs text-primary">IntersectionObserver</code> and <code class="font-mono text-xs text-primary">ResizeObserver</code> tools, which tell your code after the browser has finished drawing.</p>
         </div>
         <div>
           <span class="font-label-caps text-xs text-secondary uppercase tracking-widest font-semibold block mb-1">3. Animate Only Compositor Properties</span>
-          <p class="text-sm font-light text-on-surface-variant">Never animate <code class="font-mono text-xs text-secondary">width</code>, <code class="font-mono text-xs text-secondary">height</code>, <code class="font-mono text-xs text-secondary">top</code>, or <code class="font-mono text-xs text-secondary">margin</code>. Only animate <code class="font-mono text-xs text-secondary">transform: translate3d(...)</code>, <code class="font-mono text-xs text-secondary">scale(...)</code>, and <code class="font-mono text-xs text-secondary">opacity</code>, which execute directly on the GPU compositor thread with 0 layout reflows.</p>
+          <p class="text-sm font-light text-on-surface-variant">Never animate <code class="font-mono text-xs text-secondary">width</code>, <code class="font-mono text-xs text-secondary">height</code>, <code class="font-mono text-xs text-secondary">top</code>, or <code class="font-mono text-xs text-secondary">margin</code>. Only animate <code class="font-mono text-xs text-secondary">transform: translate3d(...)</code>, <code class="font-mono text-xs text-secondary">scale(...)</code>, and <code class="font-mono text-xs text-secondary">opacity</code>, which run on the graphics chip and never make the browser re-measure.</p>
         </div>
       </div>
     </section>
 
     <section class="flex flex-col gap-4">
-      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">4. Profiling in Chrome DevTools</h2>
+      <h2 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light">4. Check It in Chrome DevTools</h2>
       <p>
-        In Chrome DevTools under the <strong>Performance</strong> tab, forced synchronous layouts appear as red warning badges labeled <em>"Forced reflow is a likely bottleneck"</em>. By refactoring DOM interactions to rely strictly on CSS 3D transforms, animation frames consistently hit the 60–120 FPS green zone.
+        In Chrome DevTools, open the <strong>Performance</strong> tab. Forced measuring shows up as red warnings that say <em>"Forced reflow is a likely bottleneck"</em>. If you animate with CSS transforms instead, you can reach a smooth 60–120 FPS.
       </p>
       <p>
-        Interested in auditing your product's frontend performance? Explore our <a href="/services" class="text-tertiary hover:underline font-medium">Frontend Performance Auditing service</a> or <a href="/contact" class="text-primary hover:underline font-medium">contact us for a review</a>.
+        Want us to check your site's speed? See our <a href="/services" class="text-tertiary hover:underline font-medium">speed check service</a> or <a href="/contact" class="text-primary hover:underline font-medium">contact us for a review</a>.
       </p>
     </section>
 
@@ -313,44 +313,44 @@ cards.forEach(card =&gt; {
   <!-- In-Article FAQ Section -->
   <div class="mt-16 pt-10 border-t border-white/[0.06]">
     <div class="flex flex-col gap-2 mb-8">
-      <span class="font-label-caps text-xs text-tertiary uppercase tracking-widest font-semibold">Common Technical Questions</span>
-      <h3 class="font-display-xl text-2xl text-on-surface font-light">Layout &amp; Reflow Optimization FAQ</h3>
+      <span class="font-label-caps text-xs text-tertiary uppercase tracking-widest font-semibold">Common Questions</span>
+      <h3 class="font-display-xl text-2xl text-on-surface font-light">Page Speed Questions</h3>
     </div>
     <div class="flex flex-col divide-y divide-white/[0.08] border-y border-white/[0.08]">
       
         <details class="faq-item group py-5 cursor-pointer select-none transition-all">
           <summary class="flex items-center justify-between text-left gap-4 font-display-xl text-lg sm:text-xl text-on-surface group-hover:text-tertiary transition-colors list-none focus-visible:outline-none">
-            <span>What causes forced synchronous layout (layout thrashing) in browsers?</span>
+            <span>What causes layout thrashing in browsers?</span>
             <span class="w-7 h-7 rounded-full bg-surface-container-high/60 border border-white/10 flex items-center justify-center text-tertiary shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">
               <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
             </span>
           </summary>
           <div class="pt-3 pb-1 font-body-md text-sm text-on-surface-variant font-light leading-relaxed">
-            Layout thrashing occurs when JavaScript writes a CSS property that alters geometry (like element.style.width) and immediately queries a dimension (like element.offsetHeight) in the same frame, forcing the browser to synchronously recalculate layout.
+            It happens when JavaScript changes something like element.style.width and then asks for element.offsetHeight in the same frame, so the browser must measure again right away.
           </div>
         </details>
       
         <details class="faq-item group py-5 cursor-pointer select-none transition-all">
           <summary class="flex items-center justify-between text-left gap-4 font-display-xl text-lg sm:text-xl text-on-surface group-hover:text-tertiary transition-colors list-none focus-visible:outline-none">
-            <span>Which CSS properties are completely safe to animate at 60–120 FPS?</span>
+            <span>Which CSS properties are safe to animate?</span>
             <span class="w-7 h-7 rounded-full bg-surface-container-high/60 border border-white/10 flex items-center justify-center text-tertiary shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">
               <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
             </span>
           </summary>
           <div class="pt-3 pb-1 font-body-md text-sm text-on-surface-variant font-light leading-relaxed">
-            Only compositor-only properties—specifically transform (translate3d, scale, rotate) and opacity—can be animated without triggering geometric layout reflows or rasterization repaints.
+            Stick to transform (move, resize, rotate) and opacity. They don't make the browser re-measure or repaint the page.
           </div>
         </details>
       
         <details class="faq-item group py-5 cursor-pointer select-none transition-all">
           <summary class="flex items-center justify-between text-left gap-4 font-display-xl text-lg sm:text-xl text-on-surface group-hover:text-tertiary transition-colors list-none focus-visible:outline-none">
-            <span>Why should developers use ResizeObserver instead of window resize event listeners?</span>
+            <span>Why use ResizeObserver instead of the window resize event?</span>
             <span class="w-7 h-7 rounded-full bg-surface-container-high/60 border border-white/10 flex items-center justify-center text-tertiary shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">
               <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
             </span>
           </summary>
           <div class="pt-3 pb-1 font-body-md text-sm text-on-surface-variant font-light leading-relaxed">
-            ResizeObserver is passive and notifies the application asynchronously after the browser layout phase has completed, preventing cascading reflow loops and reducing main-thread CPU utilization during window resizing.
+            ResizeObserver tells you about size changes after the browser has measured, so it avoids loops and uses less computer power.
           </div>
         </details>
       
@@ -359,7 +359,7 @@ cards.forEach(card =&gt; {
 
   <footer class="mt-16 pt-10 border-t border-white/[0.06] flex items-center justify-between">
     <a href="/journal" class="font-label-caps text-xs text-tertiary uppercase tracking-widest hover:underline">&larr; Back to Journal</a>
-    <a href="/contact" class="tactile-press px-6 py-3 bg-paper-white text-background rounded-full font-label-caps text-xs uppercase tracking-widest font-semibold">Request a Performance Audit</a>
+    <a href="/contact" class="tactile-press px-6 py-3 bg-paper-white text-background rounded-full font-label-caps text-xs uppercase tracking-widest font-semibold">Ask for a Speed Check</a>
   </footer>
 </article>
 
@@ -392,7 +392,7 @@ cards.forEach(card =&gt; {
           <img src="/assets/aetherfolio-brand-lockup.webp?v=6" alt="Aetherfolio" class="h-10 sm:h-11 w-auto object-contain drop-shadow-md" style="height: 42px; width: auto;" />
         </a>
         <p class="font-body-md text-sm text-on-surface-variant max-w-sm leading-relaxed font-light">
-          Independent creative engineering studio. Custom-coded React &amp; Next.js platforms, interactive 3D WebGL interfaces, and high-performance frontend architecture — zero bloat, pure craftsmanship.
+          A small, independent web studio. We build fast websites, web apps and 3D web pages with clean code.
         </p>
         <div class="inline-flex items-center gap-3 text-xs font-label-caps text-on-surface-variant/80">
           <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
@@ -454,5 +454,6 @@ cards.forEach(card =&gt; {
   <script src="/config.js?v=20260830_v2" defer></script>
   
   <script src="/js/app.js?v=20260915_1" defer></script>
+<script src="/js/blur.js?v=1" defer></script>
 </body>
 </html>
