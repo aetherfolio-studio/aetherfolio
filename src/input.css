@@ -163,7 +163,7 @@ footer p, footer a {
 /* Custom Cursors STRICTLY restricted to desktop devices with a mouse */
 @media (hover: hover) and (pointer: fine) and (min-width: 1025px) {
   html:not(.touch-device), html:not(.touch-device) body {
-    cursor: url('/assets/cursor-default-38.png') 4 2, auto;
+    cursor: auto;
   }
   html:not(.touch-device) a, 
   html:not(.touch-device) button, 
@@ -176,7 +176,7 @@ footer p, footer a {
   html:not(.touch-device) .border-beam-card, 
   html:not(.touch-device) .chip, 
   html:not(.touch-device) .project-card {
-    cursor: url('/assets/cursor-pointer-38.png') 6 2, pointer !important;
+    cursor: pointer !important;
   }
 }
 

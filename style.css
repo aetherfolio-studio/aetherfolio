@@ -75,7 +75,7 @@ html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  cursor: url('/assets/cursor-default-38.png') 4 2, auto;
+  cursor: auto;
 }
 
 body {
@@ -85,7 +85,7 @@ body {
   line-height: 1.6;
   transition: background-color var(--transition-slow), color var(--transition-slow);
   overflow-x: hidden;
-  cursor: url('/assets/cursor-default-38.png') 4 2, auto;
+  cursor: auto;
 }
 
 ::selection {
@@ -97,7 +97,7 @@ a {
   color: inherit;
   text-decoration: none;
   transition: color var(--transition-fast);
-  cursor: url('/assets/cursor-pointer-38.png') 6 2, pointer !important;
+  cursor: pointer !important;
 }
 
 img {
@@ -107,7 +107,7 @@ img {
 
 button, input[type="button"], input[type="submit"], [role="button"], .tactile-press, .nav-link-underline, .border-beam-card {
   font-family: inherit;
-  cursor: url('/assets/cursor-pointer-38.png') 6 2, pointer !important;
+  cursor: pointer !important;
   border: none;
   background: none;
   color: inherit;
@@ -1210,7 +1210,7 @@ body.custom-cursor-active textarea {
   position: absolute;
   top: -16px; left: -16px; /* Center 32x32 dot */
   width: 32px; height: 32px;
-  background-image: url('cursor.png');
+  background-image: none;
   background-size: contain;
   background-repeat: no-repeat;
   background-color: transparent;
