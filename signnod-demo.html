@@ -67,6 +67,7 @@ h2{font-size:clamp(20px,3.2vw,32px);margin:6px 0}
 .egg{width:130px;height:168px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:#fff;display:grid;place-items:center;box-shadow:0 14px 30px #0c1a5426;animation:wobble 1.6s ease-in-out infinite}
 .egg:after{content:'';width:62px;height:62px;border-radius:50%;background:var(--sun)}
 @keyframes wobble{25%{rotate:-6deg}75%{rotate:6deg}}
+footer a{color:var(--ink);font-weight:700;display:inline-block;padding:8px 0}
 footer{font-size:12.5px;text-align:center;padding:12px 20px;opacity:.85}
 .flash{animation:flash 1.4s ease 3}
 @keyframes flash{50%{--a:#ffd02e;--b:#ffd02e}}
@@ -96,7 +97,7 @@ footer{font-size:12.5px;text-align:center;padding:12px 20px;opacity:.85}
   <div class="row"><button class="btn" id="skip" hidden>Skip to the end</button><button class="btn dark" id="next">Ask something else</button></div>
 </section>
 </main>
-<footer>Demo of SignNod by Aetherfolio. The signers are made by computer. Deaf signers haven't tested the app yet.</footer>
+<footer>Demo of SignNod by Aetherfolio. The signers are made by computer. Deaf signers haven't tested the app yet.<br><a href="/contact">Serious about buying a site from me? Contact me to ask about more live-app credits.</a></footer>
 <script>
 const V=["/assets/signnod-demo/0.mp4", "/assets/signnod-demo/1.mp4", "/assets/signnod-demo/2.mp4", "/assets/signnod-demo/3.mp4", "/assets/signnod-demo/4.mp4", "/assets/signnod-demo/5.mp4"],P=["/assets/signnod-demo/0.jpg", "/assets/signnod-demo/1.jpg", "/assets/signnod-demo/2.jpg", "/assets/signnod-demo/3.jpg", "/assets/signnod-demo/4.jpg", "/assets/signnod-demo/5.jpg"];
 const $=s=>document.querySelector(s),clip=$('#clip');
