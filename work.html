@@ -48,7 +48,7 @@
   
   <!-- Compiled Production Stylesheet (Zero Runtime JS Dependencies) -->
   <link rel="stylesheet" href="/css/main.css?v=20260915_1"/>
-  <link rel="stylesheet" href="/css/polish.css?v=12"/>
+  <link rel="stylesheet" href="/css/polish.css?v=13"/>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -237,66 +237,9 @@
   </p>
 </section>
 
-<!-- Projects -->
-<section class="pj-wrap w-full px-4 sm:px-6 lg:px-margin-edge relative z-10" aria-label="Our projects">
-  <article class="pj pj-sign">
-    <div class="pj-top">
-      <div class="pj-text">
-        <span class="pj-tag">App · Sign language</span>
-        <h2>SignNod</h2>
-        <p>An assistant you sign to. It reads American Sign Language, waits for your yes, then answers in words and in sign.</p>
-        <p>We designed and built the app on Sign-Speak's IRIS 5 sign language AI.</p>
-        <p class="pj-note">Pictures are from the real app. The signers are made by computer. Deaf signers haven't tested it yet.</p>
-      </div>
-      <figure><img src="/assets/projects/signnod-weather.webp?v=1" alt="SignNod answering a weather question in words and sign" width="1280" height="720" loading="lazy"/></figure>
-    </div>
-    <h3>It checks before it acts.</h3>
-    <div class="pj-row pj-three">
-      <figure><img src="/assets/projects/signnod-sign.webp?v=1" alt="SignNod recording a person signing" width="1280" height="720" loading="lazy"/><figcaption><b>You sign</b>Raise a hand to start. No need to speak or press a button.</figcaption></figure>
-      <figure><img src="/assets/projects/signnod-confirm.webp?v=1" alt="SignNod showing your words and asking for a yes" width="1280" height="720" loading="lazy"/><figcaption><b>You say yes</b>You see your words first, so you can fix a mistake.</figcaption></figure>
-      <figure><img src="/assets/projects/signnod-timer.webp?v=1" alt="SignNod showing a running timer" width="1280" height="720" loading="lazy"/><figcaption><b>It does the job</b>Here it sets a timer. The screen flashes when time is up.</figcaption></figure>
-    </div>
-  </article>
-
-  <article class="pj">
-    <div class="pj-top pj-flip">
-      <div class="pj-text">
-        <span class="pj-tag">Website concept · Homes</span>
-        <h2>Aurelle</h2>
-        <p>A website concept for homes you want to walk into. Quiet pages, big light, and an easy way to ask about a home.</p>
-        <p>We designed and coded it with eight home pages, saved homes and a viewing request page.</p>
-      </div>
-      <figure><img src="/assets/projects/aurelle.webp?v=1" alt="Aurelle home page showing a white villa with a pool" width="1280" height="811" loading="lazy"/></figure>
-    </div>
-  </article>
-
-  <article class="pj pj-game">
-    <figure><img src="/assets/projects/seven-days.webp?v=1" alt="The small spirit from Seven Days in a village at night" width="1280" height="720" loading="lazy"/></figure>
-    <div class="pj-bar">
-      <div class="pj-text">
-        <span class="pj-tag">Game</span>
-        <h2>Seven Days</h2>
-        <p>A game about a small spirit with one week to help a village.</p>
-      </div>
-      <a class="pj-btn bg-paper-white" href="https://aetherfolio-studio.itch.io/seven-days" target="_blank" rel="noopener noreferrer">Play on itch.io &rarr;</a>
-    </div>
-    <div class="pj-row pj-two">
-      <figure><img src="/assets/projects/seven-days-rain.webp?v=1" alt="Rain falling on a field in Seven Days" width="960" height="552" loading="lazy"/><figcaption>Bring rain to a dry field and mend homes.</figcaption></figure>
-      <figure><img src="/assets/projects/seven-days-night.webp?v=1" alt="Villagers with torches on the last night in Seven Days" width="960" height="552" loading="lazy"/><figcaption>Watch neighbours start to help each other.</figcaption></figure>
-    </div>
-  </article>
-
-  <article class="pj pj-red">
-    <div class="pj-top">
-      <div class="pj-text">
-        <span class="pj-tag">Game · Earlier work</span>
-        <h2>The Red Files</h2>
-        <p>A short puzzle horror game.</p>
-        <a class="pj-btn bg-paper-white" href="https://aetherfolio-studio.itch.io/the-red-files" target="_blank" rel="noopener noreferrer">Play on itch.io &rarr;</a>
-      </div>
-      <figure><img src="/assets/projects/red-files.webp?v=1" alt="A dark corridor with red floor lights in The Red Files" width="900" height="506" loading="lazy"/></figure>
-    </div>
-  </article>
+<!-- Projects (filled from js/projects.js) -->
+<section class="w-full px-4 sm:px-6 lg:px-margin-edge relative z-10" aria-label="Our projects">
+  <div id="projects" class="wk"></div>
 </section>
 
 <!-- Projects Showcase with Asymmetric Editorial Rhythm -->
@@ -448,6 +391,7 @@
   <script src="/config.js?v=20260830_v2" defer></script>
   
   <script src="/js/app.js?v=20261002_copy" defer></script>
+<script src="/js/projects.js?v=1" defer></script>
 <script src="/js/blur.js?v=5" defer></script>
 <script src="/js/motion.js?v=1" defer></script>
 <script src="/js/decor.js?v=3" defer></script>
