@@ -3,6 +3,6 @@
   "buildCommand": "",
   "outputDirectory": ".",
   "redirects": [
-    { "source": "/(.*)", "destination": "https://aetherfolio.pages.dev/$1", "permanent": true }
+    { "source": "/((?!googleaee5ea0ad9495c00).*)", "destination": "https://aetherfolio.pages.dev/$1", "permanent": true }
   ]
 }
