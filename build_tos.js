@@ -363,12 +363,7 @@ const kairoJsonLd = {
       "description": "Technical case study detailing the architectural design, 60fps Canvas 2D telemetry engine, 3D spatial digital twin, and Next.js 15 implementation of Kairo Hospital OS.",
       "url": "https://aetherfolio.vercel.app/work/kairo",
       "image": "https://aetherfolio.vercel.app/assets/og/og-kairo.png",
-      "author": {
-        "@type": "Person",
-        "name": "Anjali Kadian",
-        "jobTitle": "Lead Creative Engineer",
-        "sameAs": ["https://github.com/aetherfolio-studio"]
-      },
+      "author": {"@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.vercel.app"},
       "publisher": {
         "@type": "Organization",
         "name": "Aetherfolio Studio",
@@ -711,7 +706,7 @@ const servicesContent = `
             <strong class="text-on-surface font-medium">What You Need:</strong> A modern web application or SaaS platform that requires scalable architecture, complex state management, and reliable data flows without falling into generic template traps or technical debt.
           </p>
           <p>
-            <strong class="text-on-surface font-medium">What I Build:</strong> Bespoke full-stack web applications engineered with Next.js 15, React 19, TypeScript, and Supabase / PostgreSQL. From authenticated user portals to high-frequency operational dashboards (such as our <a href="/work/kairo" class="text-primary hover:underline font-medium">Kairo Hospital OS benchmark</a>).
+            <strong class="text-on-surface font-medium">What We Build:</strong> Bespoke full-stack web applications engineered with Next.js 15, React 19, TypeScript, and Supabase / PostgreSQL. From authenticated user portals to high-frequency operational dashboards (such as our <a href="/work/kairo" class="text-primary hover:underline font-medium">Kairo Hospital OS benchmark</a>).
           </p>
           <p>
             <strong class="text-on-surface font-medium">How It Is Engineered:</strong> Pure TypeScript with React Server Components for zero client bundle bloat, row-level security policies, sub-second edge routing, and automated continuous deployment.
@@ -740,7 +735,7 @@ const servicesContent = `
             <strong class="text-on-surface font-medium">What You Need:</strong> A memorable, high-impact digital presence that visually separates your company from competitors, without causing frame drops or draining device batteries.
           </p>
           <p>
-            <strong class="text-on-surface font-medium">What I Build:</strong> Custom Three.js geometries, GLSL fragment shaders, interactive fluid dynamics, and responsive particle fields that elevate your brand story into an engaging experience.
+            <strong class="text-on-surface font-medium">What We Build:</strong> Custom Three.js geometries, GLSL fragment shaders, interactive fluid dynamics, and responsive particle fields that elevate your brand story into an engaging experience.
           </p>
           <p>
             <strong class="text-on-surface font-medium">How It Is Engineered:</strong> Handcrafted WebGL pipelines engineered for smooth 60–120 FPS performance on supported hardware, employing downsampled render buffers and visibility-observer pausing to protect CPU/GPU resources.
@@ -769,7 +764,7 @@ const servicesContent = `
             <strong class="text-on-surface font-medium">What You Need:</strong> A product launch or marketing website that commands immediate authority, communicates commercial value in seconds, and guides high-value visitors directly toward inquiry.
           </p>
           <p>
-            <strong class="text-on-surface font-medium">What I Build:</strong> Editorial-grade landing pages crafted with distinct typography, refined microinteractions, and clear qualification funnels tailored specifically to founders and buyers.
+            <strong class="text-on-surface font-medium">What We Build:</strong> Editorial-grade landing pages crafted with distinct typography, refined microinteractions, and clear qualification funnels tailored specifically to founders and buyers.
           </p>
           <p>
             <strong class="text-on-surface font-medium">How It Is Engineered:</strong> Zero template dependencies, sub-second First Contentful Paint, semantic HTML structure, strict OpenGraph and JSON-LD schema, and accessible interaction patterns.
@@ -798,7 +793,7 @@ const servicesContent = `
             <strong class="text-on-surface font-medium">What You Need:</strong> Remediation of slow, unresponsive interfaces that drop frames during scroll, trigger high bounce rates, or fail mobile performance audits.
           </p>
           <p>
-            <strong class="text-on-surface font-medium">What I Build:</strong> Deep architectural audits and targeted refactoring that remove layout thrashing, purge unused client dependencies, and optimize asset delivery.
+            <strong class="text-on-surface font-medium">What We Build:</strong> Deep architectural audits and targeted refactoring that remove layout thrashing, purge unused client dependencies, and optimize asset delivery.
           </p>
           <p>
             <strong class="text-on-surface font-medium">How It Is Engineered:</strong> Profiling via Chrome DevTools and Web Vitals APIs, transitioning CSS animations to GPU composite layers, and tuning codebases to target 100/100 Lighthouse Performance scores and pass Core Web Vitals.
@@ -1020,11 +1015,11 @@ assemblePage({
 const aboutFaqItems = [
   {
     q: "What is Aetherfolio Studio?",
-    a: 'Aetherfolio is an independent creative engineering practice founded by lead engineer Anjali Kadian, dedicated to crafting bespoke digital experiences, 3D WebGL interfaces, and high-performance Next.js platforms.'
+    a: 'Aetherfolio is an independent creative engineering practice  dedicated to crafting bespoke digital experiences, 3D WebGL interfaces, and high-performance Next.js platforms.'
   },
   {
     q: "Who works on client projects at Aetherfolio?",
-    a: 'You work directly with lead engineer Anjali Kadian from initial architectural conception and design prototyping to final code delivery and edge deployment. We do not use intermediary account managers or outsource development to junior contractors.'
+    a: 'You work directly with the Aetherfolio team from initial architectural conception and design prototyping to final code delivery and edge deployment. We do not use intermediary account managers or outsource development to junior contractors.'
   },
   {
     q: "What makes Aetherfolio different from a traditional web agency?",
@@ -1049,8 +1044,8 @@ const aboutJsonLd = {
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://aetherfolio.vercel.app/about#anjali-kadian",
-      "name": "Anjali Kadian",
+      "@id": "https://aetherfolio.vercel.app/about#studio",
+      "name": "Aetherfolio",
       "jobTitle": "Creative Engineer & Studio Founder",
       "worksFor": {
         "@type": "Organization",
@@ -1094,7 +1089,7 @@ const aboutContent = `
   </h1>
 
   <p class="font-body-lg text-lg sm:text-xl text-on-surface-variant max-w-3xl mx-auto font-light leading-relaxed mb-12">
-    Aetherfolio is the independent creative engineering practice of <strong>Anjali Kadian</strong>. I partner with founders, visionary brands, and product teams to design and code bespoke digital experiences that reject template fatigue.
+    Aetherfolio is the independent creative engineering practice of <strong>Aetherfolio</strong>. I partner with founders, visionary brands, and product teams to design and code bespoke digital experiences that reject template fatigue.
   </p>
 </section>
 
@@ -1159,17 +1154,17 @@ const aboutContent = `
       </div>
       <div class="flex flex-col gap-4">
         <div>
-          <span class="font-label-caps text-xs text-primary tracking-widest uppercase font-semibold">The Studio Lead</span>
-          <h3 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light mt-1">Anjali Kadian</h3>
-          <p class="text-xs font-label-caps text-on-surface-variant/80">Independent Creative Engineer &amp; Founder</p>
+          <span class="font-label-caps text-xs text-primary tracking-widest uppercase font-semibold">The Studio</span>
+          <h3 class="font-display-xl text-2xl sm:text-3xl text-on-surface font-light mt-1">Aetherfolio</h3>
+          <p class="text-xs font-label-caps text-on-surface-variant/80">Independent Creative Engineering Studio</p>
         </div>
 
         <p class="font-body-md text-sm sm:text-base text-on-surface-variant font-light leading-relaxed">
-          I founded Aetherfolio out of a belief that modern digital experiences shouldn't have to choose between artistic distinction and engineering rigor. Too many commercial websites rely on sluggish template builders, generic themes, or bloated component packs that make ambitious companies look interchangeable.
+          Aetherfolio started out of a belief that modern digital experiences shouldn't have to choose between artistic distinction and engineering rigor. Too many commercial websites rely on sluggish template builders, generic themes, or bloated component packs that make ambitious companies look interchangeable.
         </p>
 
         <p class="font-body-md text-sm sm:text-base text-on-surface-variant font-light leading-relaxed">
-          I care about the craft: typographic cadence, responsive GPU shaders, sub-second edge routing, and clean, type-safe Next.js codebases. When you commission a project with Aetherfolio, you collaborate directly with me from the first architectural review to final DNS cutover. No account managers, no junior handoffs, and 100% intellectual property ownership upon completion.
+          We care about the craft: typographic cadence, responsive GPU shaders, sub-second edge routing, and clean, type-safe Next.js codebases. When you commission a project with Aetherfolio, you collaborate directly with us from the first architectural review to final DNS cutover. No account managers, no junior handoffs, and 100% intellectual property ownership upon completion.
         </p>
 
         <div class="flex items-center gap-6 pt-2">
@@ -1222,8 +1217,8 @@ ${renderFaqSection({
 assemblePage({
   filename: 'about.html',
   activeRoute: '/about',
-  title: 'About Anjali Kadian — Freelance Next.js & WebGL Developer | Aetherfolio',
-  description: 'Anjali Kadian is a freelance Next.js and WebGL developer specializing in custom-coded React platforms, 60FPS shader interfaces, and zero-bloat frontend architecture.',
+  title: 'About Aetherfolio — Freelance Next.js & WebGL Developer | Aetherfolio',
+  description: 'Aetherfolio is a freelance Next.js and WebGL developer specializing in custom-coded React platforms, 60FPS shader interfaces, and zero-bloat frontend architecture.',
   canonicalUrl: 'https://aetherfolio.vercel.app/about',
   ogImage: 'https://aetherfolio.vercel.app/assets/og/og-home.png',
   jsonLd: aboutJsonLd,
@@ -1384,11 +1379,7 @@ const article1JsonLd = {
       "@id": "https://aetherfolio.vercel.app/journal/webgl-fluid-dynamics-at-60fps#article",
       "headline": "Engineering 60FPS Fluid Dynamics & Shader Pipelines in Pure WebGL",
       "description": "A comprehensive guide on implementing a Navier-Stokes Eulerian fluid solver and GLSL liquid shaders in WebGL 2.0 with Ping-Pong Framebuffer Objects.",
-      "author": {
-        "@type": "Person",
-        "name": "Anjali Kadian",
-        "jobTitle": "Lead Creative Engineer"
-      },
+      "author": {"@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.vercel.app"},
       "publisher": {
         "@type": "Organization",
         "name": "Aetherfolio Studio",
@@ -1586,11 +1577,7 @@ const article2JsonLd = {
       "@id": "https://aetherfolio.vercel.app/journal/zero-bloat-frontend-architecture#article",
       "headline": "Zero-Bloat Architecture: Building High-Scale Next.js Experiences Without Template Fatigue",
       "description": "How to architect high-scale Next.js web applications with React Server Components, minimal client-side JavaScript, and sub-second First Contentful Paint.",
-      "author": {
-        "@type": "Person",
-        "name": "Anjali Kadian",
-        "jobTitle": "Lead Creative Engineer"
-      },
+      "author": {"@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.vercel.app"},
       "publisher": {
         "@type": "Organization",
         "name": "Aetherfolio Studio",
@@ -1758,11 +1745,7 @@ const article3JsonLd = {
       "@id": "https://aetherfolio.vercel.app/journal/eliminating-layout-thrashing-gpu#article",
       "headline": "Hardware Acceleration: Eliminating Layout Thrashing on Modern Browsers",
       "description": "A practical guide to browser rendering pipelines, avoiding forced synchronous reflows, and utilizing GPU layer promotion for butter-smooth 60–120 FPS web animations.",
-      "author": {
-        "@type": "Person",
-        "name": "Anjali Kadian",
-        "jobTitle": "Lead Creative Engineer"
-      },
+      "author": {"@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.vercel.app"},
       "publisher": {
         "@type": "Organization",
         "name": "Aetherfolio Studio",
@@ -1924,7 +1907,7 @@ const contactFaqItems = [
   },
   {
     q: "What happens after I submit an inquiry?",
-    a: 'I personally review your project requirements and respond within 24 hours with direct architectural feedback, preliminary feasibility analysis, and an estimated timeline. If the project is a good mutual fit, we schedule a discovery call to finalize milestones.'
+    a: 'We review your project requirements and respond within 24 hours with direct architectural feedback, preliminary feasibility analysis, and an estimated timeline. If the project is a good mutual fit, we schedule a discovery call to finalize milestones.'
   },
   {
     q: "Do you work with clients outside your home country?",
@@ -1977,7 +1960,7 @@ const contactContent = `
   </h1>
 
   <p class="font-body-lg text-lg sm:text-xl text-on-surface-variant max-w-2xl mx-auto font-light leading-relaxed mb-6">
-    Tell me what you want to build. I personally review every inquiry and reply with direct architectural feedback, fixed scope, and timeline guidance within 24 hours.
+    Tell us what you want to build. We review every inquiry and reply with direct architectural feedback, fixed scope, and timeline guidance within 24 hours.
   </p>
 </section>
 
@@ -2041,7 +2024,7 @@ const contactContent = `
         <div class="flex flex-col gap-3">
           <div class="flex items-center justify-between">
             <label class="font-label-caps text-xs text-on-surface-variant uppercase tracking-widest">Project Category</label>
-            <span class="text-xs text-on-surface-variant/70 font-light hidden sm:inline">Not sure which fits? Describe your goals below and I'll help scope it.</span>
+            <span class="text-xs text-on-surface-variant/70 font-light hidden sm:inline">Not sure which fits? Describe your goals below and we'll help scope it.</span>
           </div>
           <div class="flex flex-wrap gap-3">
             <label class="cursor-pointer">
@@ -2111,7 +2094,7 @@ const contactContent = `
         <div class="flex flex-col gap-1">
           <span class="font-display-xl text-2xl text-primary font-light">01</span>
           <h4 class="font-display-xl text-base text-on-surface font-light">Review Brief</h4>
-          <p class="font-body-md text-xs text-on-surface-variant font-light leading-relaxed">I personally review your product goals, technical requirements, and reference links.</p>
+          <p class="font-body-md text-xs text-on-surface-variant font-light leading-relaxed">We review your product goals, technical requirements, and reference links.</p>
         </div>
         <div class="flex flex-col gap-1">
           <span class="font-display-xl text-2xl text-secondary font-light">02</span>
@@ -2302,7 +2285,7 @@ const nextjsDevContent = `
       Services
     </h1>
     <p class="font-body-lg text-lg sm:text-xl text-on-surface-variant max-w-3xl font-light leading-relaxed mb-10">
-      Bespoke Next.js 15 applications, React SaaS platforms, and high-performance marketing sites engineered from scratch by <a href="/about" class="text-secondary hover:underline font-medium">Anjali Kadian</a>. Zero template bloat. Delivered with complete TypeScript codebases and full IP ownership.
+      Bespoke Next.js 15 applications, React SaaS platforms, and high-performance marketing sites engineered from scratch by <a href="/about" class="text-secondary hover:underline font-medium">Aetherfolio</a>. Zero template bloat. Delivered with complete TypeScript codebases and full IP ownership.
     </p>
     <div class="flex flex-wrap gap-3 mb-12">
       <a href="/contact" class="tactile-press px-8 py-4 bg-paper-white text-background font-label-caps text-xs uppercase tracking-widest rounded-full font-semibold shadow-lg hover:bg-surface-tint transition-all">Start a Next.js Project &rarr;</a>
@@ -2460,7 +2443,7 @@ assemblePage({
   filename: 'services/nextjs-development.html',
   activeRoute: '/services',
   title: 'Custom Next.js Development Services — Aetherfolio Studio',
-  description: 'Bespoke Next.js 15 development: SaaS platforms, marketing sites, App Router migration, and performance optimization by Anjali Kadian at Aetherfolio. Zero templates, full TypeScript, Lighthouse Performance — 100/100 Target.',
+  description: 'Bespoke Next.js 15 development: SaaS platforms, marketing sites, App Router migration, and performance optimization by Aetherfolio at Aetherfolio. Zero templates, full TypeScript, Lighthouse Performance — 100/100 Target.',
   canonicalUrl: 'https://aetherfolio.vercel.app/services/nextjs-development',
   ogImage: 'https://aetherfolio.vercel.app/assets/og/og-nextjs.png',
   jsonLd: nextjsDevBreadcrumb,
@@ -2674,7 +2657,7 @@ assemblePage({
   filename: 'services/webgl-development.html',
   activeRoute: '/services',
   title: 'WebGL & Three.js Development Services — Aetherfolio Studio',
-  description: 'Custom WebGL 2.0 and Three.js development: GLSL shaders, Navier-Stokes fluid simulations, 3D brand experiences, and GPU particle systems at 60FPS. Engineered by Anjali Kadian at Aetherfolio.',
+  description: 'Custom WebGL 2.0 and Three.js development: GLSL shaders, Navier-Stokes fluid simulations, 3D brand experiences, and GPU particle systems at 60FPS. Engineered by Aetherfolio at Aetherfolio.',
   canonicalUrl: 'https://aetherfolio.vercel.app/services/webgl-development',
   ogImage: 'https://aetherfolio.vercel.app/assets/og/og-webgl.png',
   jsonLd: webglDevBreadcrumb,

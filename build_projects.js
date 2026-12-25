@@ -98,7 +98,7 @@ function getFooter() {
           Have a project in mind?
         </h2>
         <p class="font-body-lg text-lg text-on-surface-variant font-light leading-relaxed mt-2">
-          Tell me what you want to build. I will reply within 24 hours.
+          Tell us what you want to build. We will reply within 24 hours.
         </p>
       </div>
       <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
@@ -116,7 +116,7 @@ function getFooter() {
           <span>Aetherfolio</span>
         </a>
         <p class="font-body-md text-sm text-on-surface-variant max-w-sm leading-relaxed font-light">
-          Independent creative engineering studio founded by <strong>Anjali Kadian</strong>. Custom-coded React &amp; Next.js platforms, interactive 3D WebGL interfaces, and high-performance frontend architecture — zero bloat, pure craftsmanship.
+          Independent creative engineering studio founded by <strong>Aetherfolio</strong>. Custom-coded React &amp; Next.js platforms, interactive 3D WebGL interfaces, and high-performance frontend architecture — zero bloat, pure craftsmanship.
         </p>
         <div class="inline-flex items-center gap-3 text-xs font-label-caps text-on-surface-variant/80">
           <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>

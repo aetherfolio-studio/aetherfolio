@@ -596,7 +596,7 @@ function initContactForm() {
                 });
                 if (banner) {
                     banner.className = 'p-6 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 font-body-md text-sm';
-                    banner.textContent = `Inquiry received! Thank you, ${nameInput.value.trim()}. I will reply with next steps within 24 hours.`;
+                    banner.textContent = `Inquiry received! Thank you, ${nameInput.value.trim()}. We will reply with next steps within 24 hours.`;
                     banner.classList.remove('hidden');
                 }
                 form.reset();

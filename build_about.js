@@ -11,15 +11,7 @@ const homepageJsonLd = {
       "logo": "https://aetherfolio.vercel.app/logo.png",
       "image": "https://aetherfolio.vercel.app/assets/og/og-home.png",
       "description": "Independent creative engineering studio specializing in bespoke Next.js platforms, interactive 3D WebGL interfaces, and high-performance frontend architecture for startups and ambitious brands.",
-      "founder": {
-        "@type": "Person",
-        "@id": "https://aetherfolio.vercel.app/#anjali-kadian",
-        "name": "Anjali Kadian",
-        "jobTitle": "Creative Engineer & Studio Lead",
-        "sameAs": [
-          "https://github.com/aetherfolio-studio"
-        ]
-      },
+      "founder": {"@type": "Organization", "name": "Aetherfolio Studio", "url": "https://aetherfolio.vercel.app"},
       "areaServed": "Worldwide",
       "priceRange": "$1,500 - $15,000+",
       "knowsAbout": [
@@ -124,7 +116,7 @@ const homepageContent = `
     
     <div class="flex flex-col gap-4 max-w-2xl">
       <span class="font-label-caps text-xs text-primary tracking-[0.25em] uppercase font-semibold">01 // The Studio Distinction</span>
-      <h2 class="font-display-xl text-4xl sm:text-5xl text-on-surface font-light">Why work with me?</h2>
+      <h2 class="font-display-xl text-4xl sm:text-5xl text-on-surface font-light">Why work with us?</h2>
       <p class="font-body-lg text-base sm:text-lg text-on-surface-variant font-light leading-relaxed">
         Most agency sites rely on sluggish WordPress themes, fragile Webflow setups, or bloated component packs. I engineer bespoke, production-grade web systems that make your business look authoritative and perform flawlessly.
       </p>
@@ -175,7 +167,7 @@ const homepageContent = `
           </div>
           <h3 class="font-display-xl text-2xl text-on-surface font-light">Direct Senior Partnership</h3>
           <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">
-            No junior account managers, sales intermediaries, or agency markups. You work directly with lead engineer Anjali Kadian from architectural discovery to launch.
+            No junior account managers, sales intermediaries, or agency markups. You work directly with the Aetherfolio team from architectural discovery to launch.
           </p>
         </div>
         <div class="text-xs font-label-caps text-tertiary uppercase tracking-widest">
@@ -591,7 +583,7 @@ const homepageContent = `
     <div class="text-center flex flex-col items-center gap-4">
       <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-surface-container/60 border border-white/10 backdrop-blur-md">
         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-        <span class="font-label-caps text-[11px] text-on-surface tracking-[0.25em] uppercase font-medium">Direct Founder Contact</span>
+        <span class="font-label-caps text-[11px] text-on-surface tracking-[0.25em] uppercase font-medium">Direct Studio Contact</span>
       </div>
 
       <h2 class="font-display-xl text-4xl sm:text-6xl text-on-surface font-light tracking-tight">
@@ -599,7 +591,7 @@ const homepageContent = `
       </h2>
 
       <p class="font-body-lg text-base sm:text-lg text-on-surface-variant max-w-xl font-light leading-relaxed">
-        Tell me what you want to build. I personally review every inquiry and reply with direct architectural feedback and timeline guidance within 24 hours.
+        Tell us what you want to build. We review every inquiry and reply with direct architectural feedback and timeline guidance within 24 hours.
       </p>
     </div>
 
@@ -659,7 +651,7 @@ const homepageContent = `
         <div class="flex flex-col gap-3">
           <div class="flex items-center justify-between">
             <label class="font-label-caps text-xs text-on-surface-variant uppercase tracking-widest">Project Type</label>
-            <span class="text-xs text-on-surface-variant/70 font-light hidden sm:inline">Not sure? Describe what you want below and I'll help scope it.</span>
+            <span class="text-xs text-on-surface-variant/70 font-light hidden sm:inline">Not sure? Describe what you want below and we'll help scope it.</span>
           </div>
           <div class="flex flex-wrap gap-3">
             <label class="cursor-pointer">
@@ -726,7 +718,7 @@ const homepageContent = `
         <div class="flex flex-col gap-1">
           <span class="font-display-xl text-2xl text-primary font-light">01</span>
           <h4 class="font-display-xl text-base text-on-surface font-light">Review Brief</h4>
-          <p class="font-body-md text-xs text-on-surface-variant font-light leading-relaxed">I personally analyze your product requirements, design references, and goals.</p>
+          <p class="font-body-md text-xs text-on-surface-variant font-light leading-relaxed">We analyze your product requirements, design references, and goals.</p>
         </div>
         <div class="flex flex-col gap-1">
           <span class="font-display-xl text-2xl text-secondary font-light">02</span>
@@ -749,7 +741,7 @@ const homepageContent = `
     <!-- Direct Email Fallback with 1-Click Copy -->
     <div class="text-center flex flex-col items-center gap-3">
       <p class="font-body-md text-sm text-on-surface-variant font-light">
-        Prefer direct email? Reach out directly to founder Anjali Kadian:
+        Prefer direct email? Reach out directly to us:
       </p>
       <button id="copyEmailBtn" class="tactile-press inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-surface-container/60 hover:bg-surface-container-high border border-white/10 text-primary font-mono text-xs transition-all">
         <span id="emailDisplay">aether.getyourownsite@gmail.com</span>
@@ -766,7 +758,7 @@ assemblePage({
   filename: 'index.html',
   activeRoute: '/',
   title: 'Aetherfolio — Bespoke Next.js & WebGL Engineering Studio for Startups',
-  description: 'Independent creative engineering studio founded by Anjali Kadian. I build premium, high-converting Next.js websites and custom WebGL systems for startups and ambitious brands.',
+  description: 'Independent creative engineering studio founded by Aetherfolio. I build premium, high-converting Next.js websites and custom WebGL systems for startups and ambitious brands.',
   canonicalUrl: 'https://aetherfolio.vercel.app/',
   ogImage: 'https://aetherfolio.vercel.app/assets/og/og-home.png',
   jsonLd: homepageJsonLd,
