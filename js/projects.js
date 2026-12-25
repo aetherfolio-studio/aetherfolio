@@ -3,6 +3,7 @@
 var PROJECTS = [
   {
     name: 'SignNod', tag: 'App · Sign language',
+    link: ['Try the demo', '/signnod-demo'],
     short: 'An assistant you sign to.',
     text: [
       'An assistant you sign to. It reads American Sign Language, waits for your yes, then answers in words and in sign.',
