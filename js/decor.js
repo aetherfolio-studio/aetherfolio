@@ -54,8 +54,8 @@
   main.insertBefore(box, main.firstChild);
 
   // phones: turn long stacks of cards into side-swipe rows
-  if (matchMedia('(max-width:639px)').matches) {
-    [].forEach.call(document.querySelectorAll('main .grid, body>section .grid'), function (g) {
+  if (matchMedia('(max-width:767px)').matches) {
+    [].forEach.call(document.querySelectorAll('#investment-models .grid'), function (g) {
       var kids = g.children;
       if (kids.length < 3 || g.closest('form,footer')) return;
       var cards = [].every.call(kids, function (k) { return /rounded-(xl|2xl|3xl)/.test(k.className) && k.offsetHeight > 120; });

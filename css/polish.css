@@ -154,3 +154,46 @@ main h1{line-height:1.16!important}
 main h1 span{padding-bottom:.04em}
 /* softer leaves */
 .d-leaf{opacity:.13!important}
+
+/* phone layout, second pass */
+.tabbar{display:none}
+@media (max-width:767px){
+  body.has-tabbar{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+  .tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:45;padding:6px 6px calc(6px + env(safe-area-inset-bottom));background:rgba(0,16,32,.96);border-top:1px solid rgba(255,255,255,.1)}
+  .tabbar a{display:flex;flex-direction:column;align-items:center;gap:3px;min-height:48px;justify-content:center;border-radius:12px;font-size:11.5px;color:#9fb0c6}
+  .tabbar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .tabbar a[aria-current]{color:#ffb4a1;background:rgba(255,180,161,.1)}
+  #masterHeader a[href*="contact"]{display:none!important}
+  .decor{opacity:.45}
+
+  main>section{padding-top:36px!important;padding-bottom:36px!important}
+  main>section:first-of-type{padding-top:28px!important}
+  main h1,main h1.hero-headline{font-size:38px!important;line-height:1.14!important}
+  main h2{font-size:29px!important;line-height:1.18!important}
+  main p.hero-subtext{font-size:16.5px!important;line-height:1.55!important}
+  #faq-section .text-center,#contact-section>div>.text-center:first-child{text-align:left;align-items:flex-start}
+  .editorial-divider{margin:0!important}
+
+  /* stacked step cards, no sideways scrolling */
+  #value-prop .grid,#value-prop+.editorial-divider+section .grid{gap:10px!important}
+  #value-prop .grid>*,#value-prop+.editorial-divider+section .grid>*{padding:18px!important;min-height:0!important;gap:8px!important}
+  #value-prop .grid>* *{margin-top:0}
+
+  /* short service cards */
+  #manifesto{padding-bottom:28px!important}
+  #manifesto>div{gap:14px!important}
+  #manifesto .editorial-divider{display:none}
+  .svc{padding:18px!important;gap:6px!important;border:1px solid rgba(255,255,255,.1);border-radius:18px;background:rgba(255,255,255,.035);display:flex!important;flex-direction:column!important}
+  .svc.short p~p,.svc.short span[class*="rounded-full"],.svc.short div:has(>span[class*="rounded-full"]){display:none!important}
+  .more{align-self:flex-start;min-height:44px;font:700 12px 'Space Grotesk',monospace;letter-spacing:.1em;text-transform:uppercase;color:#ffb4a1}
+
+  #investment-models .swipe{padding-top:18px!important}
+
+  footer{padding-top:28px!important;padding-bottom:24px!important}
+  footer>div{gap:22px!important}
+  footer>div>div.flex-col.lg\:flex-row{display:none!important}
+  footer .grid{gap:22px!important}
+  footer .grid a{font-size:14.5px}
+
+  main [class*="text-[10px]"],main [class*="text-[11px]"]{font-size:12px!important}
+}
