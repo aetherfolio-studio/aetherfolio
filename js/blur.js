@@ -14,7 +14,7 @@
       if (!e.isIntersecting) return;
       var el = e.target;
       io.unobserve(el);
-      el.style.animationDelay = Math.min(i++ * 130, 650) + 'ms';
+      el.style.animationDelay = Math.min(i++ * 60, 240) + 'ms';
       el.classList.add('blur-in');
       el.classList.remove('blur-wait');
       el.addEventListener('animationend', function () { el.classList.remove('blur-in'); }, { once: true });
