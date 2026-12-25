@@ -197,3 +197,26 @@ main h1 span{padding-bottom:.04em}
 
   main [class*="text-[10px]"],main [class*="text-[11px]"]{font-size:12px!important}
 }
+
+/* logo: fox + real text, so the name is big and sharp */
+.brand{display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
+.brand img{width:46px;height:46px;flex:none;object-fit:contain}
+.brand>span{font:600 22px/1 'Cormorant Garamond',serif;letter-spacing:.13em;color:#f3f6fb}
+/* open menu: cover the whole screen, hide the tab bar, stop the page scrolling behind */
+.mobile-sidebar{bottom:0;height:auto!important}
+html:has(.mobile-sidebar.open){overflow:hidden;overscroll-behavior:none}
+body:has(.mobile-sidebar.open) .tabbar{display:none}
+.mobile-sidebar{overscroll-behavior:contain}
+/* phone footer: short and centred (the tab bar already has the page links) */
+@media (max-width:767px){
+  .tabbar{background:#001020}
+  footer>div{gap:16px!important;text-align:center;align-items:center}
+  footer .grid{display:flex!important;flex-direction:column;align-items:center;gap:14px!important}
+  footer .grid>div{align-items:center!important;gap:10px!important}
+  footer .grid>div:nth-child(2),footer .grid h2,footer .grid h3,footer .grid h4,footer .grid>div:last-child>span{display:none!important}
+  footer .grid>div:last-child,footer .grid>div:last-child>ul,footer .grid>div:last-child>nav{display:flex!important;flex-direction:row!important;flex-wrap:wrap;justify-content:center;gap:8px!important}
+  footer .grid>div:last-child a{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border:1px solid rgba(255,255,255,.14);border-radius:99px;font-size:13.5px}
+  footer .brand img{width:40px;height:40px}
+  footer .brand>span{font-size:19px}
+}
+@media (max-width:767px){footer .grid>div:last-child>div{display:flex!important;flex-direction:row!important;flex-wrap:wrap;justify-content:center;gap:8px!important}footer .grid>div:last-child a{padding:0 12px;font-size:13px}}
