@@ -41,7 +41,7 @@ var PROJECTS = [
       'A website concept for homes you want to walk into. Quiet pages, big light, and an easy way to ask about a home.',
       'We designed and coded it with eight home pages, saved homes and a viewing request page.'
     ],
-    pictures: [['aurelle', 'The Aurelle home page']]
+    pictures: [['aurelle-home', 'The Aurelle home page']]
   },
   {
     name: 'Seven Days', tag: 'Game',
