@@ -2,8 +2,24 @@
 // The first picture is the card cover. "link" is optional.
 var PROJECTS = [
   {
+    name: 'Tuckwold', tag: '3D product configurator · Demo',
+    link: ['Try the 3D sofa', 'https://tuckwold.vercel.app'],
+    short: 'Build your own sofa in 3D.',
+    text: [
+      'A 3D sofa builder for a made-up furniture shop. Pick the size, arms, fabric, colour and legs. The sofa and the price change as you choose.',
+      'You can spin it, look inside, check its size and see it in your own room on a phone. Then send your exact sofa to the shop by email.'
+    ],
+    note: 'Tuckwold is a demo shop we made up. The sofas and prices are not real.',
+    pictures: [
+      ['tuckwold', 'Choose each part and see it change in 3D'],
+      ['tuckwold-inside', 'Look inside: the sofa comes apart so you can see each piece.'],
+      ['tuckwold-measure', 'Measure: check that it will fit your room.'],
+      ['tuckwold-evening', 'Evening: see the sofa by lamplight.']
+    ]
+  },
+  {
     name: 'SignNod', tag: 'App · Sign language',
-    link: ['Try the demo', '/signnod-demo'],
+    link: ['Try the real app', '/signnod/'],
     short: 'An assistant you sign to.',
     text: [
       'An assistant you sign to. It reads American Sign Language, waits for your yes, then answers in words and in sign.',
@@ -19,6 +35,7 @@ var PROJECTS = [
   },
   {
     name: 'Aurelle', tag: 'Website concept · Homes',
+    link: ['Explore Aurelle', '/demo/aurelle/'],
     short: 'A website for homes you want to walk into.',
     text: [
       'A website concept for homes you want to walk into. Quiet pages, big light, and an easy way to ask about a home.',
