@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The page may only talk to SignNod, Sign-Speak, the weather service and Wikipedia, so the hand spotter can't send anything out. -->
+  <meta http-equiv="Content-Security-Policy" content="connect-src 'self' data: blob: https://aetherfolio-signnod.vercel.app https://signnod-meter.pages.dev https://api.sign-speak.com https://api.open-meteo.com https://geocoding-api.open-meteo.com https://en.wikipedia.org">
+  <title>SignNod: the assistant you sign to · Aetherfolio</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Sign what you need, check the words, and SignNod does it: timers, weather, maps, lists, facts and sums. The answer comes back in sign language.">
+  <meta name="theme-color" content="#a9d3ff">
+  <link rel="icon" href="/signnod/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="/signnod/font.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/signnod/style.css">
+</head>
+<body data-state="loading">
+<video id="camera" muted playsinline autoplay aria-label="Your camera"></video>
+<canvas id="dots" aria-hidden="true"></canvas>
+
+<header>
+  <p class="brand"><img src="/signnod/icon.svg" alt="" width="56" height="56">SignNod</p>
+  <button id="clock" class="link" hidden></button>
+  <button id="voice" class="link" data-in="home" popovertarget="who">Voice assistant</button>
+  <button id="mysigns" class="link" data-in="home ready">Instant signs</button>
+  <button id="end" class="link">End</button>
+  <button id="left" class="link" data-in="home" hidden></button>
+</header>
+
+<main>
+  <div id="ring">
+    <svg id="edge" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="97.5"/><circle id="hold" cx="100" cy="100" r="97.5" pathLength="100"/></svg>
+    <div id="weather" aria-hidden="true">
+      <svg class="drops" viewBox="0 0 200 200"><path d="M22 92l-7 22M58 104l-7 22M96 90l-7 22M134 106l-7 22M172 92l-7 22M38 140l-7 22M78 150l-7 22M118 138l-7 22M156 150l-7 22"/></svg>
+      <svg class="flakes" viewBox="0 0 200 200"><g><circle cx="18" cy="104" r="4"/><circle cx="52" cy="122" r="3"/><circle cx="96" cy="100" r="4"/><circle cx="140" cy="120" r="3"/><circle cx="180" cy="100" r="4"/><circle cx="30" cy="156" r="3"/><circle cx="170" cy="154" r="4"/><circle cx="110" cy="160" r="3"/></g></svg>
+      <svg class="stars" viewBox="0 0 200 200"><g><circle cx="-8" cy="22" r="1.6"/><circle cx="16" cy="4" r="1.1"/><circle cx="182" cy="8" r="1.6"/><circle cx="206" cy="46" r="1.2"/><circle cx="-14" cy="78" r="1.2"/><circle cx="150" cy="-8" r="1"/></g></svg>
+      <svg class="cloud one" viewBox="0 0 200 110"><g><circle cx="52" cy="70" r="38"/><circle cx="98" cy="48" r="46"/><circle cx="146" cy="68" r="38"/><rect x="50" y="66" width="98" height="42" rx="20"/></g></svg>
+      <svg class="cloud two" viewBox="0 0 200 110"><g><circle cx="52" cy="70" r="38"/><circle cx="98" cy="48" r="46"/><circle cx="146" cy="68" r="38"/><rect x="50" y="66" width="98" height="42" rx="20"/></g></svg>
+    </div>
+    <video id="show" muted playsinline></video>
+    <canvas id="cut" aria-hidden="true"></canvas>
+    <div id="inside">
+      <textarea id="draft" rows="1" maxlength="300" aria-label="Your words. Change anything that's wrong." placeholder="Type your question"></textarea>
+      <p id="big"></p>
+      <p id="small"></p>
+      <button id="swap" type="button" hidden></button>
+    </div>
+  </div>
+
+  <section id="side">
+    <ol id="chat" aria-label="Earlier in this chat" hidden></ol>
+    <p id="figure" hidden></p>
+    <h1 id="title" tabindex="-1" aria-live="polite"></h1>
+    <p id="note" aria-live="polite"></p>
+    <p id="hint"></p>
+    <ul id="things" hidden></ul>
+    <form id="city-form" hidden><input id="city" maxlength="60" autocomplete="off" aria-label="Your city" placeholder="Your city"><button class="go">Get the weather</button></form>
+    <p id="follow" hidden></p>
+    <p id="credit" hidden></p>
+  </section>
+
+  <section id="mine" hidden>
+    <form id="teach-form">
+      <label for="teach-text">What should your sign ask?</label>
+      <div class="row"><input id="teach-text" maxlength="120" autocomplete="off" placeholder="What’s the weather?"><button class="go">Teach it</button></div>
+      <p id="ideas"></p>
+    </form>
+    <div><h2 id="mine-title"></h2><ul id="mine-list"></ul><h2 id="fix-title" hidden>Words you fixed</h2><ul id="fix-list"></ul></div>
+  </section>
+
+  <section id="pick" hidden></section>
+  <section id="past" hidden><ul id="past-list"></ul></section>
+
+  <div id="actions">
+    <button id="open" class="go" data-in="home">Start</button>
+    <button id="sample" class="line" data-in="home">Watch it work</button>
+    <button id="ringer" class="line" data-in="home">Try a timer alert</button>
+    <button id="start" class="go" data-in="ready">Start signing</button>
+    <button id="type" class="line" data-in="ready">Type instead</button>
+    <button id="before" class="line" data-in="ready">Past questions</button>
+    <button id="done" class="line" data-in="mysigns past">Done</button>
+    <button id="clear" class="line" data-in="past">Clear all</button>
+    <button id="back" class="line" data-in="samples">Back</button>
+    <button id="quit" class="line" data-in="teach">Stop teaching</button>
+    <button id="stop" class="go" data-in="signing">I’m done</button>
+    <button id="again" class="line" data-in="checking">Sign it again</button>
+    <button id="ask" class="go" data-in="checking">Yes, ask it</button>
+    <button id="see" class="line white" data-in="checking">Show me in sign</button>
+    <button id="heard-all" class="go" data-in="listening">It has finished</button>
+    <a id="go" class="go" target="_blank" rel="noopener noreferrer" hidden></a>
+    <button id="reply" class="go" data-in="answer">Sign your reply</button>
+    <form id="more" hidden><input id="more-text" maxlength="300" autocomplete="off" aria-label="Type your next question" placeholder="Type the next one"><button class="go">Ask</button></form>
+    <button id="next" class="go" data-in="answer silent timer">Ask something else</button>
+    <button id="reask" class="go" data-in="answer silent">Ask it again</button>
+    <button id="play" class="line" data-in="answer">Play signing</button>
+    <button id="drop" class="line" data-in="timer">Cancel it</button>
+    <button id="leave" class="line" data-in="timer">Back</button>
+    <button id="hush" class="go" data-in="alert">Tell it to stop</button>
+    <button id="ok" class="line" data-in="alert">I’ve seen it</button>
+  </div>
+</main>
+
+<footer>
+  <p><strong>For everyday questions, not emergencies.</strong> Works with American Sign Language and English. When you sign, or when your assistant answers, that short recording goes to Sign-Speak to be translated. SignNod doesn’t save it. Your timers, lists and city stay on this device. A city goes to the weather service, and facts are looked up on Wikipedia. Open questions go to an AI model with the last two things you asked, without your name or video. While SignNod waits, it looks for a raised hand and listens for alarms on your device only.</p>
+</footer>
+
+<fieldset id="who" popover>
+  <legend>If SignNod can’t do it, who should it ask?</legend>
+  <label><input type="radio" name="wake" value="none" checked><span>Nobody</span></label>
+  <label><input type="radio" name="wake" value=""><span>Another assistant</span></label>
+  <label><input type="radio" name="wake" value="Alexa"><span>Alexa</span></label>
+  <label><input type="radio" name="wake" value="Hey Google"><span>Hey Google</span></label>
+  <label><input type="radio" name="wake" value="Hey Siri"><span>Hey Siri</span></label>
+</fieldset>
+
+<dialog id="empty" aria-labelledby="empty-title">
+  <h2 id="empty-title">Want more SignNod credit?</h2>
+  <p>This demo shares $1 of free credit between everyone who visits. If it has run out, or you’d like your own credit to try it properly, write to us.</p>
+  <p class="row"><a class="go" href="/contact">Ask for more credit</a><a class="line" href="/signnod-demo">See the free tour</a></p>
+  <form method="dialog"><button class="link">Close</button></form>
+</dialog>
+
+<p id="notice" role="alert" hidden></p>
+<script type="module" src="/signnod/app.js"></script>
+</body>
+</html>
