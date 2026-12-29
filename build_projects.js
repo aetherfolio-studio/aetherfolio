@@ -154,7 +154,7 @@ function getFooter() {
       <div class="md:col-span-2 flex flex-col gap-4">
         <span class="font-label-caps text-[11px] text-primary tracking-[0.25em] uppercase font-semibold">Connect</span>
         <div class="flex flex-col gap-3 font-body-md text-sm text-on-surface-variant font-light">
-          <a href="mailto:aether.getyourownsite@gmail.com" class="hover:text-primary transition-colors flex items-center gap-1">
+          <a href="mailto:studio@aetherfolio.com" class="hover:text-primary transition-colors flex items-center gap-1">
             <span>Direct Email</span>
             <span class="material-symbols-outlined text-[13px]">mail</span>
           </a>

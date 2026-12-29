@@ -2,12 +2,12 @@
 // The first picture is the card cover. "link" is optional.
 var PROJECTS = [
   {
-    name: 'Tuckwold', tag: '3D product configurator · Demo',
+    study: '/work/tuckwold', name: 'Tuckwold', tag: '3D product configurator · Demo',
     link: ['Try the 3D sofa', 'https://tuckwold.vercel.app'],
-    short: 'Build your own sofa in 3D.',
+    short: 'A sofa builder with 648 possible designs and a live price.',
     text: [
-      'A 3D sofa builder for a made-up furniture shop. Pick the size, arms, fabric, colour and legs. The sofa and the price change as you choose.',
-      'You can spin it, look inside, check its size and see it in your own room on a phone. Then send your exact sofa to the shop by email.'
+      'A 3D sofa builder for a furniture brand we invented. Choose the size, arms, fabric, colour and legs, and watch the sofa and its price respond.',
+      'Turn it, look inside, check its measurements, or place it in your own room with a phone. Then send the shop your exact design.'
     ],
     note: 'Tuckwold is a demo shop we made up. The sofas and prices are not real.',
     pictures: [
@@ -18,12 +18,12 @@ var PROJECTS = [
     ]
   },
   {
-    name: 'Gollop', tag: '3D scroll website · Demo',
+    study: '/work/gollop', name: 'Gollop', tag: '3D scroll website · Demo',
     link: ['Dive in', 'https://gollop.vercel.app'],
-    short: 'A cold drink you can dive in with.',
+    short: 'A soft drink launch told as one long dive.',
     text: [
-      'A 3D website for a made-up fizzy drink. As you scroll, a can drops from warm air into cold water and lands on ice at 3 degrees.',
-      'There is a Simple version too, with a slider that frosts the can. We made the brand, the cans and the site.'
+      'A 3D website for a drink we invented. Scrolling carries a can from warm air into deep water, until it settles on ice at 3 degrees.',
+      'A simple version, with a slider that frosts the can, is one tap away. We created the brand, the cans and the site.'
     ],
     note: 'Gollop is a demo brand we made up. You cannot buy the drinks.',
     pictures: [
@@ -39,7 +39,7 @@ var PROJECTS = [
     short: 'An assistant you sign to.',
     text: [
       'An assistant you sign to. It reads American Sign Language, waits for your yes, then answers in words and in sign.',
-      "We designed and built the app on Sign-Speak's IRIS 5 sign language AI."
+      "We designed and built the app around Sign-Speak's IRIS 5 sign-recognition model."
     ],
     note: "Pictures are from the real app. The signers are made by computer. Deaf signers haven't tested it yet.",
     pictures: [
@@ -50,12 +50,12 @@ var PROJECTS = [
     ]
   },
   {
-    name: 'Aurelle', tag: 'Website concept · Homes',
+    study: '/work/aurelle', name: 'Aurelle', tag: 'Website concept · Homes',
     link: ['Explore Aurelle', '/demo/aurelle/'],
-    short: 'A website for homes you want to walk into.',
+    short: 'A property site as calm as the homes on it.',
     text: [
-      'A website concept for homes you want to walk into. Quiet pages, big light, and an easy way to ask about a home.',
-      'We designed and coded it with eight home pages, saved homes and a viewing request page.'
+      'A concept for an agency with a small number of remarkable homes: quiet pages, generous photography and a simple way to arrange a viewing.',
+      'It includes eight homes, useful filters and a shortlist that needs no account.'
     ],
     pictures: [['aurelle-home', 'The Aurelle home page']]
   },
@@ -133,8 +133,13 @@ var PROJECTS = [
     inner.append(el('span', 'wk-tag', pr.tag), el('h2', '', pr.name));
     pr.text.forEach(function (t) { inner.appendChild(el('p', '', t)); });
     if (pr.note) inner.appendChild(el('p', 'wk-note', pr.note));
+    if (pr.study) {
+      var st = el('a', 'wk-btn bg-paper-white', 'Read the case study');
+      st.href = pr.study;
+      inner.appendChild(st);
+    }
     if (pr.link) {
-      var a = el('a', 'wk-btn bg-paper-white', pr.link[0] + ' →');
+      var a = el('a', pr.study ? 'wk-also' : 'wk-btn bg-paper-white', pr.link[0]);
       a.href = pr.link[1]; a.target = '_blank'; a.rel = 'noopener noreferrer';
       inner.appendChild(a);
     }
@@ -143,10 +148,10 @@ var PROJECTS = [
     box.scrollTop = 0;
   }
 
-  PROJECTS.forEach(function (pr) {
+  PROJECTS.forEach(function (pr, i) {
     var card = el('article', 'wk-card');
     var cover = el('div', 'wk-cover');
-    cover.append(pic(pr.pictures[0], true), el('span', 'wk-max', '⤢'));
+    cover.append(pic(pr.pictures[0], i > 0), el('span', 'wk-max', '⤢'));
     var body = el('div', 'wk-body');
     var btn = el('button', 'wk-open', 'Open ' + pr.name);
     btn.type = 'button';

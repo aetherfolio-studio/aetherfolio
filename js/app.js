@@ -503,7 +503,7 @@ function initContactForm() {
     
     if (copyBtn) {
         copyBtn.addEventListener('click', async () => {
-            const email = 'aether.getyourownsite@gmail.com';
+            const email = 'studio@aetherfolio.com';
             try {
                 await navigator.clipboard.writeText(email);
                 const confirm = document.getElementById('copyConfirm');
@@ -610,7 +610,7 @@ function initContactForm() {
             trackConversion('form_error', { location: window.location.pathname });
             if (banner) {
                 banner.className = 'p-6 rounded-2xl bg-primary/10 border border-primary/30 text-primary font-body-md text-sm';
-                banner.innerHTML = `<strong>Your enquiry could not be sent.</strong> Your details are still in the form. Please try again or email <a href="mailto:aether.getyourownsite@gmail.com" class="underline font-semibold">aether.getyourownsite@gmail.com</a>.`;
+                banner.innerHTML = `<strong>Your enquiry could not be sent.</strong> Your details are still in the form. Please try again or email <a href="mailto:studio@aetherfolio.com" class="underline font-semibold">studio@aetherfolio.com</a>.`;
                 banner.classList.remove('hidden');
             }
             submitBtn.disabled = false;

@@ -2121,7 +2121,7 @@ const contactContent = `
         Prefer direct email? Send a message directly to:
       </p>
       <button id="copyEmailBtn" class="tactile-press inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-surface-container/60 hover:bg-surface-container-high border border-white/10 text-primary font-mono text-xs transition-all">
-        <span id="emailDisplay">aether.getyourownsite@gmail.com</span>
+        <span id="emailDisplay">studio@aetherfolio.com</span>
         <span class="material-symbols-outlined text-[14px]" id="copyIcon">content_copy</span>
       </button>
       <span id="copyConfirm" class="font-label-caps text-[10px] text-emerald-400 hidden">Copied to clipboard!</span>
@@ -2198,7 +2198,7 @@ assemblePage({
       All project engagements with Aetherfolio Studio are executed under transparent fixed-scope or milestone agreements. Upon final project sign-off and payment, clients receive 100% intellectual property ownership of all custom codebase repositories, assets, and deployment infrastructure.
     </p>
     <p>
-      For bespoke commercial terms or enterprise master service agreements (MSA), contact <a href="mailto:aether.getyourownsite@gmail.com" class="text-primary hover:underline">aether.getyourownsite@gmail.com</a>.
+      For bespoke commercial terms or enterprise master service agreements (MSA), contact <a href="mailto:studio@aetherfolio.com" class="text-primary hover:underline">studio@aetherfolio.com</a>.
     </p>
   </div>
 </article>

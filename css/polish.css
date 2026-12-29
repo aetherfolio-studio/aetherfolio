@@ -29,9 +29,6 @@ a:focus-visible,button:focus-visible{outline:2px solid #ffb4a1;outline-offset:3p
 .fx-btn{transition:translate .2s ease,scale .2s ease,background-color .2s ease,color .2s ease}
 .fx-btn:active{scale:.96}
 @media (prefers-reduced-motion:no-preference){
-  @view-transition{navigation:auto}
-  ::view-transition-old(root){animation:pageOut .2s ease both}
-  ::view-transition-new(root){animation:pageIn .35s ease both}
 }
 @keyframes pageOut{to{opacity:0;filter:blur(6px)}}
 @keyframes pageIn{from{opacity:0;filter:blur(6px)}}
@@ -220,3 +217,34 @@ body:has(.mobile-sidebar.open) .tabbar{display:none}
   footer .brand>span{font-size:19px}
 }
 @media (max-width:767px){footer .grid>div:last-child>div{display:flex!important;flex-direction:row!important;flex-wrap:wrap;justify-content:center;gap:8px!important}footer .grid>div:last-child a{padding:0 12px;font-size:13px}}
+
+/* home: the three projects */
+.home-wk{max-width:none;width:100%;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));padding-bottom:0}
+.wk-also{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:5px}
+
+/* tidy alignment: section headings are centred like the page openings, cards share one grid */
+main section .max-w-container-max>.flex.max-w-2xl{margin-inline:auto;text-align:center;align-items:center}
+main section>.max-w-4xl>.flex.flex-col.gap-3:has(>h2){text-align:center;align-items:center}
+main .max-w-container-max>p{text-align:center}
+.wk:not(.home-wk){grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));max-width:1100px}
+@media (min-width:1000px){.wk:not(.home-wk){grid-template-columns:repeat(3,1fr)}}
+/* small labels, big enough to read */
+main .font-label-caps:not(.hero-viewport *),footer .font-label-caps,main .wk-tag{letter-spacing:.09em!important}
+header .font-nav-link{font-size:13px!important;letter-spacing:.1em!important}
+header a.tactile-press{font-size:13px!important;letter-spacing:.06em!important}
+footer .font-body-md.text-sm{font-size:16px!important}
+.more-opt summary{color:#ffb4a1;cursor:pointer;min-height:44px;display:flex;align-items:center;font-size:16px;text-decoration:underline;text-underline-offset:5px}
+/* about page: same centred headings; words clear of the drawings */
+main .max-w-4xl.gap-20>.flex.flex-col>span.font-label-caps:first-child,main .max-w-4xl.gap-20>.flex.flex-col>h2{text-align:center}
+main .max-w-4xl.gap-20>.border-b>p{max-width:42em;margin-inline:auto}
+main>section:first-child:not(.hero-viewport) h1{font-size:clamp(38px,5.6vw,80px)!important}
+/* nothing smaller than 13px, hero left alone. #_ is not a real id: it lets this outrank the older size rules */
+:is(#_,main,footer) :is(.font-label-caps,.text-xs,.wk-tag,[class*="text-[9px]"],[class*="text-[10px]"],[class*="text-[11px]"]):not(.hero-viewport *){font-size:13.5px!important}
+:is(#_,footer) :is(p,a),:is(#_,footer) a span:not(.material-symbols-outlined){font-size:15px!important}
+:is(#_,footer) .brand span{font-size:19px!important}
+:is(#_,#pricing) li>span:first-child,:is(#_,#pricing) .font-mono,:is(#_,main) :is(button,summary,a)[class*="more"]{font-size:13.5px!important}
+/* closing strip: centred, button under the words */
+footer>div>.flex.border-b:first-child:has(h2){flex-direction:column!important;align-items:center!important;text-align:center;gap:28px!important}
+footer>div>.flex.border-b:first-child:has(h2)>div{align-items:center!important}
+/* facts box on Work: room to breathe */
+@media (min-width:640px){main .grid.sm\:grid-cols-4:has(>.p-1\.5){grid-template-columns:repeat(2,1fr)!important;gap:14px 28px!important}}

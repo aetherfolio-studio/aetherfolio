@@ -744,7 +744,7 @@ const homepageContent = `
         Prefer direct email? Reach out directly to us:
       </p>
       <button id="copyEmailBtn" class="tactile-press inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-surface-container/60 hover:bg-surface-container-high border border-white/10 text-primary font-mono text-xs transition-all">
-        <span id="emailDisplay">aether.getyourownsite@gmail.com</span>
+        <span id="emailDisplay">studio@aetherfolio.com</span>
         <span class="material-symbols-outlined text-[14px]" id="copyIcon">content_copy</span>
       </button>
       <span id="copyConfirm" class="font-label-caps text-[10px] text-emerald-400 hidden">Copied to clipboard!</span>

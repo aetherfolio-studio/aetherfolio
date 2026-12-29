@@ -7,21 +7,21 @@
   <meta name="description" content="Have a website or web app project in mind? Contact Aetherfolio. Get a transparent quote and direct technical feedback within 24 hours."/>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>
   <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
-  <link rel="canonical" href="https://aetherfolio.pages.dev/contact"/>
+  <link rel="canonical" href="https://aetherfolio.com/contact"/>
   
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website"/>
-  <meta property="og:url" content="https://aetherfolio.pages.dev/contact"/>
+  <meta property="og:url" content="https://aetherfolio.com/contact"/>
   <meta property="og:title" content="Start a Project — Next.js & WebGL Studio | Aetherfolio"/>
   <meta property="og:description" content="Initiate a project inquiry with Aetherfolio Studio. Receive a project review, timeline estimate, and engineering proposal within 24 hours."/>
-  <meta property="og:image" content="https://aetherfolio.pages.dev/assets/og/og-services.png?v=2"/>
+  <meta property="og:image" content="https://aetherfolio.com/assets/og/og-services.png?v=2"/>
   <meta property="og:site_name" content="Aetherfolio"/>
   
   <!-- Twitter / X Cards -->
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:title" content="Start a Project — Next.js & WebGL Studio | Aetherfolio"/>
   <meta name="twitter:description" content="Initiate a project inquiry with Aetherfolio Studio. Receive a project review, timeline estimate, and engineering proposal within 24 hours."/>
-  <meta name="twitter:image" content="https://aetherfolio.pages.dev/assets/og/og-services.png?v=2"/>
+  <meta name="twitter:image" content="https://aetherfolio.com/assets/og/og-services.png?v=2"/>
   
   <!-- PWA & Favicons -->
   <!-- High-Resolution Browser Tab Strip Favicons -->
@@ -48,21 +48,21 @@
   
   <!-- Compiled Production Stylesheet (Zero Runtime JS Dependencies) -->
   <link rel="stylesheet" href="/css/main.css?v=20261225"/>
-  <link rel="stylesheet" href="/css/polish.css?v=17"/>
+  <link rel="stylesheet" href="/css/polish.css?v=23"/>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "ContactPage",
-      "@id": "https://aetherfolio.pages.dev/contact#page",
+      "@id": "https://aetherfolio.com/contact#page",
       "name": "Start a Project — Aetherfolio Studio",
       "description": "Initiate a project inquiry with Aetherfolio Studio. Get a project review and timeline quote within 24 hours.",
-      "url": "https://aetherfolio.pages.dev/contact",
+      "url": "https://aetherfolio.com/contact",
       "publisher": {
         "@type": "Organization",
         "name": "Aetherfolio Studio",
-        "url": "https://aetherfolio.pages.dev/"
+        "url": "https://aetherfolio.com/"
       }
     },
     {
@@ -117,13 +117,13 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Aetherfolio",
-          "item": "https://aetherfolio.pages.dev/"
+          "item": "https://aetherfolio.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Contact",
-          "item": "https://aetherfolio.pages.dev/contact"
+          "item": "https://aetherfolio.com/contact"
         }
       ]
     }
@@ -131,21 +131,18 @@
 }
 </script>
 
-  <!-- Vercel Web Analytics & Speed Insights -->
-  <!-- Vercel Web Analytics -->
-  <script>
-    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-  </script>
-  <script defer src="/_vercel/insights/script.js"></script>
-
-  <!-- Vercel Speed Insights -->
-  <script>
-    window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
-  </script>
-  <script defer src="/_vercel/speed-insights/script.js"></script>
 <!-- hide animated text before first paint, so it never flashes -->
-<style>html.blur-pre :is(main,body>section) :is(h1,h2,h3,p,li):not(details *,form *),html.blur-pre footer :is(h2,p){opacity:0}</style>
+<style>@keyframes heroIn{from{opacity:.1;filter:blur(8px);transform:translateY(10px)}}@media(prefers-reduced-motion:no-preference){main h1,main h1+p{animation:heroIn .7s cubic-bezier(.2,.7,.2,1) backwards}}html.blur-pre :is(main,body>section) :is(h1,h2,h3,p,li):not(details *,form *,main h1,main h1+p),html.blur-pre footer :is(h2,p){opacity:0}</style>
 <script>if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('blur-pre');setTimeout(function(){document.documentElement.classList.remove('blur-pre')},4000)}</script>
+  <link rel="stylesheet" href="/css/phone.css?v=2"/>
+  <link rel="stylesheet" href="/css/footer.css?v=1"/>
+  <link rel="stylesheet" href="/css/turn.css?v=1"/>
+  <script>/* which way the page should slide, set before it is first drawn */
+addEventListener('pagereveal',function(e){if(!e.viewTransition)return;var d=document.documentElement,a=self.navigation&&navigation.activation,O=['','work','services','about','journal','contact'],k=function(u){return new URL(u).pathname.replace(/\.html$|\/$/g,'').replace(/^\/(index$)?/,'').split('/')};
+var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[0]),j=O.indexOf(t[0]);d.dataset.turn=i<0||j<0?'fade':i!==j?(j>i?'next':'prev'):t.length>f.length?'in':'fade';d.classList.remove('blur-pre');
+[].forEach.call(document.querySelectorAll('.blur-wait'),function(x){if(x.getBoundingClientRect().top<innerHeight){x.classList.remove('blur-wait');x.dataset.seen=1}})})</script>
+  <script src="/js/mobile.js?v=2" defer blocking="render"></script>
+  <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/signnod/*"}},{"not":{"href_matches":"/demo/*"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body class="bg-background font-body-md text-on-surface selection:bg-primary/30 relative" id="mainBody">
   <div class="fixed inset-0 mouse-gradient pointer-events-none -z-10"></div>
@@ -171,8 +168,8 @@
     </div>
     <div class="flex items-center gap-4 sm:gap-6">
       <a class="tactile-press px-3.5 sm:px-6 py-1.5 sm:py-2.5 border border-white/10 font-label-caps text-[10px] sm:text-[11px] text-on-surface hover:bg-paper-white hover:text-background hover:border-paper-white transition-all duration-300 rounded-full shadow-sm font-medium tracking-wider uppercase inline-flex items-center" href="/contact">
-        <span class="hidden xs:inline">Start a Project</span>
-        <span class="xs:hidden">Start</span>
+        <span class="hidden xs:inline">Get a price</span>
+        <span class="xs:hidden">Get a price</span>
       </a>
       <button class="menu-btn lg:hidden w-10 h-10 rounded-full bg-surface-container/60 flex flex-col items-center justify-center gap-1.5 border border-white/10" aria-label="Toggle navigation menu" aria-expanded="false">
         <span class="w-5 h-[1.5px] bg-on-surface transition-all"></span>
@@ -226,7 +223,7 @@
       <span class="text-[11px]">Direct Commissions Available</span>
     </div>
     <a class="tactile-press w-full py-2.5 sm:py-3.5 text-center bg-paper-white text-background rounded-full font-label-caps text-[11px] sm:text-xs uppercase tracking-widest font-semibold shadow-lg hover:bg-surface-tint active:scale-[0.98] transition-all" href="/contact">
-      Start a Project &rarr;
+      Get a price &rarr;
     </a>
   </div>
 </aside>
@@ -266,7 +263,7 @@
 
   <div class="inline-flex items-center gap-3 mb-8 px-4 py-1.5 rounded-full bg-surface-container/60 border border-white/10 backdrop-blur-md">
     <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-    <span class="font-label-caps text-[11px] text-on-surface tracking-[0.2em] uppercase font-medium">Direct Studio Contact • Flat-Rate Pricing</span>
+    <span class="font-label-caps text-[11px] text-on-surface tracking-[0.2em] uppercase font-medium">Fixed prices, clear plans</span>
   </div>
 
   <h1 class="font-display-xl text-[54px] sm:text-[80px] md:text-[96px] text-on-surface font-light tracking-[-0.03em] leading-[0.93] mb-8">
@@ -275,7 +272,7 @@
   </h1>
 
   <p class="font-body-lg text-lg sm:text-xl text-on-surface-variant max-w-2xl mx-auto font-light leading-relaxed mb-6">
-    Tell us what you want to build. We read every message and reply within 24 hours with a plan, price and finish date.
+    A few lines are enough to begin. We read every message ourselves and reply within 24 hours. There is no obligation.
   </p>
 </section>
 
@@ -303,7 +300,7 @@
           </div>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+        <details class="more-opt"><summary>Add budget or timeline (optional)</summary><div class="flex flex-col gap-8 pt-6"><div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
           <!-- Company / Project Name -->
           <div class="flex flex-col gap-2">
             <label class="font-label-caps text-xs text-on-surface-variant uppercase tracking-widest" for="companyName">Company / Project</label>
@@ -327,8 +324,9 @@
           <div class="flex flex-col gap-2">
             <label class="font-label-caps text-xs text-on-surface-variant uppercase tracking-widest" for="projectTimeline">Target Timeline</label>
             <select id="projectTimeline" name="timeline" class="w-full px-5 py-4 bg-surface-container-high/40 border border-white/10 rounded-2xl font-body-md text-base sm:text-sm text-on-surface focus:border-primary focus:outline-none transition-colors cursor-pointer">
+              <option value="Not sure yet" selected>Not sure yet</option>
               <option value="Immediate (< 2 weeks)">Immediate (&lt; 2 weeks)</option>
-              <option value="Within 1 month" selected>Within 1 month</option>
+              <option value="Within 1 month">Within 1 month</option>
               <option value="1–3 months">1–3 months</option>
               <option value="Exploring / Flexible">Exploring / Flexible</option>
             </select>
@@ -343,7 +341,7 @@
           </div>
           <div class="flex flex-wrap gap-3">
             <label class="cursor-pointer">
-              <input type="radio" name="projectType" value="Single-Page Launchpad ($200–$300)" class="peer sr-only" checked/>
+              <input type="radio" name="projectType" value="Single-Page Launchpad ($200–$300)" class="peer sr-only"/>
               <span class="px-4 py-2.5 rounded-full bg-surface-container-high/40 border border-white/10 peer-checked:border-primary peer-checked:bg-primary/10 peer-checked:text-primary font-label-caps text-xs transition-all block">Single-Page Launch ($200–$300)</span>
             </label>
             <label class="cursor-pointer">
@@ -363,15 +361,17 @@
               <span class="px-4 py-2.5 rounded-full bg-surface-container-high/40 border border-white/10 peer-checked:border-primary peer-checked:bg-primary/10 peer-checked:text-primary font-label-caps text-xs transition-all block">Website refresh</span>
             </label>
             <label class="cursor-pointer">
-              <input type="radio" name="projectType" value="Other / Not sure" class="peer sr-only"/>
+              <input type="radio" name="projectType" value="Other / Not sure" class="peer sr-only" checked/>
               <span class="px-4 py-2.5 rounded-full bg-surface-container-high/40 border border-white/10 peer-checked:border-primary peer-checked:bg-primary/10 peer-checked:text-primary font-label-caps text-xs transition-all block">Other / Not sure</span>
             </label>
           </div>
         </div>
 
+        </div></details>
+
         <!-- Project Details -->
         <div class="flex flex-col gap-2">
-          <label class="font-label-caps text-xs text-on-surface-variant uppercase tracking-widest" for="projectScope">What would you like to build or improve? *</label>
+          <label class="font-label-caps text-xs text-on-surface-variant uppercase tracking-widest" for="projectScope">What would you like to build? *</label>
           <textarea id="projectScope" name="details" rows="5" placeholder="Share your business, current website (if any), and what you want to improve." required class="w-full px-5 py-4 bg-surface-container-high/40 border border-white/10 rounded-2xl font-body-md text-base sm:text-sm text-on-surface focus:border-primary focus:outline-none transition-colors leading-relaxed"></textarea>
           <span class="font-label-caps text-[11px] text-red-400 hidden error-msg" id="scopeError">Please provide a brief description of your project.</span>
         </div>
@@ -386,11 +386,11 @@
         <div class="flex flex-col sm:flex-row items-center justify-between gap-6 pt-4">
           <div class="flex items-center gap-2.5 text-xs font-label-caps text-on-surface-variant">
             <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-            <span>Personal response within 24 hours</span>
+            <span>Reply within 24 hours</span>
           </div>
 
           <button id="submitBtn" type="submit" class="tactile-press w-full sm:w-auto px-10 py-4 bg-paper-white text-background font-label-caps text-xs uppercase tracking-widest rounded-full font-semibold shadow-lg hover:bg-surface-tint transition-all flex items-center justify-center gap-2">
-            <span id="btnText">Send Message</span>
+            <span id="btnText">Get my price</span>
             <span class="material-symbols-outlined text-[16px]" id="btnIcon" aria-hidden="true">arrow_forward</span>
           </button>
         </div>
@@ -410,22 +410,22 @@
         <div class="flex flex-col gap-1">
           <span class="font-display-xl text-2xl text-primary font-light">01</span>
           <h4 class="font-display-xl text-base text-on-surface font-light">We read it</h4>
-          <p class="font-body-md text-xs text-on-surface-variant font-light leading-relaxed">We read your goals, what you need, and any example links.</p>
+          <p class="font-body-md text-xs text-on-surface-variant font-light leading-relaxed">We study your goal, your product and any links you share.</p>
         </div>
         <div class="flex flex-col gap-1">
           <span class="font-display-xl text-2xl text-secondary font-light">02</span>
-          <h4 class="font-display-xl text-base text-on-surface font-light">Reply Within 24h</h4>
-          <p class="font-body-md text-xs text-on-surface-variant font-light leading-relaxed">You get a plan, price and finish date within 24 hours.</p>
+          <h4 class="font-display-xl text-base text-on-surface font-light">A reply in a day</h4>
+          <p class="font-body-md text-xs text-on-surface-variant font-light leading-relaxed">You receive a plan, a fixed price and a finish date.</p>
         </div>
         <div class="flex flex-col gap-1">
           <span class="font-display-xl text-2xl text-tertiary font-light">03</span>
           <h4 class="font-display-xl text-base text-on-surface font-light">Agree</h4>
-          <p class="font-body-md text-xs text-on-surface-variant font-light leading-relaxed">We agree on what you'll get, when, and how it will look.</p>
+          <p class="font-body-md text-xs text-on-surface-variant font-light leading-relaxed">We settle what is included, what is not, and when it will be ready.</p>
         </div>
         <div class="flex flex-col gap-1">
           <span class="font-display-xl text-2xl text-muted-gold font-light">04</span>
-          <h4 class="font-display-xl text-base text-on-surface font-light">Fixed Plan &amp; Dates</h4>
-          <p class="font-body-md text-xs text-on-surface-variant font-light leading-relaxed">You get the agreed plan and dates before we start building.</p>
+          <h4 class="font-display-xl text-base text-on-surface font-light">You start protected</h4>
+          <p class="font-body-md text-xs text-on-surface-variant font-light leading-relaxed">The price stays fixed, and faults are repaired free for 30 days after launch.</p>
         </div>
       </div>
     </div>
@@ -434,11 +434,11 @@
     <!-- Direct Email Fallback with 1-Click Copy -->
     <div class="text-center mt-12 flex flex-col items-center gap-3">
       <p class="font-body-md text-sm text-on-surface-variant font-light">
-        Prefer direct email? Send a message directly to:
+        Prefer email? Write to us at
       </p>
       <div class="flex flex-wrap items-center justify-center gap-3">
         <button id="copyEmailBtn" class="tactile-press inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-surface-container/60 hover:bg-surface-container-high border border-white/10 text-primary font-mono text-xs transition-all">
-          <span id="emailDisplay">aether.getyourownsite@gmail.com</span>
+          <span id="emailDisplay">studio@aetherfolio.com</span>
           <span class="material-symbols-outlined text-[14px]" id="copyIcon" aria-hidden="true">content_copy</span>
         </button>
         <a href="https://www.linkedin.com/in/aetherhq-undefined-6ab93642a/" target="_blank" rel="noopener noreferrer" class="tactile-press inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-surface-container/60 hover:bg-surface-container-high border border-white/10 text-on-surface hover:text-primary font-mono text-xs transition-all" aria-label="LinkedIn Profile (opens in new tab)">
@@ -535,82 +535,40 @@
   </main>
 
   
-<footer class="w-full bg-[#001428] border-t border-white/[0.04] pt-10 sm:pt-16 pb-10 sm:pb-14 px-4 sm:px-6 lg:px-margin-edge text-on-surface relative z-10">
-  <div class="max-w-container-max mx-auto flex flex-col gap-20">
-    
-
-    <div class="grid grid-cols-1 md:grid-cols-12 gap-12">
-      <!-- Col 1: Studio Profile -->
-      <div class="md:col-span-5 flex flex-col gap-6">
-        <a class="flex items-center gap-2" href="/" aria-label="Aetherfolio Home">
-          <span class="brand"><img src="/assets/logo-mark.webp?v=1" alt="" width="46" height="46" decoding="async"/><span>AETHERFOLIO</span></span>
-        </a>
-        <p class="font-body-md text-sm text-on-surface-variant max-w-sm leading-relaxed font-light">
-          A small, independent web studio. We build fast websites, web apps and 3D web pages with clean code.
-        </p>
-        <div class="inline-flex items-center gap-3 text-xs font-label-caps text-on-surface-variant/80">
-          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-          <span class="tracking-widest uppercase">Available for select commissions</span>
+<div class="ft" role="contentinfo">
+  <div class="ft-in">
+    <div class="ft-main">
+      <div class="ft-id">
+        <a class="ft-brand" href="/" aria-label="Aetherfolio home"><img src="/assets/logo-mark.webp?v=1" alt="" width="52" height="52" loading="lazy" decoding="async"/>AETHERFOLIO</a>
+        <p class="ft-say">A small, independent studio. We build websites, web apps and 3D products people can explore.</p>
+        <a class="ft-mail" href="mailto:studio@aetherfolio.com"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7.500 8 6 8-6"/></svg>studio@aetherfolio.com</a>
+        <div class="ft-soc">
+          <a href="https://www.linkedin.com/in/aetherhq-undefined-6ab93642a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in new tab)"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9.500V19M5 5.500h.01M10 19V9.500M10 13.500c0-5 8-5.500 8 0V19"/></svg></a>
+          <a href="https://github.com/aetherfolio-studio" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in new tab)"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19.500c-4 1.300-4-2-6-2.500M15 21.500v-3.600a3 3 0 0 0-.9-2.400c2.900-.3 5.900-1.400 5.900-6.300a4.900 4.900 0 0 0-1.400-3.400 4.500 4.500 0 0 0-.1-3.300s-1.100-.3-3.500 1.300a12 12 0 0 0-6 0C6.600 2.200 5.500 2.500 5.500 2.500a4.500 4.500 0 0 0-.1 3.300A4.900 4.900 0 0 0 4 9.200c0 4.900 3 6 5.900 6.300a3 3 0 0 0-.9 2.400v3.600"/></svg></a>
         </div>
       </div>
-
-      <!-- Col 2: Navigation Index -->
-      <div class="md:col-span-3 flex flex-col gap-4">
-        <span class="font-label-caps text-[11px] text-primary tracking-[0.25em] uppercase font-semibold">Navigation</span>
-        <div class="flex flex-col gap-3 font-body-md text-sm text-on-surface-variant font-light">
-          <a href="/work" class="hover:text-primary transition-colors">Work</a>
-          <a href="/services" class="hover:text-primary transition-colors">Services &amp; Capabilities</a>
-          <a href="/services/nextjs-development" class="hover:text-primary transition-colors">Next.js Development</a>
-          <a href="/services/webgl-development" class="hover:text-primary transition-colors">WebGL Development</a>
-          <a href="/about" class="hover:text-primary transition-colors">About &amp; Philosophy</a>
-          <a href="/journal" class="hover:text-primary transition-colors">Technical Journal</a>
-          <a href="/contact" class="hover:text-primary transition-colors">Start a Project</a>
-        </div>
-      </div>
-
-      <!-- Col 4: Studio Connect -->
-      <div class="md:col-span-2 flex flex-col gap-4">
-        <span class="font-label-caps text-[11px] text-primary tracking-[0.25em] uppercase font-semibold">Connect</span>
-        <div class="flex flex-col gap-3 font-body-md text-sm text-on-surface-variant font-light">
-          <a href="mailto:aether.getyourownsite@gmail.com" class="hover:text-primary transition-colors flex items-center gap-1" aria-label="Direct Email Inquiry">
-            <span>Direct Email</span>
-            <span class="material-symbols-outlined text-[13px]" aria-hidden="true">mail</span>
-          </a>
-          <a href="https://www.linkedin.com/in/aetherhq-undefined-6ab93642a/" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors flex items-center gap-1" aria-label="LinkedIn Profile (opens in new tab)">
-            <span>LinkedIn</span>
-            <span class="material-symbols-outlined text-[13px]" aria-hidden="true">arrow_outward</span>
-          </a>
-          <a href="https://github.com/aetherfolio-studio" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors flex items-center gap-1" aria-label="GitHub Studio Profile (opens in new tab)">
-            <span>GitHub Studio</span>
-            <span class="material-symbols-outlined text-[13px]" aria-hidden="true">arrow_outward</span>
-          </a>
-        </div>
-      </div>
+      <nav aria-labelledby="ftA"><h3 id="ftA">Projects</h3><ul>
+        <li><a href="/work/tuckwold">Tuckwold</a></li><li><a href="/work/gollop">Gollop</a></li><li><a href="/work/aurelle">Aurelle</a></li><li><a href="/work">See all work</a></li>
+      </ul></nav>
+      <nav class="ft-serve" aria-labelledby="ftB"><h3 id="ftB">Services</h3><ul>
+        <li><a href="/services/webgl-development">3D and WebGL</a></li><li><a href="/services/nextjs-development">Next.js web apps</a></li><li><a href="/services">All services</a></li><li><a href="/services#investment-models">Prices</a></li>
+      </ul></nav>
+      <nav aria-labelledby="ftC"><h3 id="ftC">Studio</h3><ul>
+        <li><a href="/about">About</a></li><li><a href="/journal">Journal</a></li><li><a href="/contact">Contact</a></li><li><a href="/tos">Terms</a></li>
+      </ul></nav>
     </div>
-
-    <!-- Bottom Colophon -->
-    <div class="pt-8 border-t border-white/[0.04] flex flex-col sm:flex-row items-center justify-between gap-4 font-label-caps text-xs text-on-surface-variant/75">
-      <p>&copy; 2026 Aetherfolio Studio. All rights reserved.</p>
-      <div class="flex items-center gap-6">
-        <a href="/tos" class="hover:text-on-surface transition-colors">Terms</a>
-        <a href="/sitemap.xml" class="hover:text-on-surface transition-colors">Sitemap</a>
-        <a href="#masterHeader" class="hover:text-primary transition-colors flex items-center gap-1">
-          <span>Back to top</span>
-          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_upward</span>
-        </a>
-      </div>
-    </div>
+    <svg class="ft-word" viewBox="0 0 1000 118" aria-hidden="true"><defs><linearGradient id="ftWarm" x1="0" x2="1"><stop stop-color="#8fb2dd"/><stop offset=".5" stop-color="#ffb4a5"/><stop offset="1" stop-color="#ffd9a0"/></linearGradient></defs><text x="0" y="106" textLength="1000" lengthAdjust="spacingAndGlyphs">AETHERFOLIO</text></svg>
+    <div class="ft-end"><span>&copy; 2026 Aetherfolio Studio</span><a href="#masterHeader">Back to top <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
   </div>
-</footer>
+</div>
 
 
   <!-- Core Scripts (Deferred for optimal FCP) -->
   <script src="/config.js?v=20260830_v2" defer></script>
   
   <script src="/js/app.js?v=20261002_copy" defer></script>
-<script src="/js/blur.js?v=5" defer></script>
+<script src="/js/blur.js?v=7" defer></script>
 <script src="/js/motion.js?v=1" defer></script>
 <script src="/js/decor.js?v=4" defer></script>
-<script src="/js/mobile.js?v=1" defer></script>
 </body>
 </html>

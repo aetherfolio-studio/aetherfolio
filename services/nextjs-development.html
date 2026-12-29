@@ -7,21 +7,21 @@
   <meta name="description" content="Bespoke Next.js 15 development: SaaS platforms, high-converting marketing sites, App Router migration, and sub-second performance engineered by Aetherfolio."/>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>
   <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
-  <link rel="canonical" href="https://aetherfolio.pages.dev/services/nextjs-development"/>
+  <link rel="canonical" href="https://aetherfolio.com/services/nextjs-development"/>
   
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website"/>
-  <meta property="og:url" content="https://aetherfolio.pages.dev/services/nextjs-development"/>
+  <meta property="og:url" content="https://aetherfolio.com/services/nextjs-development"/>
   <meta property="og:title" content="Custom Next.js Development Services — Aetherfolio Studio"/>
   <meta property="og:description" content="Bespoke Next.js 15 development: SaaS platforms, high-converting marketing sites, App Router migration, and sub-second performance engineered by Aetherfolio."/>
-  <meta property="og:image" content="https://aetherfolio.pages.dev/assets/og/og-nextjs.png?v=2"/>
+  <meta property="og:image" content="https://aetherfolio.com/assets/og/og-nextjs.png?v=2"/>
   <meta property="og:site_name" content="Aetherfolio"/>
   
   <!-- Twitter / X Cards -->
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:title" content="Custom Next.js Development Services — Aetherfolio Studio"/>
   <meta name="twitter:description" content="Bespoke Next.js 15 development: SaaS platforms, high-converting marketing sites, App Router migration, and sub-second performance engineered by Aetherfolio."/>
-  <meta name="twitter:image" content="https://aetherfolio.pages.dev/assets/og/og-nextjs.png?v=2"/>
+  <meta name="twitter:image" content="https://aetherfolio.com/assets/og/og-nextjs.png?v=2"/>
   
   <!-- PWA & Favicons -->
   <!-- High-Resolution Browser Tab Strip Favicons -->
@@ -48,7 +48,7 @@
   
   <!-- Compiled Production Stylesheet (Zero Runtime JS Dependencies) -->
   <link rel="stylesheet" href="/css/main.css?v=20261225"/>
-  <link rel="stylesheet" href="/css/polish.css?v=17"/>
+  <link rel="stylesheet" href="/css/polish.css?v=23"/>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -60,32 +60,32 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://aetherfolio.pages.dev/"
+          "item": "https://aetherfolio.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Services",
-          "item": "https://aetherfolio.pages.dev/services"
+          "item": "https://aetherfolio.com/services"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Next.js Development",
-          "item": "https://aetherfolio.pages.dev/services/nextjs-development"
+          "item": "https://aetherfolio.com/services/nextjs-development"
         }
       ]
     },
     {
       "@type": "Service",
-      "@id": "https://aetherfolio.pages.dev/services/nextjs-development#service",
+      "@id": "https://aetherfolio.com/services/nextjs-development#service",
       "name": "Custom Next.js Development",
       "provider": {
         "@type": "Organization",
         "name": "Aetherfolio Studio",
-        "url": "https://aetherfolio.pages.dev/"
+        "url": "https://aetherfolio.com/"
       },
-      "url": "https://aetherfolio.pages.dev/services/nextjs-development",
+      "url": "https://aetherfolio.com/services/nextjs-development",
       "description": "Bespoke Next.js 15 applications with React Server Components, edge-optimized deployments, TypeScript, and zero-bloat frontend architecture."
     },
     {
@@ -137,21 +137,18 @@
 }
 </script>
 
-  <!-- Vercel Web Analytics & Speed Insights -->
-  <!-- Vercel Web Analytics -->
-  <script>
-    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-  </script>
-  <script defer src="/_vercel/insights/script.js"></script>
-
-  <!-- Vercel Speed Insights -->
-  <script>
-    window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
-  </script>
-  <script defer src="/_vercel/speed-insights/script.js"></script>
 <!-- hide animated text before first paint, so it never flashes -->
-<style>html.blur-pre :is(main,body>section) :is(h1,h2,h3,p,li):not(details *,form *),html.blur-pre footer :is(h2,p){opacity:0}</style>
+<style>@keyframes heroIn{from{opacity:.1;filter:blur(8px);transform:translateY(10px)}}@media(prefers-reduced-motion:no-preference){main h1,main h1+p{animation:heroIn .7s cubic-bezier(.2,.7,.2,1) backwards}}html.blur-pre :is(main,body>section) :is(h1,h2,h3,p,li):not(details *,form *,main h1,main h1+p),html.blur-pre footer :is(h2,p){opacity:0}</style>
 <script>if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('blur-pre');setTimeout(function(){document.documentElement.classList.remove('blur-pre')},4000)}</script>
+  <link rel="stylesheet" href="/css/phone.css?v=2"/>
+  <link rel="stylesheet" href="/css/footer.css?v=1"/>
+  <link rel="stylesheet" href="/css/turn.css?v=1"/>
+  <script>/* which way the page should slide, set before it is first drawn */
+addEventListener('pagereveal',function(e){if(!e.viewTransition)return;var d=document.documentElement,a=self.navigation&&navigation.activation,O=['','work','services','about','journal','contact'],k=function(u){return new URL(u).pathname.replace(/\.html$|\/$/g,'').replace(/^\/(index$)?/,'').split('/')};
+var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[0]),j=O.indexOf(t[0]);d.dataset.turn=i<0||j<0?'fade':i!==j?(j>i?'next':'prev'):t.length>f.length?'in':'fade';d.classList.remove('blur-pre');
+[].forEach.call(document.querySelectorAll('.blur-wait'),function(x){if(x.getBoundingClientRect().top<innerHeight){x.classList.remove('blur-wait');x.dataset.seen=1}})})</script>
+  <script src="/js/mobile.js?v=2" defer blocking="render"></script>
+  <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/signnod/*"}},{"not":{"href_matches":"/demo/*"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body class="bg-background font-body-md text-on-surface selection:bg-primary/30 relative" id="mainBody">
   <div class="fixed inset-0 mouse-gradient pointer-events-none -z-10"></div>
@@ -177,8 +174,8 @@
     </div>
     <div class="flex items-center gap-4 sm:gap-6">
       <a class="tactile-press px-3.5 sm:px-6 py-1.5 sm:py-2.5 border border-white/10 font-label-caps text-[10px] sm:text-[11px] text-on-surface hover:bg-paper-white hover:text-background hover:border-paper-white transition-all duration-300 rounded-full shadow-sm font-medium tracking-wider uppercase inline-flex items-center" href="/contact">
-        <span class="hidden xs:inline">Start a Project</span>
-        <span class="xs:hidden">Start</span>
+        <span class="hidden xs:inline">Get a price</span>
+        <span class="xs:hidden">Get a price</span>
       </a>
       <button class="menu-btn lg:hidden w-10 h-10 rounded-full bg-surface-container/60 flex flex-col items-center justify-center gap-1.5 border border-white/10" aria-label="Toggle navigation menu" aria-expanded="false">
         <span class="w-5 h-[1.5px] bg-on-surface transition-all"></span>
@@ -232,7 +229,7 @@
       <span class="text-[11px]">Direct Commissions Available</span>
     </div>
     <a class="tactile-press w-full py-2.5 sm:py-3.5 text-center bg-paper-white text-background rounded-full font-label-caps text-[11px] sm:text-xs uppercase tracking-widest font-semibold shadow-lg hover:bg-surface-tint active:scale-[0.98] transition-all" href="/contact">
-      Start a Project &rarr;
+      Get a price &rarr;
     </a>
   </div>
 </aside>
@@ -398,13 +395,13 @@
 <!-- CTA -->
 <section class="w-full py-24 px-4 sm:px-6 lg:px-margin-edge bg-surface border-t border-white/[0.06] relative z-10">
   <div class="max-w-3xl mx-auto text-center flex flex-col gap-8">
-    <span class="font-label-caps text-xs text-secondary tracking-[0.25em] uppercase font-semibold">Start a Project</span>
+    <span class="font-label-caps text-xs text-secondary tracking-[0.25em] uppercase font-semibold">Get a price</span>
     <h2 class="font-display-xl text-4xl sm:text-5xl text-on-surface font-light">Ready to build with Next.js?</h2>
     <p class="font-body-md text-base text-on-surface-variant font-light leading-relaxed">
       Send a message and get a tech review within 24 hours. We work with founders, product teams and design studios worldwide.
     </p>
     <div class="flex flex-wrap justify-center gap-4">
-      <a href="/contact" class="tactile-press px-10 py-4 bg-paper-white text-background font-label-caps text-xs uppercase tracking-widest rounded-full font-semibold shadow-lg hover:bg-surface-tint transition-all">Start a Project &rarr;</a>
+      <a href="/contact" class="tactile-press px-10 py-4 bg-paper-white text-background font-label-caps text-xs uppercase tracking-widest rounded-full font-semibold shadow-lg hover:bg-surface-tint transition-all">Get a price &rarr;</a>
       <a href="/services" class="tactile-press px-10 py-4 bg-surface-container/60 border border-white/10 text-on-surface font-label-caps text-xs uppercase tracking-widest rounded-full hover:bg-surface-container-high transition-all">All Services</a>
     </div>
   </div>
@@ -493,97 +490,45 @@
   </main>
 
   
-<footer class="w-full bg-[#001428] border-t border-white/[0.04] pt-12 sm:pt-20 pb-10 sm:pb-14 px-4 sm:px-6 lg:px-margin-edge text-on-surface relative z-10">
-  <div class="max-w-container-max mx-auto flex flex-col gap-12 sm:gap-16">
-    <div class="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-10 pb-16 border-b border-white/[0.04]">
-      <div class="flex flex-col gap-4 max-w-2xl">
-        <span class="font-label-caps text-[11px] text-primary tracking-[0.3em] uppercase font-semibold">Ready to build?</span>
-        <h2 class="font-display-xl text-4xl sm:text-6xl md:text-7xl font-light tracking-tight text-on-surface leading-[0.95]">
-          Have a project in mind?
-        </h2>
-        <p class="font-body-lg text-lg text-on-surface-variant font-light leading-relaxed mt-2">
-          Tell us what you want to build. We will reply within 24 hours.
-        </p>
-      </div>
-      <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
-        <a href="/contact" class="tactile-press px-8 py-4 bg-paper-white text-background font-label-caps text-xs uppercase tracking-widest rounded-full font-medium shadow-lg hover:bg-surface-tint transition-all">
-          <span>Start a Project &rarr;</span>
-        </a>
-      </div>
+<div class="ft" role="contentinfo">
+  <div class="ft-in">
+    <div class="ft-cta">
+      <h2>Have a project <em>in mind?</em></h2>
+      <p>Tell us what you want to build. We reply within 24 hours.</p>
+      <a class="ft-btn" href="/contact">Get a price <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-12 gap-12">
-      <!-- Col 1: Studio Profile -->
-      <div class="md:col-span-5 flex flex-col gap-6">
-        <a class="flex items-center gap-2" href="/" aria-label="Aetherfolio Home">
-          <span class="brand"><img src="/assets/logo-mark.webp?v=1" alt="" width="46" height="46" decoding="async"/><span>AETHERFOLIO</span></span>
-        </a>
-        <p class="font-body-md text-sm text-on-surface-variant max-w-sm leading-relaxed font-light">
-          A small, independent web studio. We build fast websites, web apps and 3D web pages with clean code.
-        </p>
-        <div class="inline-flex items-center gap-3 text-xs font-label-caps text-on-surface-variant/80">
-          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-          <span class="tracking-widest uppercase">Available for select commissions</span>
+    <div class="ft-main">
+      <div class="ft-id">
+        <a class="ft-brand" href="/" aria-label="Aetherfolio home"><img src="/assets/logo-mark.webp?v=1" alt="" width="52" height="52" loading="lazy" decoding="async"/>AETHERFOLIO</a>
+        <p class="ft-say">A small, independent studio. We build websites, web apps and 3D products people can explore.</p>
+        <a class="ft-mail" href="mailto:studio@aetherfolio.com"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7.500 8 6 8-6"/></svg>studio@aetherfolio.com</a>
+        <div class="ft-soc">
+          <a href="https://www.linkedin.com/in/aetherhq-undefined-6ab93642a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in new tab)"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9.500V19M5 5.500h.01M10 19V9.500M10 13.500c0-5 8-5.500 8 0V19"/></svg></a>
+          <a href="https://github.com/aetherfolio-studio" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in new tab)"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19.500c-4 1.300-4-2-6-2.500M15 21.500v-3.600a3 3 0 0 0-.9-2.400c2.900-.3 5.900-1.400 5.900-6.300a4.900 4.900 0 0 0-1.400-3.400 4.500 4.500 0 0 0-.1-3.300s-1.100-.3-3.500 1.300a12 12 0 0 0-6 0C6.600 2.200 5.500 2.500 5.500 2.500a4.500 4.500 0 0 0-.1 3.300A4.900 4.900 0 0 0 4 9.200c0 4.900 3 6 5.900 6.300a3 3 0 0 0-.9 2.400v3.600"/></svg></a>
         </div>
       </div>
-
-      <!-- Col 2: Navigation Index -->
-      <div class="md:col-span-3 flex flex-col gap-4">
-        <span class="font-label-caps text-[11px] text-primary tracking-[0.25em] uppercase font-semibold">Navigation</span>
-        <div class="flex flex-col gap-3 font-body-md text-sm text-on-surface-variant font-light">
-          <a href="/work" class="hover:text-primary transition-colors">Work</a>
-          <a href="/services" class="hover:text-primary transition-colors">Services &amp; Capabilities</a>
-          <a href="/services/nextjs-development" class="hover:text-primary transition-colors">Next.js Development</a>
-          <a href="/services/webgl-development" class="hover:text-primary transition-colors">WebGL Development</a>
-          <a href="/about" class="hover:text-primary transition-colors">About &amp; Philosophy</a>
-          <a href="/journal" class="hover:text-primary transition-colors">Technical Journal</a>
-          <a href="/contact" class="hover:text-primary transition-colors">Start a Project</a>
-        </div>
-      </div>
-
-      <!-- Col 4: Studio Connect -->
-      <div class="md:col-span-2 flex flex-col gap-4">
-        <span class="font-label-caps text-[11px] text-primary tracking-[0.25em] uppercase font-semibold">Connect</span>
-        <div class="flex flex-col gap-3 font-body-md text-sm text-on-surface-variant font-light">
-          <a href="mailto:aether.getyourownsite@gmail.com" class="hover:text-primary transition-colors flex items-center gap-1" aria-label="Direct Email Inquiry">
-            <span>Direct Email</span>
-            <span class="material-symbols-outlined text-[13px]" aria-hidden="true">mail</span>
-          </a>
-          <a href="https://www.linkedin.com/in/aetherhq-undefined-6ab93642a/" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors flex items-center gap-1" aria-label="LinkedIn Profile (opens in new tab)">
-            <span>LinkedIn</span>
-            <span class="material-symbols-outlined text-[13px]" aria-hidden="true">arrow_outward</span>
-          </a>
-          <a href="https://github.com/aetherfolio-studio" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors flex items-center gap-1" aria-label="GitHub Studio Profile (opens in new tab)">
-            <span>GitHub Studio</span>
-            <span class="material-symbols-outlined text-[13px]" aria-hidden="true">arrow_outward</span>
-          </a>
-        </div>
-      </div>
+      <nav aria-labelledby="ftA"><h3 id="ftA">Projects</h3><ul>
+        <li><a href="/work/tuckwold">Tuckwold</a></li><li><a href="/work/gollop">Gollop</a></li><li><a href="/work/aurelle">Aurelle</a></li><li><a href="/work">See all work</a></li>
+      </ul></nav>
+      <nav class="ft-serve" aria-labelledby="ftB"><h3 id="ftB">Services</h3><ul>
+        <li><a href="/services/webgl-development">3D and WebGL</a></li><li><a href="/services/nextjs-development">Next.js web apps</a></li><li><a href="/services">All services</a></li><li><a href="/services#investment-models">Prices</a></li>
+      </ul></nav>
+      <nav aria-labelledby="ftC"><h3 id="ftC">Studio</h3><ul>
+        <li><a href="/about">About</a></li><li><a href="/journal">Journal</a></li><li><a href="/contact">Contact</a></li><li><a href="/tos">Terms</a></li>
+      </ul></nav>
     </div>
-
-    <!-- Bottom Colophon -->
-    <div class="pt-8 border-t border-white/[0.04] flex flex-col sm:flex-row items-center justify-between gap-4 font-label-caps text-xs text-on-surface-variant/75">
-      <p>&copy; 2026 Aetherfolio Studio. All rights reserved.</p>
-      <div class="flex items-center gap-6">
-        <a href="/tos" class="hover:text-on-surface transition-colors">Terms</a>
-        <a href="/sitemap.xml" class="hover:text-on-surface transition-colors">Sitemap</a>
-        <a href="#masterHeader" class="hover:text-primary transition-colors flex items-center gap-1">
-          <span>Back to top</span>
-          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_upward</span>
-        </a>
-      </div>
-    </div>
+    <svg class="ft-word" viewBox="0 0 1000 118" aria-hidden="true"><defs><linearGradient id="ftWarm" x1="0" x2="1"><stop stop-color="#8fb2dd"/><stop offset=".5" stop-color="#ffb4a5"/><stop offset="1" stop-color="#ffd9a0"/></linearGradient></defs><text x="0" y="106" textLength="1000" lengthAdjust="spacingAndGlyphs">AETHERFOLIO</text></svg>
+    <div class="ft-end"><span>&copy; 2026 Aetherfolio Studio</span><a href="#masterHeader">Back to top <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
   </div>
-</footer>
+</div>
 
 
   <!-- Core Scripts (Deferred for optimal FCP) -->
   <script src="/config.js?v=20260830_v2" defer></script>
   
   <script src="/js/app.js?v=20260915_1" defer></script>
-<script src="/js/blur.js?v=5" defer></script>
+<script src="/js/blur.js?v=7" defer></script>
 <script src="/js/motion.js?v=1" defer></script>
 <script src="/js/decor.js?v=4" defer></script>
-<script src="/js/mobile.js?v=1" defer></script>
 </body>
 </html>

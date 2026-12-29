@@ -1,0 +1,74 @@
+/* scroll scene under the hero */
+#build{position:relative;height:440vh;padding:0!important;background:#001428;z-index:10}
+#build .pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#build .frame{--open:1;position:absolute;inset:0;overflow:hidden;background:#001428;transform:scale(calc(.8 + .2*var(--open)));border-radius:calc((1 - var(--open))*60px)}
+#build .ly,#build .ly img,#build .pics,#build .pics picture,#build .pics canvas,#build .pics>img{position:absolute;inset:0;width:100%;height:100%}
+#build .frame img,#build canvas{object-fit:cover;object-position:50% 60%;display:block;width:100%;height:100%}
+#build .ly:nth-child(n+2){visibility:hidden}
+#build .seam{position:absolute;z-index:3;top:0;bottom:0;left:-1px;width:3px;background:#ffd9a0;box-shadow:0 0 50px 14px rgba(255,190,120,.55);opacity:0;pointer-events:none}
+#build .shade{position:absolute;z-index:4;inset:0;pointer-events:none;background:linear-gradient(rgba(0,14,30,.86),rgba(0,14,30,.42) 30%,transparent 48%),linear-gradient(transparent 80%,rgba(0,14,30,.8))}
+#build .caps{position:absolute;z-index:5;top:clamp(84px,13vh,130px);left:0;right:0;display:grid;justify-items:center;text-align:center;padding:0 18px;pointer-events:none}
+#build .cap{grid-area:1/1;opacity:0;visibility:hidden;translate:0 22px;transition:opacity .45s,translate .6s cubic-bezier(.2,.7,.2,1),visibility .45s}
+#build .cap.on{opacity:1;visibility:visible;translate:0 0}
+#build .cap h2{font:300 clamp(38px,5.4vw,82px)/1.05 'Cormorant Garamond',Georgia,serif!important;letter-spacing:-.02em;color:#f3efe9;margin:0 0 10px;opacity:1!important;filter:none!important}
+#build .cap h2 em{font-style:italic;background:linear-gradient(90deg,#ffb4a5,#ffd9a0);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
+#build .cap p{font-size:clamp(16px,1.3vw,19px)!important;line-height:1.5;color:#dbe3ec;max-width:34em;margin:0 auto;opacity:1!important;filter:none!important}
+#build .cap a{pointer-events:auto;color:#ffd9a0;text-decoration:underline;text-underline-offset:5px}
+#build .marks{position:absolute;z-index:5;bottom:26px;left:50%;translate:-50% 0;display:flex;gap:8px;transition:opacity .4s}
+#build .marks i{width:44px;height:3px;border-radius:3px;background:rgba(255,255,255,.25);transition:background .4s}#build .marks i.on{background:#ffd9a0}
+#build.done .marks{opacity:0}
+#build .room{position:absolute;inset:0;z-index:2;opacity:0;visibility:hidden}
+#build.done .room{opacity:1;visibility:visible;transition:opacity .5s}
+#build .pics{cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}#build .pics:active{cursor:grabbing}
+#build .pics:focus-visible{outline:2px solid #ffd9a0;outline-offset:-6px}
+#build canvas{opacity:0;pointer-events:none}#build canvas.on{opacity:1}
+#build .in{animation:tintin .55s ease both}@keyframes tintin{from{opacity:0}}
+#build .use{position:absolute;z-index:6;inset:auto 0 clamp(18px,4vh,40px);opacity:0;visibility:hidden;translate:0 16px;transition:.5s;pointer-events:none}
+#build.done .use{opacity:1;visibility:visible;translate:0 0}#build.done .use label{pointer-events:auto}
+#build .tip{display:flex;width:max-content;margin:0 auto 14px;align-items:center;gap:12px;min-height:44px;padding:0 20px;border-radius:99px;background:rgba(0,14,30,.78);color:#f3efe9;font-size:15px;transition:opacity .4s}#build .tip.gone{opacity:0}
+#build .tip svg{width:30px;height:14px;fill:none;stroke:#ffd9a0;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+#build .tint{border:0;margin:0 auto;padding:6px 18px;width:max-content;display:flex;align-items:center;gap:16px;border-radius:99px;background:rgba(0,14,30,.78)}
+#build .name{min-width:8.6em;font-size:16px;color:#f3efe9}#build .dots{display:flex;gap:4px}
+#build .tint label{position:relative;width:44px;height:44px;display:grid;place-items:center;cursor:pointer}
+#build .tint input{position:absolute;inset:0;width:44px;height:44px;margin:0;opacity:0;cursor:pointer}
+#build .tint i{width:27px;height:27px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1px rgba(255,255,255,.4);transition:.2s}
+#build .tint label:hover i{scale:1.12}#build .tint input:checked+i{box-shadow:0 0 0 3px #001428,0 0 0 5px #f3efe9}#build .tint input:focus-visible+i{box-shadow:0 0 0 3px #001428,0 0 0 6px #ffd9a0}
+#build.calm{height:auto}#build.calm .pin{position:relative}#build.calm .cap:last-child{opacity:1;visibility:visible;translate:0 0}
+/* phones and upright tablets: text, picture and controls each get their own row, so nothing can overlap */
+@media (max-width:767px),(max-aspect-ratio:1/1){
+  #build{height:400vh}
+  #build .pin{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:18px;padding:84px 0 24px}
+  #build .shade{display:none}
+  #build .caps{position:static;grid-row:1;align-items:start}
+  /* never wider than 1.8 times its height, so the sofa is never cropped top or bottom */
+  #build .frame{position:relative;inset:auto;grid-row:2;width:auto;height:100%;aspect-ratio:1.8;max-width:100%;max-height:100vw;place-self:center}
+  #build .frame img,#build canvas{object-position:50% 46%}
+  #build .marks{position:static;translate:none;grid-row:3;grid-column:1;place-self:center}
+  #build .use{position:static;grid-row:3;grid-column:1}
+  #build .tint{flex-direction:column;gap:4px;background:none;padding:0}#build .name{text-align:center;min-width:0}
+  #build .tip{margin-bottom:10px;min-height:38px}
+}
+@media (max-width:767px){#build .pin{padding-bottom:84px}}
+@media (max-width:767px) and (max-height:640px){#build .pin{gap:10px;padding-top:72px}#build .tip{display:none}#build .cap p{font-size:15px!important}}
+/* project cards */
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .home-wk .wk-card{--rx:0deg;--ry:0deg;transform:perspective(900px) rotateX(var(--rx)) rotateY(var(--ry));transition:transform .25s ease-out,border-color .25s,box-shadow .25s}
+  .home-wk .wk-card:hover{translate:0 -6px}
+  .home-wk .wk-card:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%),rgba(255,235,210,.28),transparent 70%)}
+  .home-wk .wk-card:hover:after{opacity:1}
+}
+/* clip, not hidden: hidden makes the body its own scroll box, which stops the scene from pinning on phones */
+html,body{overflow-x:clip!important}
+/* the italic line no longer nudges the page by 4px while its font loads; looks the same */
+.hero-headline span{line-height:0}
+/* wide but short windows: the picture is narrower than the screen, so its sides fade out */
+@media (max-width:767px) and (min-aspect-ratio:7/10){#build .pin{gap:12px;padding-top:76px}#build .frame{-webkit-mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}#build .tip{margin-bottom:4px}}
+/* wide, short screens (sideways phones, wide monitors): sofa sits lower, so the words stay above it */
+@media (min-width:768px) and (min-aspect-ratio:93/50){#build .frame img,#build canvas{object-position:50% 25%}}
+@media (min-width:768px) and (min-aspect-ratio:93/50) and (max-height:560px){#build .frame img,#build canvas{object-position:50% 0}#build .caps{top:72px}#build .cap h2{font-size:36px!important;margin:0 0 4px}#build .tip{display:none}#build .use{bottom:12px}}
+@media (min-width:768px) and (min-aspect-ratio:93/50) and (max-height:460px){#build .cap p{display:none}}
+/* low sun, strongest halfway between day and evening */
+#build .dusk{position:absolute;inset:0;z-index:1;opacity:0;pointer-events:none;background:linear-gradient(100deg,rgba(255,150,80,.42),rgba(255,120,90,.22) 55%,rgba(120,70,120,.25))}
+#build.done .room{transition:opacity .9s}
+/* nothing past the first picture is fetched until someone scrolls */
+#build:not(.go) .ly:nth-child(n+2),#build:not(.go) .room{display:none}

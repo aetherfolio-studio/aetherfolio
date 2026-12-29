@@ -14,7 +14,7 @@ const AETHER_CONFIG = {
     emailjs_template_id: "template_d4hygwf",
 
     // Your contact info (shown on the contact page)
-    your_email:    "aether.getyourownsite@gmail.com",
+    your_email:    "studio@aetherfolio.com",
     response_time: "Within 24 Hours",
     location:      "Remote / Worldwide",
 };

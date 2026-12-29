@@ -1,0 +1,46 @@
+/* Tablets only: the opening shows real projects, with larger text. Phones and computers are not touched. */
+.hero-fan{display:none}
+@media (min-width:768px) and (max-width:1199px){
+  .hero-viewport{padding-block:40px!important;overflow:hidden}
+  .hero-viewport h1.hero-headline{font-size:clamp(56px,8.6vw,84px)!important;line-height:1.02!important}
+  .hero-viewport p.hero-subtext{font-size:19px!important;max-width:33em!important;text-wrap:balance}
+  .hero-viewport a.tactile-press{min-height:54px;font-size:14px!important}
+  .hero-viewport>.max-w-5xl>div:last-child{display:none}
+  .hero-viewport:before{content:"";position:absolute;z-index:-1;left:50%;bottom:-6%;width:120%;height:56%;translate:-50% 0;pointer-events:none;background:radial-gradient(closest-side,rgba(255,170,130,.2),rgba(90,130,200,.12) 55%,transparent)}
+  .hero-fan{display:block;position:relative;z-index:5;width:min(100%,760px);aspect-ratio:1.86;margin:44px auto 0}
+  .hero-fan a{position:absolute;display:block;width:62%;left:19%;top:12%;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#0a2038;box-shadow:0 0 0 1px rgba(255,255,255,.14),0 30px 60px -14px rgba(0,0,0,.7);transform:translate(var(--x,0),var(--y,0)) rotate(var(--r,0deg));transition:transform .25s ease-out}
+  .hero-fan a:nth-child(1){--x:-29%;--y:-5%;--r:-7deg}
+  .hero-fan a:nth-child(2){--x:29%;--y:-5%;--r:7deg}
+  .hero-fan a:nth-child(3){--y:20%;width:68%;left:16%}
+  .hero-fan a:active{transform:translate(var(--x,0),var(--y,0)) rotate(var(--r,0deg)) scale(.97)}
+  .hero-fan a:focus-visible{outline:3px solid #ffd9a0;outline-offset:4px}
+  .hero-fan img{display:block;width:100%;height:100%;object-fit:cover}
+  .hero-fan span{position:absolute;left:12px;bottom:12px;padding:6px 14px;border-radius:99px;background:rgba(0,14,30,.82);color:#f3efe9;font:500 14px/1.4 'Plus Jakarta Sans',sans-serif}
+  .hero-fan a:nth-child(2) span{left:auto;right:12px}
+  .hero-fan a:nth-child(-n+2) span{bottom:auto;top:12px}
+}
+/* lying on its side: words on the left, projects on the right */
+@media (min-width:960px) and (max-width:1199px) and (min-aspect-ratio:1/1){
+  .hero-viewport{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:20px;text-align:left!important;justify-items:start}
+  .hero-viewport>.max-w-5xl{align-items:flex-start!important;margin:0!important}
+  .hero-viewport>.max-w-5xl>div{justify-content:flex-start!important}
+  .hero-viewport h1.hero-headline{font-size:clamp(42px,4.75vw,58px)!important}
+  .hero-viewport p.hero-subtext{font-size:17px!important;text-wrap:pretty}
+  .hero-viewport>.max-w-5xl>div:first-child span:nth-child(n+3){display:none}
+  .hero-viewport a.tactile-press{padding-inline:clamp(14px,1.7vw,20px)!important;letter-spacing:.03em!important;font-size:13px!important;white-space:nowrap}
+  .hero-viewport>.max-w-5xl>div:nth-of-type(2){flex-wrap:nowrap;gap:10px!important}
+  .hero-viewport:before{left:74%;bottom:12%;width:80%;height:76%}
+  .hero-fan{margin:0;width:100%;aspect-ratio:1.25}
+  .hero-fan a{width:74%;left:13%;top:26%}
+  .hero-fan a:nth-child(1){--x:-13%;--y:-52%;--r:-6deg}
+  .hero-fan a:nth-child(2){--x:14%;--y:46%;--r:5deg}
+  .hero-fan a:nth-child(3){--y:0%;width:82%;left:9%}
+  .hero-fan a:nth-child(2) span{top:auto;bottom:12px}
+}
+@media (min-width:768px) and (max-width:1199px) and (prefers-reduced-motion:no-preference){
+  .hero-fan a{animation:fanIn .9s cubic-bezier(.2,.8,.2,1) .15s backwards}
+  .hero-fan a:nth-child(3){animation-delay:0s}
+  .hero-fan{animation:fanFloat 7s ease-in-out 1.2s infinite alternate}
+  @keyframes fanIn{from{opacity:0;transform:translate(0,30%) rotate(0) scale(.9)}}
+  @keyframes fanFloat{to{translate:0 -10px}}
+}
