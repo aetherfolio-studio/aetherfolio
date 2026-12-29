@@ -72,3 +72,9 @@ html,body{overflow-x:clip!important}
 #build.done .room{transition:opacity .9s}
 /* nothing past the first picture is fetched until someone scrolls */
 #build:not(.go) .ly:nth-child(n+2),#build:not(.go) .room{display:none}
+/* way in to the whole sofa builder, beside the colours (under them on phones) */
+#build .full{display:flex;width:max-content;align-items:center;justify-content:center;gap:9px;min-height:48px;margin:12px auto 0;padding:0 24px;border-radius:99px;background:linear-gradient(90deg,#ffd9a0,#ffb48a);color:#1b1410;font-size:16px;font-weight:600;transition:filter .2s}
+#build.done .full{pointer-events:auto}#build .full:hover{filter:brightness(1.08)}#build .full:focus-visible{outline:2px solid #f3efe9;outline-offset:3px}
+#build .full svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (min-width:768px) and (min-aspect-ratio:1/1){#build .use{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 12px}#build .tip{flex:none;margin:0 calc(50% - 90px) 14px}#build .tint{margin:0}#build .full{margin:0;min-height:56px}}
+@media (max-width:767px) and (max-height:640px){#build .full{margin-top:4px;min-height:44px}}

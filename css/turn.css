@@ -5,18 +5,18 @@
   .tabbar{view-transition-name:tab-bar}
   .tabbar a[aria-current]{view-transition-name:tab-on}
   ::view-transition{background:#001428}
-  ::view-transition-old(root){animation:turnOut .15s cubic-bezier(.4,0,1,1) both}
-  ::view-transition-new(root){animation:turnIn .44s cubic-bezier(.16,.84,.3,1) .11s both}
-  ::view-transition-group(site-head),::view-transition-group(tab-bar){animation-duration:.3s;z-index:5}
-  ::view-transition-group(tab-on){animation:-ua-view-transition-group-anim-tab-on .42s cubic-bezier(.3,1.25,.5,1);z-index:6}
+  ::view-transition-old(root){animation:turnOut .11s cubic-bezier(.4,0,1,1) both}
+  ::view-transition-new(root){animation:turnIn .28s cubic-bezier(.16,.84,.3,1) .04s both}
+  ::view-transition-group(site-head),::view-transition-group(tab-bar){animation-duration:.2s;z-index:5}
+  ::view-transition-group(tab-on){animation:-ua-view-transition-group-anim-tab-on .28s cubic-bezier(.3,1.25,.5,1);z-index:6}
   :root{--turn:0}
   :root[data-turn=next]{--turn:1}
   :root[data-turn=prev]{--turn:-1}
-  @keyframes turnOut{to{opacity:0;transform:translateX(calc(var(--turn)*-12vw)) scale(.985)}}
-  @keyframes turnIn{from{opacity:0;transform:translateX(calc(var(--turn)*22vw)) scale(.985)}}
+  @keyframes turnOut{to{opacity:0;filter:blur(6px);transform:translateX(calc(var(--turn)*-12vw)) scale(.985)}}
+  @keyframes turnIn{from{opacity:0;filter:blur(6px);transform:translateX(calc(var(--turn)*12vw)) scale(.985)}}
   :root[data-turn=in]::view-transition-new(root){animation-name:turnDeep}
-  @keyframes turnDeep{from{opacity:0;transform:scale(.94)}}
+  @keyframes turnDeep{from{opacity:0;filter:blur(16px);transform:scale(.94)}}
   /* the slide is the entrance, so the text on screen does not fade in a second time */
   :root[data-turn] :is(main h1,main h1+p),:root[data-turn] .hero-fan a{animation:none!important}
-  @supports not (view-transition-name:none){main{animation:turnSoft .4s ease-out}@keyframes turnSoft{from{opacity:0}}}
+  @supports not (view-transition-name:none){main{animation:turnSoft .25s ease-out}@keyframes turnSoft{from{opacity:0;filter:blur(10px)}}}
 }

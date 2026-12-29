@@ -40,7 +40,7 @@
         seam.style.opacity = seamAt < 0 ? 0 : 1;
         if (seamAt >= 0) seam.style.transform = 'translateX(' + seamAt * frame.clientWidth + 'px)';
         frame.style.setProperty('--open', ease(open).toFixed(3));
-        if (v > .92) s = 4;
+        if (v > .88) s = 4;
         if (s !== on) {
           on = s;
           [].forEach.call(cap, function (c, k) { c.classList.toggle('on', k === s); });

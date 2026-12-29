@@ -3,15 +3,18 @@
 (function () {
   var box = document.getElementById('roomPics'), name = document.getElementById('roomName'), tip = document.getElementById('roomTip');
   if (!box) return;
+  var full = document.getElementById('fullDemo');
   var N = 33, MID = 16, tall = matchMedia('(max-width: 767px) and (max-aspect-ratio: 7/10)'), small = tall.matches, calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var colour = 'marigold', sets = {}, at = MID, goal = MID, vel = 0, drag = null, raf = 0, shown = '', fade = null;
   var still = box.querySelector('img'), cv = document.createElement('canvas'), g = cv.getContext('2d');
   cv.setAttribute('aria-hidden', 'true'); box.appendChild(cv);
 
+  function picked() { var i = document.querySelector('.tint input:checked'); return i ? i.value : 'marigold'; }
+
   // ---- live 3D
-  var mode = 'wait', sofa = null, sec = document.getElementById('build'), view = document.createElement('canvas'), tipText = tip && tip.lastChild, hinted = false;
+  var mode = 'wait', sofa = null, sec = document.getElementById('build'), view = document.createElement('canvas'), hinted = false;
   view.setAttribute('aria-hidden', 'true'); view.id = 'sofaView';
-  function pictures() { mode = 'pics'; view.remove(); if (tipText) tipText.nodeValue = 'Drag to turn'; }
+  function pictures() { mode = 'pics'; colour = picked(); view.remove(); }
   function live() {
     var im = box.querySelector('img');
     box.appendChild(view);
@@ -23,10 +26,14 @@
         onTurn: function (a) { var d = Math.round(-a * 180 / Math.PI); box.setAttribute('aria-valuenow', d); box.setAttribute('aria-valuetext', d ? Math.abs(d) + ' degrees to the ' + (d > 0 ? 'right' : 'left') : 'Facing you'); }
       });
     }).then(function (s) {
-      sofa = s; mode = 'live'; view.className = 'on';
-      if (tipText) tipText.nodeValue = 'Drag to turn';
       view.addEventListener('webglcontextlost', function () { sofa = null; pictures(); });
-      hint();
+      (function swap() { // never in the middle of a drag; keeps the colour and the angle chosen so far
+        if (mode === 'pics') return;
+        if (drag) return setTimeout(swap, 120);
+        sofa = s; mode = 'live'; vel = 0; colour = picked(); s.color(colour);
+        if (started && Math.abs(goal - MID) > .5) { touched = true; s.turn((goal - MID) * 2.6 * Math.PI / 180); }
+        setTimeout(function () { if (sofa) { view.className = 'on'; hint(); } }, started ? 650 : 60);
+      })();
     }).catch(function (e) { console.warn('3D sofa not available, using pictures', e); pictures(); });
   }
   function hint() { if (sofa && !hinted && !calm && sec.classList.contains('done')) { hinted = true; setTimeout(function () { if (sofa && !touched) sofa.sway(); }, 900); } }
@@ -34,7 +41,6 @@
   var gl = null; try { gl = document.createElement('canvas').getContext('webgl2'); } catch (e) {}
   if (gl) {
     var end = gl.getExtension('WEBGL_lose_context'); if (end) end.loseContext();
-    if (tipText) tipText.nodeValue = 'Loading 3D';
     var near3d = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { near3d.disconnect(); if (document.readyState === 'complete') live(); else addEventListener('load', live); } }, { rootMargin: '30% 0px' });
     // not before the first scroll, so opening the page stays light
     var begin = function () { removeEventListener('scroll', begin); near3d.observe(sec); };
@@ -84,7 +90,7 @@
   function start() { if (started) return; started = true; set(colour); if (tip) tip.classList.add('gone'); }
   function say() { var d = Math.round((goal - MID) * 2.6); box.setAttribute('aria-valuenow', d); box.setAttribute('aria-valuetext', d ? Math.abs(d) + ' degrees to the ' + (d > 0 ? 'right' : 'left') : 'Facing you'); }
 
-  box.addEventListener('pointerdown', function (e) { if (mode !== 'pics') { if (mode === 'live') { touched = true; if (tip) tip.classList.add('gone'); } return; } if (e.button) return; drag = { x: e.clientX, y: e.clientY, from: goal, ok: e.pointerType === 'mouse' }; vel = 0; if (drag.ok) { box.setPointerCapture(e.pointerId); start(); } });
+  box.addEventListener('pointerdown', function (e) { if (mode === 'live') { touched = true; if (tip) tip.classList.add('gone'); return; } if (e.button) return; drag = { x: e.clientX, y: e.clientY, from: goal, ok: e.pointerType === 'mouse' }; vel = 0; if (drag.ok) { box.setPointerCapture(e.pointerId); start(); } });
   box.addEventListener('pointermove', function (e) {
     if (!drag) return;
     var dx = e.clientX - drag.x;
@@ -101,7 +107,6 @@
     if (!k) return;
     e.preventDefault();
     if (mode === 'live') { touched = true; if (e.key === 'Home') sofa.home(); else if (e.key !== 'End') sofa.turn(k > 0 ? .3 : -.3); return; }
-    if (mode !== 'pics') return;
     start(); vel = 0; goal = Math.max(0, Math.min(N - 1, goal + k)); say(); kick();
   });
 
@@ -110,6 +115,7 @@
     d.addEventListener('change', function () {
       var c = d.value, label = d.getAttribute('aria-label');
       name.textContent = label + ' velvet';
+      if (full) full.href = full.href.replace(/color=\w+/, 'color=' + c);
       if (mode === 'live') { colour = c; touched = true; sofa.color(c); return; }
       if (started) { // already turning: keep the angle, fade to the new colour as soon as it is here
         var old = near(sets[colour], Math.round(at)), s = set(c), wait = setInterval(function () {

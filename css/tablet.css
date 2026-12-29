@@ -1,6 +1,6 @@
-/* Tablets only: the opening shows real projects, with larger text. Phones and computers are not touched. */
+/* Tablets and computers: the opening shows real projects, with larger text. Phones are not touched. */
 .hero-fan{display:none}
-@media (min-width:768px) and (max-width:1199px){
+@media (min-width:768px){
   .hero-viewport{padding-block:40px!important;overflow:hidden}
   .hero-viewport h1.hero-headline{font-size:clamp(56px,8.6vw,84px)!important;line-height:1.02!important}
   .hero-viewport p.hero-subtext{font-size:19px!important;max-width:33em!important;text-wrap:balance}
@@ -20,7 +20,7 @@
   .hero-fan a:nth-child(-n+2) span{bottom:auto;top:12px}
 }
 /* lying on its side: words on the left, projects on the right */
-@media (min-width:960px) and (max-width:1199px) and (min-aspect-ratio:1/1){
+@media (min-width:960px) and (min-aspect-ratio:1/1){
   .hero-viewport{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:20px;text-align:left!important;justify-items:start}
   .hero-viewport>.max-w-5xl{align-items:flex-start!important;margin:0!important}
   .hero-viewport>.max-w-5xl>div{justify-content:flex-start!important}
@@ -37,10 +37,32 @@
   .hero-fan a:nth-child(3){--y:0%;width:82%;left:9%}
   .hero-fan a:nth-child(2) span{top:auto;bottom:12px}
 }
-@media (min-width:768px) and (max-width:1199px) and (prefers-reduced-motion:no-preference){
+@media (min-width:768px) and (prefers-reduced-motion:no-preference){
   .hero-fan a{animation:fanIn .9s cubic-bezier(.2,.8,.2,1) .15s backwards}
   .hero-fan a:nth-child(3){animation-delay:0s}
   .hero-fan{animation:fanFloat 7s ease-in-out 1.2s infinite alternate}
   @keyframes fanIn{from{opacity:0;transform:translate(0,30%) rotate(0) scale(.9)}}
   @keyframes fanFloat{to{translate:0 -10px}}
+}
+/* computers: more room, larger words, and cards that lift under the mouse */
+@media (min-width:1200px) and (min-aspect-ratio:1/1){
+  .hero-viewport{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,4vw,72px);padding-inline:max(56px,calc(50vw - 700px))!important}
+  .hero-viewport h1.hero-headline{font-size:clamp(56px,min(5.1vw,10vh),80px)!important}
+  .hero-viewport p.hero-subtext{font-size:clamp(17px,1.3vw,20px)!important;max-width:31em!important}
+  .hero-viewport a.tactile-press{padding-inline:28px!important;font-size:14px!important;min-height:56px}
+  .hero-fan{max-width:calc(74vh*1.25)}
+}
+@media (min-width:768px) and (hover:hover) and (pointer:fine){
+  .hero-fan a{transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+  .hero-fan a:hover,.hero-fan a:focus-visible{z-index:3;transform:translate(var(--x,0),calc(var(--y,0%) - 3%)) rotate(0) scale(1.04);box-shadow:0 0 0 1px rgba(255,217,160,.6),0 40px 80px -14px rgba(0,0,0,.8)}
+}
+/* the rings behind the opening scale with the screen, so the whole shape is always in view; soft edges hide the frame */
+@media (min-width:768px){
+  #hero-sculpture{flex:none;width:min(112vw,calc((100svh - 72px)*1.95))!important;height:auto!important;aspect-ratio:16/9;object-fit:contain!important;-webkit-mask:linear-gradient(90deg,transparent,#000 9% 91%,transparent),linear-gradient(transparent,#000 16% 84%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 9% 91%,transparent),linear-gradient(transparent,#000 16% 84%,transparent);mask-composite:intersect}
+}
+@media (min-width:768px) and (max-aspect-ratio:1/1){.hero-headline{max-width:78vw;margin-inline:auto}}
+/* clear space around the three cards, so no ring runs close to their edges */
+@media (min-width:768px){
+  .hero-fan{isolation:isolate}
+  .hero-fan::before{content:"";position:absolute;z-index:-1;inset:-24% -22%;pointer-events:none;background:radial-gradient(closest-side,#001428 74%,rgba(0,20,40,.85) 83%,transparent)}
 }

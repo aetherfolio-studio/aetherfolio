@@ -136,13 +136,15 @@
 <script>if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('blur-pre');setTimeout(function(){document.documentElement.classList.remove('blur-pre')},4000)}</script>
   <link rel="stylesheet" href="/css/phone.css?v=2"/>
   <link rel="stylesheet" href="/css/footer.css?v=1"/>
-  <link rel="stylesheet" href="/css/turn.css?v=1"/>
+  <link rel="stylesheet" href="/css/turn.css?v=3"/>
   <script>/* which way the page should slide, set before it is first drawn */
 addEventListener('pagereveal',function(e){if(!e.viewTransition)return;var d=document.documentElement,a=self.navigation&&navigation.activation,O=['','work','services','about','journal','contact'],k=function(u){return new URL(u).pathname.replace(/\.html$|\/$/g,'').replace(/^\/(index$)?/,'').split('/')};
 var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[0]),j=O.indexOf(t[0]);d.dataset.turn=i<0||j<0?'fade':i!==j?(j>i?'next':'prev'):t.length>f.length?'in':'fade';d.classList.remove('blur-pre');
 [].forEach.call(document.querySelectorAll('.blur-wait'),function(x){if(x.getBoundingClientRect().top<innerHeight){x.classList.remove('blur-wait');x.dataset.seen=1}})})</script>
   <script src="/js/mobile.js?v=2" defer blocking="render"></script>
   <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/signnod/*"}},{"not":{"href_matches":"/demo/*"}}]},"eagerness":"moderate"}]}</script>
+  <script type="speculationrules">{"prerender":[{"where":{"href_matches":["/","/work","/services","/about","/journal","/contact"]},"eagerness":"moderate"}]}</script>
+  <script>addEventListener('load',function(){setTimeout(function(){if(document.prerendering||!HTMLScriptElement.supports||!HTMLScriptElement.supports('speculationrules'))return;var s=document.createElement('script');s.type='speculationrules';s.textContent=JSON.stringify({prefetch:[{urls:['/','/work','/services','/about','/journal','/contact'].filter(function(u){return u!==location.pathname}),eagerness:'immediate'}]});document.head.appendChild(s)},600)});</script>
 </head>
 <body class="bg-background font-body-md text-on-surface selection:bg-primary/30 relative" id="mainBody">
   <div class="fixed inset-0 mouse-gradient pointer-events-none -z-10"></div>
@@ -312,11 +314,11 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
             <label class="font-label-caps text-xs text-on-surface-variant uppercase tracking-widest" for="budgetRange">Estimated Budget</label>
             <select id="budgetRange" name="budget" class="w-full px-5 py-4 bg-surface-container-high/40 border border-white/10 rounded-2xl font-body-md text-base sm:text-sm text-on-surface focus:border-primary focus:outline-none transition-colors cursor-pointer">
               <option value="Not sure yet" selected>Not sure yet / please advise</option>
-              <option value="$200–$300 — Starter website">$200–$300 — Starter website</option>
-              <option value="$300–$1,500 — Website refresh or larger scope">$300–$1,500 — Website refresh or larger scope</option>
-              <option value="$1,500–$3,500 — Multi-page site">$1,500–$3,500 — Multi-page site</option>
-              <option value="$3,500+ — Custom application">$3,500+ — Custom application</option>
-              <option value="$2,500/month — Fractional Retainer">$2,500 / month — Ongoing help</option>
+              <option value="$200–$300 — One-page website">$200–$300 — One-page website</option>
+              <option value="$300–$1,500 — Refresh of an existing site">$300–$1,500 — Refresh of an existing site</option>
+              <option value="$1,500–$2,900 — Business or scroll website">$1,500–$2,900 — Business or scroll website</option>
+              <option value="$2,900 or more — 3D configurator or web app">$2,900 or more — 3D configurator or web app</option>
+              <option value="$2,500/month — Fractional Retainer">$2,500 a month — Monthly support</option>
             </select>
           </div>
 
@@ -441,7 +443,7 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
           <span id="emailDisplay">studio@aetherfolio.com</span>
           <span class="material-symbols-outlined text-[14px]" id="copyIcon" aria-hidden="true">content_copy</span>
         </button>
-        <a href="https://www.linkedin.com/in/aetherhq-undefined-6ab93642a/" target="_blank" rel="noopener noreferrer" class="tactile-press inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-surface-container/60 hover:bg-surface-container-high border border-white/10 text-on-surface hover:text-primary font-mono text-xs transition-all" aria-label="LinkedIn Profile (opens in new tab)">
+        <a href="https://www.linkedin.com/in/aetherfolio-studio/" target="_blank" rel="noopener noreferrer" class="tactile-press inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-surface-container/60 hover:bg-surface-container-high border border-white/10 text-on-surface hover:text-primary font-mono text-xs transition-all" aria-label="LinkedIn Profile (opens in new tab)">
           <span>LinkedIn</span>
           <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_outward</span>
         </a>
@@ -543,7 +545,7 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
         <p class="ft-say">A small, independent studio. We build websites, web apps and 3D products people can explore.</p>
         <a class="ft-mail" href="mailto:studio@aetherfolio.com"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7.500 8 6 8-6"/></svg>studio@aetherfolio.com</a>
         <div class="ft-soc">
-          <a href="https://www.linkedin.com/in/aetherhq-undefined-6ab93642a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in new tab)"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9.500V19M5 5.500h.01M10 19V9.500M10 13.500c0-5 8-5.500 8 0V19"/></svg></a>
+          <a href="https://www.linkedin.com/in/aetherfolio-studio/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in new tab)"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9.500V19M5 5.500h.01M10 19V9.500M10 13.500c0-5 8-5.500 8 0V19"/></svg></a>
           <a href="https://github.com/aetherfolio-studio" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in new tab)"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19.500c-4 1.300-4-2-6-2.500M15 21.500v-3.600a3 3 0 0 0-.9-2.400c2.900-.3 5.900-1.400 5.900-6.300a4.900 4.900 0 0 0-1.400-3.400 4.500 4.500 0 0 0-.1-3.300s-1.100-.3-3.500 1.300a12 12 0 0 0-6 0C6.600 2.200 5.500 2.500 5.500 2.500a4.500 4.500 0 0 0-.1 3.300A4.900 4.900 0 0 0 4 9.200c0 4.900 3 6 5.900 6.300a3 3 0 0 0-.9 2.400v3.600"/></svg></a>
         </div>
       </div>

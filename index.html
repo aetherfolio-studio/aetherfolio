@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <title>3D Product Configurators for Online Shops | Aetherfolio</title>
-  <meta name="description" content="Aetherfolio builds 3D product configurators: your buyers spin the product, change colours and parts, then send you their choice."/>
+  <title>3D Product Configurators &amp; Scroll Websites | Aetherfolio</title>
+  <meta name="description" content="Aetherfolio builds 3D product configurators and scroll websites. Buyers turn your product, choose their own version and send it to you."/>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>
   <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
   <meta name="google-site-verification" content="googleaee5ea0ad9495c00"/>
@@ -13,15 +13,15 @@
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website"/>
   <meta property="og:url" content="https://aetherfolio.com/"/>
-  <meta property="og:title" content="Aetherfolio — Custom Websites for Growing Businesses"/>
-  <meta property="og:description" content="Clear, custom websites by Aetherfolio. One-page sites start at $200–$300; larger web and 3D projects are available."/>
+  <meta property="og:title" content="Aetherfolio — Don’t just show your product. Let people play with it."/>
+  <meta property="og:description" content="Aetherfolio builds 3D product configurators and scroll websites. Buyers turn your product, choose their own version and send it to you."/>
   <meta property="og:image" content="https://aetherfolio.com/assets/og/og-home.png?v=2"/>
   <meta property="og:site_name" content="Aetherfolio"/>
 
   <!-- Twitter / X Cards -->
   <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:title" content="Aetherfolio — Custom Websites for Growing Businesses"/>
-  <meta name="twitter:description" content="Clear, custom websites by Aetherfolio. One-page sites start at $200–$300; larger web and 3D projects are available."/>
+  <meta name="twitter:title" content="Aetherfolio — Don’t just show your product. Let people play with it."/>
+  <meta name="twitter:description" content="Aetherfolio builds 3D product configurators and scroll websites. Buyers turn your product, choose their own version and send it to you."/>
   <meta name="twitter:image" content="https://aetherfolio.com/assets/og/og-home.png?v=2"/>
 
   <!-- PWA & Favicons -->
@@ -105,7 +105,7 @@
           "name": "How much does a custom website cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "One-page sites are $200–$300. Sites with several pages start at $1,500, and web apps or 3D configurators start at $3,500. The price is fixed in writing before we begin. Domain, hosting and ongoing help are separate."
+            "text": "One-page sites are $200–$300. Sites with several pages start at $1,500, scroll websites at $1,900, and 3D configurators or web apps at $2,900. The price is fixed in writing before we begin. Domain, hosting and ongoing help are separate."
           }
         },
         {
@@ -113,7 +113,7 @@
           "name": "How long does it take?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A one-page site usually takes 3–5 working days once the plan is agreed and we have your content and deposit. Business sites take 2–3 weeks. Configurators and web apps take 4–6 weeks."
+            "text": "A one-page site usually takes 3–5 working days once the plan is agreed and we have your content and deposit. Business sites take 2–3 weeks, and scroll websites 3–4. Configurators and web apps take 4–6 weeks."
           }
         },
         {
@@ -149,17 +149,20 @@
 <!-- hide animated text before first paint, so it never flashes -->
 <style>@keyframes heroIn{from{opacity:.1;filter:blur(8px);transform:translateY(10px)}}@media(prefers-reduced-motion:no-preference){main h1,main h1+p{animation:heroIn .7s cubic-bezier(.2,.7,.2,1) backwards}}html.blur-pre :is(main,body>section) :is(h1,h2,h3,p,li):not(details *,form *,main h1,main h1+p),html.blur-pre footer :is(h2,p){opacity:0}</style>
 <script>if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('blur-pre');setTimeout(function(){document.documentElement.classList.remove('blur-pre')},4000)}</script>
-  <link rel="stylesheet" href="/css/wow.css?v=5"/>
+  <link rel="stylesheet" href="/css/wow.css?v=6"/>
   <link rel="stylesheet" href="/css/phone.css?v=2"/>
   <link rel="stylesheet" href="/css/footer.css?v=1"/>
-  <link rel="stylesheet" href="/css/turn.css?v=1"/>
+  <link rel="stylesheet" href="/css/turn.css?v=3"/>
   <script>/* which way the page should slide, set before it is first drawn */
 addEventListener('pagereveal',function(e){if(!e.viewTransition)return;var d=document.documentElement,a=self.navigation&&navigation.activation,O=['','work','services','about','journal','contact'],k=function(u){return new URL(u).pathname.replace(/\.html$|\/$/g,'').replace(/^\/(index$)?/,'').split('/')};
 var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[0]),j=O.indexOf(t[0]);d.dataset.turn=i<0||j<0?'fade':i!==j?(j>i?'next':'prev'):t.length>f.length?'in':'fade';d.classList.remove('blur-pre');
 [].forEach.call(document.querySelectorAll('.blur-wait'),function(x){if(x.getBoundingClientRect().top<innerHeight){x.classList.remove('blur-wait');x.dataset.seen=1}})})</script>
   <script src="/js/mobile.js?v=2" defer blocking="render"></script>
   <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/signnod/*"}},{"not":{"href_matches":"/demo/*"}}]},"eagerness":"moderate"}]}</script>
-  <link rel="stylesheet" href="/css/tablet.css?v=1"/>
+  <script type="speculationrules">{"prerender":[{"where":{"href_matches":["/","/work","/services","/about","/journal","/contact"]},"eagerness":"moderate"}]}</script>
+  <script>addEventListener('load',function(){setTimeout(function(){if(document.prerendering||!HTMLScriptElement.supports||!HTMLScriptElement.supports('speculationrules'))return;var s=document.createElement('script');s.type='speculationrules';s.textContent=JSON.stringify({prefetch:[{urls:['/','/work','/services','/about','/journal','/contact'].filter(function(u){return u!==location.pathname}),eagerness:'immediate'}]});document.head.appendChild(s)},600)});</script>
+  <link rel="stylesheet" href="/css/tablet.css?v=4"/>
+  <link rel="stylesheet" href="/css/prices.css?v=1"/>
 </head>
 <body class="bg-background font-body-md text-on-surface selection:bg-primary/30 relative" id="mainBody">
   <div class="fixed inset-0 mouse-gradient pointer-events-none -z-10"></div>
@@ -271,19 +274,19 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
 
     <!-- Main Commercial Headline -->
     <h1 class="hero-headline text-on-surface max-w-4xl">
-      Let buyers build your product <br class="hidden md:block"/>
-      <span class="italic text-transparent bg-clip-text bg-gradient-to-r from-primary via-surface-tint to-muted-gold font-normal pr-2">in 3D, before they buy.</span>
+      Don’t just show your product. <br/>
+      <span class="italic text-transparent bg-clip-text bg-gradient-to-r from-primary via-surface-tint to-muted-gold font-normal pr-2">Let people play with it.</span>
     </h1>
 
     <!-- Subtitle / Value Proposition -->
     <p class="hero-subtext max-w-2xl leading-relaxed">
-      We're Aetherfolio. We build 3D product configurators: spin the product, change colours and parts, then send the choice to you.
+      We build 3D product configurators and websites that unfold as you scroll. Buyers explore what you make, choose their own version and send it straight to you.
     </p>
 
     <!-- CTAs -->
     <div class="flex flex-col sm:flex-row items-center gap-3 sm:gap-4 pt-1 w-full justify-center">
       <a href="#contact-section" class="tactile-press w-full sm:w-auto px-6 sm:px-8 py-2.5 sm:py-3.5 bg-paper-white text-background rounded-full font-label-caps text-[11px] sm:text-xs uppercase tracking-widest font-semibold shadow-lg hover:bg-surface-tint transition-all text-center flex items-center justify-center gap-2">
-        <span>Discuss my website</span>
+        <span>Get a price</span>
         <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
       </a>
       <a href="https://tuckwold.vercel.app" class="tactile-press w-full sm:w-auto px-6 sm:px-8 py-2.5 sm:py-3.5 border border-white/10 bg-surface-container/80 text-on-surface rounded-full font-label-caps text-[11px] sm:text-xs uppercase tracking-widest font-semibold hover:text-primary transition-all text-center flex items-center justify-center gap-2">
@@ -296,32 +299,56 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
 
     <!-- Scroll down cue -->
     <div class="pt-3 pb-0 hidden sm:flex items-center justify-center">
-      <a href="#pricing" class="inline-flex items-center gap-1.5 text-[10px] font-label-caps text-on-surface-variant/70 hover:text-primary transition-colors" aria-label="See the starter website package">
-        <span>See what is included</span>
+      <a href="#pricing" class="inline-flex items-center gap-1.5 text-[10px] font-label-caps text-on-surface-variant/70 hover:text-primary transition-colors" aria-label="See our prices">
+        <span>See our prices</span>
         <span class="material-symbols-outlined text-[14px]">arrow_downward</span>
       </a>
     </div>
   </div>
 
-  <!-- tablets only (css/tablet.css): real projects -->
+  <!-- tablets and computers (css/tablet.css): real projects -->
   <div class="hero-fan">
-    <a href="/work/gollop"><img src="/assets/cases/gollop-pick-s.webp" width="900" height="506" alt="Three cans of Gollop under water" loading="lazy" decoding="async"/><span>Gollop</span></a>
-    <a href="/work/aurelle"><img src="/assets/cases/aurelle-home-s.webp" width="900" height="506" alt="The Aurelle home page" loading="lazy" decoding="async"/><span>Aurelle</span></a>
-    <a href="/work/tuckwold"><img src="/assets/cases/tuckwold-page-s.webp" width="900" height="506" alt="The Tuckwold sofa builder" loading="lazy" decoding="async"/><span>Tuckwold</span></a>
+    <a href="/work/gollop"><img src="/assets/cases/gollop-pick-s.webp" srcset="/assets/cases/gollop-pick-s.webp 900w, /assets/cases/gollop-pick.webp 1312w" sizes="(min-width:1200px) 44vw, 62vw" width="900" height="506" alt="Three cans of Gollop under water" loading="lazy" decoding="async"/><span>Gollop</span></a>
+    <a href="/work/aurelle"><img src="/assets/cases/aurelle-home-s.webp" srcset="/assets/cases/aurelle-home-s.webp 900w, /assets/cases/aurelle-home.webp 1312w" sizes="(min-width:1200px) 44vw, 62vw" width="900" height="506" alt="The Aurelle home page" loading="lazy" decoding="async"/><span>Aurelle</span></a>
+    <a href="/work/tuckwold"><img src="/assets/cases/tuckwold-page-s.webp" srcset="/assets/cases/tuckwold-page-s.webp 900w, /assets/cases/tuckwold-page.webp 1312w" sizes="(min-width:1200px) 44vw, 62vw" width="900" height="506" alt="The Tuckwold sofa builder" loading="lazy" decoding="async"/><span>Tuckwold</span></a>
   </div>
 </section>
 
 <div class="editorial-divider" aria-hidden="true"></div>
 
 <!-- SECTION 5: TRANSPARENT INVESTMENT & ENGAGEMENT TIERS -->
-<section id="build" aria-label="How a 3D product comes to life"><div class="pin"><div class="frame"><picture class="ly"><source media="(max-width: 767px) and (max-aspect-ratio: 7/10)" srcset="/assets/home/make/wire-s-v2.webp"/><img src="/assets/home/make/wire-v2.webp" width="1600" height="860" alt="" loading="lazy" decoding="async"/></picture><picture class="ly"><source media="(max-width: 767px) and (max-aspect-ratio: 7/10)" srcset="/assets/home/make/clay-s-v2.webp"/><img src="/assets/home/make/clay-v2.webp" width="1600" height="860" alt="" loading="lazy" decoding="async"/></picture><picture class="ly"><source media="(max-width: 767px) and (max-aspect-ratio: 7/10)" srcset="/assets/home/make/day-s-v2.webp"/><img src="/assets/home/make/day-v2.webp" width="1600" height="860" alt="" loading="lazy" decoding="async"/></picture><picture class="ly"><source media="(max-width: 767px) and (max-aspect-ratio: 7/10)" srcset="/assets/home/make/eve-s-v2.webp"/><img src="/assets/home/make/eve-v2.webp" width="1600" height="860" alt="" loading="lazy" decoding="async"/></picture><b class="seam" aria-hidden="true"></b><div class="room"><div class="pics" id="roomPics" tabindex="0" role="slider" aria-label="Turn the sofa" aria-valuemin="-180" aria-valuemax="180" aria-valuenow="0" aria-valuetext="Facing you"><picture><source media="(max-width: 767px) and (max-aspect-ratio: 7/10)" srcset="/assets/home/sofa-marigold-s-v2.webp"/><img src="/assets/home/sofa-marigold-v2.webp" width="2000" height="1075" alt="A marigold velvet sofa in a lamp-lit blue room, from our Tuckwold 3D sofa builder" loading="lazy" decoding="async" draggable="false"/></picture></div></div></div><div class="shade" aria-hidden="true"></div><div class="caps"><div class="cap on"><h2>It starts as <em>lines.</em></h2><p>Every part is drawn to its real size.</p></div><div class="cap"><h2>Then it takes <em>shape.</em></h2><p>Each cushion, seam and fold, modelled in 3D.</p></div><div class="cap"><h2>It gets a <em>fabric.</em></h2><p>Velvet, oak and wool, each catching the light its own way.</p></div><div class="cap"><h2>And a place to <em>live.</em></h2><p>Evening falls, and the lamp comes on.</p></div><div class="cap"><h2>Now it’s <em>yours.</em></h2><p>Turn it. Change the colour. Your product could do this too.</p></div></div><div class="marks" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="use"><span class="tip" id="roomTip" aria-hidden="true"><svg viewBox="0 0 30 14"><path d="M6 2 1 7l5 5M24 2l5 5-5 5M1 7h28"/></svg>Drag to turn</span><fieldset class="tint"><legend class="sr-only">Sofa colour</legend><span class="name" id="roomName" aria-live="polite">Marigold velvet</span><span class="dots"><label><input type="radio" name="sofa" value="marigold" aria-label="Marigold" checked/><i style="--c:#ffb70c"></i></label><label><input type="radio" name="sofa" value="brick" aria-label="Brick"/><i style="--c:#963a2a"></i></label><label><input type="radio" name="sofa" value="forest" aria-label="Forest"/><i style="--c:#2f5a42"></i></label><label><input type="radio" name="sofa" value="indigo" aria-label="Indigo"/><i style="--c:#2b3f80"></i></label><label><input type="radio" name="sofa" value="sand" aria-label="Sand"/><i style="--c:#dcc6a4"></i></label><label><input type="radio" name="sofa" value="charcoal" aria-label="Charcoal"/><i style="--c:#4a4b4f"></i></label></span></fieldset></div></div></section>
+<section id="build" aria-label="How a 3D product comes to life"><div class="pin"><div class="frame"><picture class="ly"><source media="(max-width: 767px) and (max-aspect-ratio: 7/10)" srcset="/assets/home/make/wire-s-v2.webp"/><img src="/assets/home/make/wire-v2.webp" width="1600" height="860" alt="" loading="lazy" decoding="async"/></picture><picture class="ly"><source media="(max-width: 767px) and (max-aspect-ratio: 7/10)" srcset="/assets/home/make/clay-s-v2.webp"/><img src="/assets/home/make/clay-v2.webp" width="1600" height="860" alt="" loading="lazy" decoding="async"/></picture><picture class="ly"><source media="(max-width: 767px) and (max-aspect-ratio: 7/10)" srcset="/assets/home/make/day-s-v2.webp"/><img src="/assets/home/make/day-v2.webp" width="1600" height="860" alt="" loading="lazy" decoding="async"/></picture><picture class="ly"><source media="(max-width: 767px) and (max-aspect-ratio: 7/10)" srcset="/assets/home/make/eve-s-v2.webp"/><img src="/assets/home/make/eve-v2.webp" width="1600" height="860" alt="" loading="lazy" decoding="async"/></picture><b class="seam" aria-hidden="true"></b><div class="room"><div class="pics" id="roomPics" tabindex="0" role="slider" aria-label="Turn the sofa" aria-valuemin="-180" aria-valuemax="180" aria-valuenow="0" aria-valuetext="Facing you"><picture><source media="(max-width: 767px) and (max-aspect-ratio: 7/10)" srcset="/assets/home/sofa-marigold-s-v2.webp"/><img src="/assets/home/sofa-marigold-v2.webp" width="2000" height="1075" alt="A marigold velvet sofa in a lamp-lit blue room, from our Tuckwold 3D sofa builder" loading="lazy" decoding="async" draggable="false"/></picture></div></div></div><div class="shade" aria-hidden="true"></div><div class="caps"><div class="cap on"><h2>It starts as <em>lines.</em></h2><p>Every part is drawn to its real size.</p></div><div class="cap"><h2>Then it takes <em>shape.</em></h2><p>Each cushion, seam and fold, modelled in 3D.</p></div><div class="cap"><h2>It gets a <em>fabric.</em></h2><p>Velvet, oak and wool, each catching the light its own way.</p></div><div class="cap"><h2>And a place to <em>live.</em></h2><p>Evening falls, and the lamp comes on.</p></div><div class="cap"><h2>Now it’s <em>yours.</em></h2><p>Turn it. Change the colour. Your product could do this too.</p></div></div><div class="marks" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="use"><span class="tip" id="roomTip" aria-hidden="true"><svg viewBox="0 0 30 14"><path d="M6 2 1 7l5 5M24 2l5 5-5 5M1 7h28"/></svg>Drag to turn</span><fieldset class="tint"><legend class="sr-only">Sofa colour</legend><span class="name" id="roomName" aria-live="polite">Marigold velvet</span><span class="dots"><label><input type="radio" name="sofa" value="marigold" aria-label="Marigold" checked/><i style="--c:#ffb70c"></i></label><label><input type="radio" name="sofa" value="brick" aria-label="Brick"/><i style="--c:#963a2a"></i></label><label><input type="radio" name="sofa" value="forest" aria-label="Forest"/><i style="--c:#2f5a42"></i></label><label><input type="radio" name="sofa" value="indigo" aria-label="Indigo"/><i style="--c:#2b3f80"></i></label><label><input type="radio" name="sofa" value="sand" aria-label="Sand"/><i style="--c:#dcc6a4"></i></label><label><input type="radio" name="sofa" value="charcoal" aria-label="Charcoal"/><i style="--c:#4a4b4f"></i></label></span></fieldset><a class="full" id="fullDemo" href="https://tuckwold.vercel.app/?size=3&amp;arms=round&amp;fabric=velvet&amp;color=marigold&amp;legs=walnut">Try the full demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></section>
+
+<section class="w-full py-10 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-margin-edge bg-surface relative z-10 border-t border-white/[0.04]" id="what-we-build">
+  <div class="max-w-container-max mx-auto flex flex-col gap-6 sm:gap-12">
+    <div class="flex flex-col gap-3 sm:gap-4 max-w-2xl">
+      <span class="font-label-caps text-xs text-primary tracking-[0.25em] uppercase font-semibold">What we build</span>
+      <h2 class="font-display-xl text-2xl sm:text-4xl lg:text-5xl text-on-surface font-light">Two ways to hold attention</h2>
+      <p class="font-body-lg text-sm sm:text-lg text-on-surface-variant font-light leading-relaxed">Choose one, or bring them together in a single site.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+      <div class="p-4 sm:p-7 rounded-xl sm:rounded-2xl bg-surface-container/30 border border-white/[0.06] flex flex-col gap-2.5 sm:gap-4">
+        <span class="font-label-caps text-xs text-primary tracking-[0.25em] uppercase font-semibold">Scroll websites</span>
+        <h3 class="font-display-xl text-xl sm:text-2xl text-on-surface font-light">A story told by scrolling</h3>
+        <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">Your launch, your place or your brand, told as one continuous journey. The visitor sets the pace.</p>
+        <a class="font-body-md text-sm text-primary underline" href="/work/gollop">See Gollop</a>
+      </div>
+      <div class="p-4 sm:p-7 rounded-xl sm:rounded-2xl bg-surface-container/30 border border-white/[0.06] flex flex-col gap-2.5 sm:gap-4">
+        <span class="font-label-caps text-xs text-primary tracking-[0.25em] uppercase font-semibold">3D configurators</span>
+        <h3 class="font-display-xl text-xl sm:text-2xl text-on-surface font-light">A product they can make their own</h3>
+        <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">Buyers turn it around, change the colours and parts, and send you the exact version they want.</p>
+        <a class="font-body-md text-sm text-primary underline" href="/work/tuckwold">See Tuckwold</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="w-full py-10 sm:py-20 lg:py-28 px-4 sm:px-6 lg:px-margin-edge bg-surface relative z-10 border-t border-white/[0.04]" id="recent-work">
   <div class="max-w-container-max mx-auto flex flex-col gap-6 sm:gap-14">
     <div class="flex flex-col gap-3 sm:gap-4 max-w-2xl">
       <span class="font-label-caps text-xs text-primary tracking-[0.25em] uppercase font-semibold">Selected work</span>
       <h2 class="font-display-xl text-2xl sm:text-4xl lg:text-5xl text-on-surface font-light">Three worlds you can step into</h2>
-      <p class="font-body-lg text-sm sm:text-lg text-on-surface-variant font-light leading-relaxed">Studio projects, designed and built from the first sketch. Open one to see how it was made.</p>
+      <p class="font-body-lg text-sm sm:text-lg text-on-surface-variant font-light leading-relaxed">Brands we invented, then built in full. Open one to see how it was made.</p>
     </div>
     <div class="wk home-wk">
       <article class="wk-card"><div class="wk-cover"><img src="/assets/cases/tuckwold-page-s.webp" width="900" height="506" alt="The Tuckwold sofa builder" loading="lazy" decoding="async"/></div><div class="wk-body"><h2>Tuckwold</h2><p>A sofa builder with 648 possible designs and a live price.</p></div><a class="wk-open" href="/work/tuckwold">Read the Tuckwold case study</a></article>
@@ -333,41 +360,39 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
 
 <section class="w-full py-10 sm:py-20 lg:py-28 px-4 sm:px-6 lg:px-margin-edge bg-surface relative z-10 border-t border-white/[0.04]" id="pricing">
   <div class="max-w-container-max mx-auto flex flex-col gap-6 sm:gap-14">
-
     <div class="flex flex-col gap-3 sm:gap-4 max-w-2xl">
-      <span class="font-label-caps text-xs text-primary tracking-[0.25em] uppercase font-semibold">Also // Starter Website</span>
-      <h2 class="font-display-xl text-2xl sm:text-4xl lg:text-5xl text-on-surface font-light">Just need a simple website?</h2>
-      <p class="font-body-lg text-sm sm:text-lg text-on-surface-variant font-light leading-relaxed">
-        Not every business needs 3D. One well-made page can explain what you do and bring in enquiries.
-      </p>
+      <span class="font-label-caps text-xs text-primary tracking-[0.25em] uppercase font-semibold">Prices</span>
+      <h2 class="font-display-xl text-2xl sm:text-4xl lg:text-5xl text-on-surface font-light">Know the price before you say yes</h2>
+      <p class="font-body-lg text-sm sm:text-lg text-on-surface-variant font-light leading-relaxed">Four places to begin. Tell us what you need, and your exact price arrives within 24 hours.</p>
     </div>
-
-        <!-- Introductory Pilot Rate Callout -->
-    <div class="p-4 sm:p-7 rounded-xl sm:rounded-2xl lg:rounded-3xl bg-primary/10 border border-primary/25 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 sm:gap-6">
-      <div class="flex items-start gap-3 sm:gap-4">
-        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse mt-1.5 shrink-0"></span>
-        <div class="flex flex-col gap-1">
-          <div class="flex items-center gap-2">
-            <span class="font-label-caps text-xs text-primary tracking-widest uppercase font-semibold">One-page website package</span>
-          </div>
-          <p class="font-body-md text-sm sm:text-base text-on-surface font-light leading-relaxed">
-            Get a one-page website for your service, consulting or course business from <strong class="text-primary font-medium"><span class="price-range">$200 – $300</span></strong>. It usually takes 3–5 working days after we agree on the plan, get your content and get the deposit. Domain, hosting and ongoing help cost extra.
-          </p>
-        </div>
-      </div>
-      <a href="#contact-section" class="tactile-press shrink-0 w-full md:w-auto px-6 sm:px-8 py-2.5 sm:py-3.5 bg-paper-white text-background rounded-full font-label-caps text-[11px] sm:text-xs uppercase tracking-widest font-semibold hover:bg-surface-tint active:scale-[0.98] transition-all text-center">
-        Get a price &rarr;
-      </a>
-    </div>
-
-    <ul class="starter-includes" aria-label="Starter website includes">
-      <li><span aria-hidden="true">01</span> One custom page, up to five sections</li>
-      <li><span aria-hidden="true">02</span> Designed for phones and computers alike</li>
-      <li><span aria-hidden="true">03</span> Contact form and basic Google setup</li>
-      <li><span aria-hidden="true">04</span> One round of changes, and the code is yours</li>
+    <ul class="prices">
+      <li class="pr pr-top"><a href="#contact-section">
+        <div class="pr-main"><h3>3D configurator or web app</h3><p>For products that come in many versions, and teams that need accounts or live data.</p></div>
+        <div class="pr-cost"><p class="pr-num"><small>from</small>$2,900</p><p class="pr-time">4–6 weeks</p></div>
+        <span class="pr-go">Get a price <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a></li>
+      <li class="pr"><a href="#contact-section">
+        <div class="pr-main"><h3>Scroll website</h3><p>For a launch, a place or a brand with a story worth telling.</p></div>
+        <div class="pr-cost"><p class="pr-num"><small>from</small>$1,900</p><p class="pr-time">3–4 weeks</p></div>
+        <span class="pr-go">Get a price <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a></li>
+      <li class="pr"><a href="#contact-section">
+        <div class="pr-main"><h3>Business website</h3><p>For a growing business that needs several pages and a look of its own.</p></div>
+        <div class="pr-cost"><p class="pr-num"><small>from</small>$1,500</p><p class="pr-time">2–3 weeks</p></div>
+        <span class="pr-go">Get a price <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a></li>
+      <li class="pr"><a href="#contact-section">
+        <div class="pr-main"><h3>One-page website</h3><p>One clear page that explains what you do and brings in enquiries.</p></div>
+        <div class="pr-cost"><p class="pr-num"><small>from</small>$200</p><p class="pr-time">3–5 working days</p></div>
+        <span class="pr-go">Get a price <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a></li>
     </ul>
-
-<p class="font-body-md text-sm text-on-surface-variant">Have a website already? Ask us to update the text, redo a page, or make it easier to contact you. We do bigger projects too. <a href="/services" class="text-primary underline">Compare services and prices &rarr;</a></p>
+    <div class="pr-note">
+      <p><b>Fixed before we begin.</b> You see the full price in writing, and it stays there.</p>
+      <p><b>Fixes free for 30 days.</b> The code is yours after the final payment.</p>
+      <p><b>What is separate.</b> Domain, hosting and ongoing help. Times start once we have the agreed plan, your content and the deposit.</p>
+    </div>
+    <p class="pr-more">Want to improve a site you already have? <a href="#contact-section">Ask us for a price</a>, or <a href="/services">see everything we do</a>.</p>
   </div>
 </section>
 
@@ -378,10 +403,10 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
   <div class="max-w-container-max mx-auto flex flex-col gap-6 sm:gap-14">
 
     <div class="flex flex-col gap-3 sm:gap-4 max-w-2xl">
-      <span class="font-label-caps text-xs text-primary tracking-[0.25em] uppercase font-semibold">02 // The Advantage</span>
-      <h2 class="font-display-xl text-2xl sm:text-4xl lg:text-5xl text-on-surface font-light">Why work with us?</h2>
+      <span class="font-label-caps text-xs text-primary tracking-[0.25em] uppercase font-semibold">Why Aetherfolio</span>
+      <h2 class="font-display-xl text-2xl sm:text-4xl lg:text-5xl text-on-surface font-light">Less guessing, more deciding</h2>
       <p class="font-body-lg text-sm sm:text-lg text-on-surface-variant font-light leading-relaxed">
-        When people can see their own version of a product, they stop guessing. We remove the doubt between liking something and ordering it.
+        Between liking something and ordering it, there is usually one small doubt. We design the page that answers it.
       </p>
     </div>
 
@@ -394,13 +419,13 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
             <span class="font-display-xl text-2xl text-primary font-light">01</span>
             <span class="w-2 h-2 rounded-full bg-primary"></span>
           </div>
-          <h3 class="font-display-xl text-2xl text-on-surface font-light">100% Custom Built</h3>
+          <h3 class="font-display-xl text-2xl text-on-surface font-light">Shaped around you</h3>
           <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">
-            No templates. The layout, the 3D and the words all begin with what you sell and what your buyers ask before they commit.
+            The layout, the 3D and the words all begin with what you sell, and with what buyers ask before they commit.
           </p>
         </div>
         <div class="text-xs font-label-caps text-primary uppercase tracking-widest">
-          Original Custom Design
+          No templates
         </div>
       </div>
 
@@ -411,9 +436,9 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
             <span class="font-display-xl text-2xl text-secondary font-light">02</span>
             <span class="w-2 h-2 rounded-full bg-secondary"></span>
           </div>
-          <h3 class="font-display-xl text-2xl text-on-surface font-light">Built for Fast Loading</h3>
+          <h3 class="font-display-xl text-2xl text-on-surface font-light">Quick to open</h3>
           <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">
-            We keep 3D models small and test on slow connections. You receive the speed results with the finished site.
+            A beautiful page is no use to someone still waiting for it. We keep files small, test on slow connections and show you the results.
           </p>
         </div>
         <div class="text-xs font-label-caps text-secondary uppercase tracking-widest">
@@ -428,13 +453,13 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
             <span class="font-display-xl text-2xl text-tertiary font-light">03</span>
             <span class="w-2 h-2 rounded-full bg-tertiary"></span>
           </div>
-          <h3 class="font-display-xl text-2xl text-on-surface font-light">Work Directly with Us</h3>
+          <h3 class="font-display-xl text-2xl text-on-surface font-light">A direct line</h3>
           <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">
-            You speak with the people doing the work. Nothing is lost in a chain of account managers.
+            You speak with the people making your site. Questions get answers, and nothing is lost on the way.
           </p>
         </div>
         <div class="text-xs font-label-caps text-tertiary uppercase tracking-widest">
-          You talk straight to us
+          No account managers
         </div>
       </div>
 
@@ -445,13 +470,13 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
             <span class="font-display-xl text-2xl text-muted-gold font-light">04</span>
             <span class="w-2 h-2 rounded-full bg-muted-gold"></span>
           </div>
-          <h3 class="font-display-xl text-2xl text-on-surface font-light">You Own 100% of the Code</h3>
+          <h3 class="font-display-xl text-2xl text-on-surface font-light">Yours to keep</h3>
           <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed">
-            Once the final payment is made, every file, design and line of code is yours. Domain, hosting and ongoing help are separate.
+            After the final payment, every file, design and line of code belongs to you. Take it anywhere, with or without us.
           </p>
         </div>
         <div class="text-xs font-label-caps text-muted-gold uppercase tracking-widest">
-          Complete Code Ownership
+          Full ownership
         </div>
       </div>
 
@@ -467,10 +492,10 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
   <div class="max-w-container-max mx-auto flex flex-col gap-6 sm:gap-14">
 
     <div class="flex flex-col gap-3 sm:gap-4 max-w-2xl">
-      <span class="font-label-caps text-xs text-primary tracking-[0.25em] uppercase font-semibold">03 // How It Works</span>
+      <span class="font-label-caps text-xs text-primary tracking-[0.25em] uppercase font-semibold">How it works</span>
       <h2 class="font-display-xl text-2xl sm:text-4xl lg:text-5xl text-on-surface font-light">From first message to launch</h2>
       <p class="font-body-lg text-sm sm:text-lg text-on-surface-variant font-light leading-relaxed">
-        Simple steps, with no stress. You see what's happening from your first message to launch.
+        Four steps. At each one, you know what comes next and what it costs.
       </p>
     </div>
 
@@ -480,7 +505,7 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
         <span class="font-display-xl text-4xl text-primary font-light">01</span>
         <h3 class="font-display-xl text-xl text-on-surface font-light">Plan</h3>
         <p class="font-body-md text-xs text-on-surface-variant font-light leading-relaxed">
-          Tell us about your product and your buyers. Within 24 hours you have a written plan, a fixed price and a date.
+          Tell us what you make and who buys it. Within 24 hours you have a written plan, a fixed price and a date.
         </p>
       </div>
 
@@ -504,7 +529,7 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
         <span class="font-display-xl text-4xl text-muted-gold font-light">04</span>
         <h3 class="font-display-xl text-xl text-on-surface font-light">Launch</h3>
         <p class="font-body-md text-xs text-on-surface-variant font-light leading-relaxed">
-          We put the site live, hand over the code and accounts, and stay close for the first 30 days.
+          Your site goes live, the code and accounts are handed over, and we stay close for the first 30 days.
         </p>
       </div>
 
@@ -516,6 +541,17 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
 <div class="editorial-divider" aria-hidden="true"></div>
 
 <!-- SECTION: FREQUENTLY ASKED QUESTIONS (SEO & CONVERSION ACCORDION) -->
+<section class="w-full py-10 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-margin-edge bg-surface relative z-10 border-t border-white/[0.04]" id="studios">
+  <div class="max-w-container-max mx-auto flex flex-col gap-6 sm:gap-12">
+    <div class="flex flex-col gap-3 sm:gap-4 max-w-2xl">
+      <span class="font-label-caps text-xs text-primary tracking-[0.25em] uppercase font-semibold">For studios</span>
+      <h2 class="font-display-xl text-2xl sm:text-4xl lg:text-5xl text-on-surface font-light">Extra hands for your studio</h2>
+      <p class="font-body-lg text-sm sm:text-lg text-on-surface-variant font-light leading-relaxed">Send a design, or only an idea, and receive a working build. One fixed price per project, clear written updates, and no calls unless you want them.</p>
+    </div>
+    <div><a href="#contact-section" class="tactile-press inline-flex items-center gap-2 px-6 py-3 bg-paper-white text-background rounded-full font-label-caps text-[11px] sm:text-xs uppercase tracking-widest font-semibold">Start a project</a></div>
+  </div>
+</section>
+
 <section class="w-full py-10 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-margin-edge bg-surface relative z-10 border-t border-white/[0.04]" id="faq-section">
   <div class="max-w-4xl mx-auto flex flex-col gap-8 sm:gap-12">
 
@@ -540,7 +576,7 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
           <span>How much does a custom website cost?</span>
           <span class="material-symbols-outlined text-[20px] text-on-surface-variant group-open:rotate-180 transition-transform duration-300">expand_more</span>
         </summary>
-        <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed pt-3 border-t border-white/[0.06] mt-3">One-page sites are <strong><span class="price-range">$200–$300</span></strong>. Sites with several pages start at <strong>$1,500</strong>, and web apps or 3D configurators start at <strong>$3,500</strong>. The price is fixed in writing before we begin. Domain, hosting and ongoing help are separate.</p>
+        <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed pt-3 border-t border-white/[0.06] mt-3">One-page sites are <strong><span class="price-range">$200–$300</span></strong>. Sites with several pages start at <strong>$1,500</strong>, scroll websites at <strong>$1,900</strong>, and 3D configurators or web apps at <strong>$2,900</strong>. The price is fixed in writing before we begin. Domain, hosting and ongoing help are separate.</p>
       </details>
 
       <!-- FAQ 2 -->
@@ -549,7 +585,7 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
           <span>How long does it take?</span>
           <span class="material-symbols-outlined text-[20px] text-on-surface-variant group-open:rotate-180 transition-transform duration-300">expand_more</span>
         </summary>
-        <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed pt-3 border-t border-white/[0.06] mt-3">A one-page site usually takes 3–5 working days once the plan is agreed and we have your content and deposit. Business sites take 2–3 weeks. Configurators and web apps take 4–6 weeks.</p>
+        <p class="font-body-md text-sm text-on-surface-variant font-light leading-relaxed pt-3 border-t border-white/[0.06] mt-3">A one-page site usually takes 3–5 working days once the plan is agreed and we have your content and deposit. Business sites take 2–3 weeks, and scroll websites 3–4. Configurators and web apps take 4–6 weeks.</p>
       </details>
 
       <!-- FAQ 3 -->
@@ -598,7 +634,7 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
       </h2>
 
       <p class="font-body-lg text-sm sm:text-lg text-on-surface-variant max-w-xl font-light leading-relaxed">
-        Tell us what you want to build. We read every message and reply within 24 hours with a plan, price and finish date.
+        A few lines are enough. We read every message and reply within 24 hours with a plan, a price and a finish date.
       </p>
     </div>
 
@@ -637,11 +673,11 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
             <label class="font-label-caps text-xs text-on-surface-variant uppercase tracking-widest" for="budgetRange">Estimated Budget</label>
             <select id="budgetRange" name="budget" class="w-full px-3.5 py-3 sm:px-5 sm:py-4 bg-surface-container-high/40 border border-white/10 rounded-xl sm:rounded-2xl font-body-md text-sm text-on-surface focus:border-primary focus:outline-none transition-colors cursor-pointer">
               <option value="Not sure yet" selected>Not sure yet / please advise</option>
-              <option value="$200–$300 — Starter website">$200–$300 — Starter website</option>
-              <option value="$300–$1,500 — Website refresh or larger scope">$300–$1,500 — Website refresh or larger scope</option>
-              <option value="$1,500–$3,500 — Multi-page site">$1,500–$3,500 — Multi-page site</option>
-              <option value="$3,500+ — Custom application">$3,500+ — Custom application</option>
-              <option value="$2,500/month — Fractional Retainer">$2,500 / month — Ongoing help</option>
+              <option value="$200–$300 — One-page website">$200–$300 — One-page website</option>
+              <option value="$300–$1,500 — Refresh of an existing site">$300–$1,500 — Refresh of an existing site</option>
+              <option value="$1,500–$2,900 — Business or scroll website">$1,500–$2,900 — Business or scroll website</option>
+              <option value="$2,900 or more — 3D configurator or web app">$2,900 or more — 3D configurator or web app</option>
+              <option value="$2,500/month — Fractional Retainer">$2,500 a month — Monthly support</option>
             </select>
           </div>
 
@@ -742,7 +778,7 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
         <div class="flex flex-col gap-1">
           <span class="font-display-xl text-2xl text-tertiary font-light">03</span>
           <h4 class="font-display-xl text-base text-on-surface font-light">Agree</h4>
-          <p class="font-body-md text-xs text-on-surface-variant font-light leading-relaxed">We agree on what you'll get, when, and any trade-offs.</p>
+          <p class="font-body-md text-xs text-on-surface-variant font-light leading-relaxed">We settle what is included, what is not, and when it will be ready.</p>
         </div>
         <div class="flex flex-col gap-1">
           <span class="font-display-xl text-2xl text-muted-gold font-light">04</span>
@@ -778,7 +814,7 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
         <p class="ft-say">A small, independent studio. We build websites, web apps and 3D products people can explore.</p>
         <a class="ft-mail" href="mailto:studio@aetherfolio.com"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7.500 8 6 8-6"/></svg>studio@aetherfolio.com</a>
         <div class="ft-soc">
-          <a href="https://www.linkedin.com/in/aetherhq-undefined-6ab93642a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in new tab)"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9.500V19M5 5.500h.01M10 19V9.500M10 13.500c0-5 8-5.500 8 0V19"/></svg></a>
+          <a href="https://www.linkedin.com/in/aetherfolio-studio/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in new tab)"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9.500V19M5 5.500h.01M10 19V9.500M10 13.500c0-5 8-5.500 8 0V19"/></svg></a>
           <a href="https://github.com/aetherfolio-studio" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in new tab)"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19.500c-4 1.300-4-2-6-2.500M15 21.500v-3.600a3 3 0 0 0-.9-2.400c2.900-.3 5.900-1.400 5.900-6.300a4.900 4.900 0 0 0-1.400-3.400 4.500 4.500 0 0 0-.1-3.300s-1.100-.3-3.500 1.300a12 12 0 0 0-6 0C6.600 2.200 5.500 2.500 5.500 2.500a4.500 4.500 0 0 0-.1 3.300A4.900 4.900 0 0 0 4 9.200c0 4.900 3 6 5.900 6.300a3 3 0 0 0-.9 2.400v3.600"/></svg></a>
         </div>
       </div>
@@ -816,7 +852,7 @@ var f=a&&a.from&&a.from.url?k(a.from.url):[''],t=k(location.href),i=O.indexOf(f[
 <script src="/js/blur.js?v=7" defer></script>
 <script src="/js/motion.js?v=1" defer></script>
 <script src="/js/decor.js?v=4" defer></script>
-<script src="/js/room.js?v=3" defer></script>
-<script src="/js/wow.js?v=3" defer></script>
+<script src="/js/room.js?v=4" defer></script>
+<script src="/js/wow.js?v=4" defer></script>
 </body>
 </html>
